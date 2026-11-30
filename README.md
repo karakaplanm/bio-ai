@@ -14,11 +14,11 @@
 >
 > **Ödev teslimi**
 >
-> 1. Fork'unuz yoksa bu sayfada **Fork** düğmesine basın; varsa her ödevden önce **Sync fork** ile güncelleyin.
-> 2. Kendi fork'unuzu klonlayın: `git clone https://github.com/KULLANICI_ADINIZ/bio-ai.git`
+> 1. Fork'unuz yoksa bu sayfada **Fork** düğmesine basın; varsa her ödevden önce **Sync fork** ile güncelleyin, yeni klonunuz varsa ardından `git pull` yapın.
+> 2. Kendi fork'unuzu klonlayın (ilk seferde): `git clone https://github.com/KULLANICI_ADINIZ/bio-ai.git`
 > 3. Dosyalarınızı yalnızca kendi klasörünüze koyun. Klasörünüz yoksa adı GitHub kullanıcı adınızla aynı olsun: `assignments/KULLANICI_ADINIZ/`
 > 4. Commit edip fork'unuza push edin, ardından `karakaplanm/bio-ai` reposunun `main` branch'ine PR açın.
-> 5. `assignment-guard` denetimi geçince PR'ınızı merge edin; merge düğmesini göremiyorsanız bekleyin. Denetim geçmezse kendi klasörünüz dışında değiştirdiğiniz dosyaları geri alın.
+> 5. `assignment-guard` denetimi geçince PR'ınızı merge edin. Merge yetkiniz yoksa bekleyin, PR'ınızı ben merge ederim. Denetim geçmezse kendi klasörünüz dışında değiştirdiğiniz dosyaları geri alın.
 >
 > **Eski klasörden pull, merge veya push yapmayın;** silinen büyük dosyalar geri gelir.
 >
