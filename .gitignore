@@ -1,0 +1,13 @@
+# Model ağırlıkları
+*.onnx
+*.h5
+*.pt
+
+# GROMACS / MD çıktıları
+*.xtc
+*.trr
+*.tpr
+*.cpt
+
+# GROMACS otomatik yedekleri (#dosya.1#)
+\#*#
