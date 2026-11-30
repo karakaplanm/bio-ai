@@ -1,0 +1,4 @@
+# Her şey repo sahibinin onayını ister...
+* @karakaplanm
+# ...assignments/ alt klasörleri hariç (onları assignment-guard denetler).
+/assignments/*/
