@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+torch
+biopython
+rdkit
+networkx
