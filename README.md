@@ -2,19 +2,27 @@
 # Welcome to Artificial Intelligence in Biology (Bio-AI) 🧬🤖
 
 > [!IMPORTANT]
-> **Duyuru (30 Kasım 2026): Repo geçmişi temizlendi**
+> **Duyuru (30 Kasım 2026): Repo geçmişi temizlendi, ödev teslimi değişti**
 >
-> Boyut 174 MB'tan yaklaşık 7 MB'a indi. Repodaki güncel dosyalar ve commit kayıtlarınız duruyor. Ancak commit geçmişi yeniden yazıldığı için eski kopyalar artık uyumlu değil. Lütfen şunları yapın:
+> Commit geçmişi yeniden yazıldığı için eski klonlar ve fork'lar artık uyumlu değil. Ayrıca ana repoya doğrudan push kapatıldı: ödevler **fork + pull request (PR)** ile teslim edilir ve herkes yalnızca kendi `assignments/` klasörüne yazabilir.
+>
+> **Bir kez yapın (eski kopyası olanlar)**
 >
 > 1. Göndermediğiniz çalışmalarınız varsa dosyalarınızı repo klasörünün dışına kopyalayın.
-> 2. Fork kullanıyorsanız: yedeğinizi aldıktan sonra GitHub'da fork'unuzun sayfasında **Sync fork** > **Discard commits** deyin. Bu işlem, fork'unuzda olup ana repoda olmayan commit'leri siler.
-> 3. Eski klasörü silip yeniden klonlayın (fork kullanıyorsanız kendi fork'unuzun adresiyle): `git clone https://github.com/karakaplanm/bio-ai.git`
-> 4. Yedeklediğiniz dosyaları yeni klasöre kopyalayıp commit edin.
-> 5. Açık bir PR'ınız varsa kapatın ve yeni klondan tekrar açın.
+> 2. Eski fork'unuz varsa: yedeğinizi aldıktan sonra GitHub'da fork'unuzun sayfasında **Sync fork** > **Discard commits** deyin. Bu işlem, fork'unuzda olup ana repoda olmayan commit'leri siler.
+> 3. Eski klasörü silin. Açık bir PR'ınız varsa kapatın.
+>
+> **Ödev teslimi**
+>
+> 1. Fork'unuz yoksa bu sayfada **Fork** düğmesine basın; varsa her ödevden önce **Sync fork** ile güncelleyin.
+> 2. Kendi fork'unuzu klonlayın: `git clone https://github.com/KULLANICI_ADINIZ/bio-ai.git`
+> 3. Dosyalarınızı yalnızca kendi klasörünüze koyun. Klasörünüz yoksa adı GitHub kullanıcı adınızla aynı olsun: `assignments/KULLANICI_ADINIZ/`
+> 4. Commit edip fork'unuza push edin, ardından `karakaplanm/bio-ai` reposunun `main` branch'ine PR açın.
+> 5. `assignment-guard` denetimi geçince PR'ınızı merge edin; merge düğmesini göremiyorsanız bekleyin. Denetim geçmezse kendi klasörünüz dışında değiştirdiğiniz dosyaları geri alın.
 >
 > **Eski klasörden pull, merge veya push yapmayın;** silinen büyük dosyalar geri gelir.
 >
-> Bundan sonra model ağırlıklarını (`.h5`, `.pt`, `.onnx`) ve MD çıktılarını (`.xtc`, `.trr`, `.tpr`, `.cpt`) repoya yüklemeyin; `.gitignore`'a eklendi. GitHub'ın web arayüzünden yüklerken bu engel çalışmaz, orada da dikkat edin.
+> Model ağırlıklarını (`.h5`, `.pt`, `.onnx`) ve MD çıktılarını (`.xtc`, `.trr`, `.tpr`, `.cpt`) repoya yüklemeyin; `.gitignore`'a eklendi. GitHub'ın web arayüzünden yüklerken bu engel çalışmaz, orada da dikkat edin.
 
 Dear Students,
 
