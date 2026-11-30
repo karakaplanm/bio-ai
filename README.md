@@ -1,6 +1,21 @@
 
 # Welcome to Artificial Intelligence in Biology (Bio-AI) 🧬🤖
 
+> [!IMPORTANT]
+> **Duyuru (30 Kasım 2026): Repo geçmişi temizlendi**
+>
+> Boyut 174 MB'tan yaklaşık 7 MB'a indi. Repodaki güncel dosyalar ve commit kayıtlarınız duruyor. Ancak commit geçmişi yeniden yazıldığı için eski kopyalar artık uyumlu değil. Lütfen şunları yapın:
+>
+> 1. Göndermediğiniz çalışmalarınız varsa dosyalarınızı repo klasörünün dışına kopyalayın.
+> 2. Fork kullanıyorsanız: yedeğinizi aldıktan sonra GitHub'da fork'unuzun sayfasında **Sync fork** > **Discard commits** deyin. Bu işlem, fork'unuzda olup ana repoda olmayan commit'leri siler.
+> 3. Eski klasörü silip yeniden klonlayın (fork kullanıyorsanız kendi fork'unuzun adresiyle): `git clone https://github.com/karakaplanm/bio-ai.git`
+> 4. Yedeklediğiniz dosyaları yeni klasöre kopyalayıp commit edin.
+> 5. Açık bir PR'ınız varsa kapatın ve yeni klondan tekrar açın.
+>
+> **Eski klasörden pull, merge veya push yapmayın;** silinen büyük dosyalar geri gelir.
+>
+> Bundan sonra model ağırlıklarını (`.h5`, `.pt`, `.onnx`) ve MD çıktılarını (`.xtc`, `.trr`, `.tpr`, `.cpt`) repoya yüklemeyin; `.gitignore`'a eklendi. GitHub'ın web arayüzünden yüklerken bu engel çalışmaz, orada da dikkat edin.
+
 Dear Students,
 
 Welcome to the **Bio-AI** course! Throughout this semester, we will explore how machine learning and deep learning methodologies intersect with genomics, proteomics, biological imaging, and drug discovery.
