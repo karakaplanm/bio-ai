@@ -1,0 +1,4 @@
+model,accuracy,macro_F1,macro_F1_95CI_bootstrap,macro_F1_repeat_range,macro_AUC
+SVM,0.816,0.804,"[0.767, 0.838]","[0.796, 0.811]",0.923
+LogReg,0.805,0.791,"[0.754, 0.825]","[0.776, 0.799]",0.955
+RandomForest,0.828,0.770,"[0.737, 0.799]","[0.765, 0.775]",0.963
