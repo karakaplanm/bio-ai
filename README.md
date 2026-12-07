@@ -20,6 +20,8 @@
 > 4. Commit edip fork'unuza push edin, ardından `karakaplanm/bio-ai` reposunun `main` branch'ine PR açın.
 > 5. `assignment-guard` denetimi geçince PR'ınızı merge edin. Merge yetkiniz yoksa bekleyin, PR'ınızı ben merge ederim. Denetim geçmezse kendi klasörünüz dışında değiştirdiğiniz dosyaları geri alın.
 >
+> **Ödevler yalnızca PR ile teslim edilir.** Issue'ya ek olarak yüklenen veya e-postayla gönderilen ödevler teslim sayılmaz.
+>
 > **Eski klasörden pull, merge veya push yapmayın;** silinen büyük dosyalar geri gelir.
 >
 > Model ağırlıklarını (`.h5`, `.pt`, `.onnx`) ve MD çıktılarını (`.xtc`, `.trr`, `.tpr`, `.cpt`) repoya yüklemeyin; `.gitignore`'a eklendi. GitHub'ın web arayüzünden yüklerken bu engel çalışmaz, orada da dikkat edin.
