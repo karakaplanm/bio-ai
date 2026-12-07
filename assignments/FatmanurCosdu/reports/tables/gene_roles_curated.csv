@@ -1,0 +1,26 @@
+gene,subtype,direction_in_subtype,role_category,source
+PBX1,TCF3-PBX1,up,füzyon partneri (onkogenik füzyonun parçası),"McWhirter 1999, PNAS 96:11464 (PMID 10500199)"
+WNT16,TCF3-PBX1,up,füzyon hedefi / onkogenik program,"McWhirter 1999, PNAS 96:11464 (PMID 10500199)"
+LAMP5,MLL,up,füzyon hedefi / onkogenik program,"Gracia-Maldonado 2022, Haematologica 107:803 (PMID 33910331)"
+MEIS1,MLL,up,füzyon hedefi / onkogenik program,"Rozovskaia 2001, Oncogene 20:874 (PMID 11314021); Armstrong 2002, Nat Genet 30:41"
+HOXA9,MLL,up,füzyon hedefi / onkogenik program,"Rozovskaia 2001, Oncogene 20:874 (PMID 11314021)"
+FLT3,MLL,up,"onkogen (reseptör tirozin kinaz, protoonkogen)","Armstrong 2002, Nat Genet 30:41"
+CD3D,T-ALL,up,lineage belirteci (T hücresi),kaynak eklenmedi (standart soy belirteci bilgisi)
+CD3E,T-ALL,up,lineage belirteci (T hücresi),kaynak eklenmedi (standart soy belirteci bilgisi)
+CD3G,T-ALL,up,lineage belirteci (T hücresi),kaynak eklenmedi (standart soy belirteci bilgisi)
+CD7,T-ALL,up,lineage belirteci (T hücresi),kaynak eklenmedi (standart soy belirteci bilgisi)
+CD19,T-ALL,down,lineage belirteci (B hücresi),kaynak eklenmedi (standart soy belirteci bilgisi)
+PAX5,T-ALL,down,"lineage belirteci (B hücresi TF); B-ALL'da sık somatik değişiklik, tümör baskılayıcı rolü de tartışılır","Gu 2019, Nat Genet 51:296 (PMID 30643249)"
+BLNK,T-ALL,down,lineage belirteci (B hücresi sinyali),kaynak eklenmedi (standart soy belirteci bilgisi)
+HLA-DRA,T-ALL,down,"lineage/antijen sunumu (MHC sınıf II, 6p21 kümesi; kopya sayısı değil)",kaynak eklenmedi (standart soy belirteci bilgisi)
+RPS4X,HYPERDIP,up,kromozom dozu etkisi (X) — keşifsel,"Paulsson 2010, PNAS 107:21719 (PMC3003126) (+X tipik kazanım)"
+HUWE1,HYPERDIP,up,kromozom dozu etkisi (X) — keşifsel,"Paulsson 2010, PNAS 107:21719 (PMC3003126) (+X tipik kazanım)"
+UPF3B,HYPERDIP,up,kromozom dozu etkisi (X) — keşifsel,"Paulsson 2010, PNAS 107:21719 (PMC3003126) (+X tipik kazanım)"
+PLP2,HYPERDIP,up,kromozom dozu etkisi (X) — keşifsel,"Paulsson 2010, PNAS 107:21719 (PMC3003126) (+X tipik kazanım)"
+CLTA,HYPO,down,"kromozom dozu etkisi (9. kromozom) — keşifsel, literatür kontrolü yok",yok
+UBAP2,HYPO,down,"kromozom dozu etkisi (9. kromozom) — keşifsel, literatür kontrolü yok",yok
+CHMP5,HYPO,down,"kromozom dozu etkisi (9. kromozom) — keşifsel, literatür kontrolü yok",yok
+DCTN3,HYPO,down,"kromozom dozu etkisi (9. kromozom) — keşifsel, literatür kontrolü yok",yok
+KCNN1,ETV6-RUNX1,up,belirsiz (literatür taranmadı),yok
+PCLO,ETV6-RUNX1,up,belirsiz (literatür taranmadı),yok
+TCFL5,ETV6-RUNX1,up,belirsiz (literatür taranmadı),yok
