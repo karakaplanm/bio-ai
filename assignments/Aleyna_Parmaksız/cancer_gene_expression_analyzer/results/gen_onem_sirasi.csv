@@ -1,0 +1,6 @@
+Gen,Katsayı (β),Mutlak Katsayı,Tahmin Yönü,Biyolojik Anlam
+MKI67,1.8642083797780429,1.8642083797780429,Tümör Tahmini (β > 0),Tümörde Yüksek İfade
+ERBB2,1.111395383332387,1.111395383332387,Tümör Tahmini (β > 0),Tümörde Yüksek İfade
+BRCA1,1.0396693038282283,1.0396693038282283,Tümör Tahmini (β > 0),Tümörde Yüksek İfade
+ESR1,0.5662669200613774,0.5662669200613774,Tümör Tahmini (β > 0),Tümörde Yüksek İfade
+TP53,0.3157759036339891,0.3157759036339891,Tümör Tahmini (β > 0),Tümörde Yüksek İfade

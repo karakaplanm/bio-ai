@@ -1,0 +1,6 @@
+Gen,Aciklama,Normal_Ortalama,Tumor_Ortalama,Log2_FoldChange,Yukselen_Doku,T_Test_p,MannWhitney_p,Paired_T_Test_p
+TP53,Tümör baskılayıcı gen; hücre döngüsü kontrolü ve apoptoz,8.7032,9.0732,0.37,Tümör,0.010792904785249743,0.023784356386415448,0.0064084527071855074
+BRCA1,DNA onarım geni; mutasyonları meme kanseri riskini artırır,5.324,6.0768,0.7528,Tümör,4.873693612002601e-07,2.6552897651000086e-06,8.095456190444576e-07
+ERBB2,HER2 reseptörü; aşırı ifadesi agresif kanseri işaret eder,9.108,10.0472,0.9392,Tümör,0.00017690115387754372,2.7697026189277315e-05,1.9804671981518104e-05
+MKI67,Hücre çoğalma belirteci; aktif bölünen hücrelerde bulunur,5.658,7.8628,2.2048,Tümör,2.9631068883394164e-12,4.446602999076331e-08,1.1788631395779318e-10
+ESR1,Östrojen reseptörü; hormon tedavisine yanıt için önemli,8.7904,9.4424,0.652,Tümör,0.04266641204688065,0.015696938162062583,0.016528009064162068
