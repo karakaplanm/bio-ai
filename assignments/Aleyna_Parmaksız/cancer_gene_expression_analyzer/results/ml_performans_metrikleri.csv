@@ -1,0 +1,8 @@
+Metrik,Değer
+Doğruluk,0.8800
+Kesinlik,0.9130
+Duyarlılık,0.8400
+F1 Skoru,0.8750
+AUC-ROC,0.9616
+CV Tipi,GroupKFold
+Katman Sayısı,5
