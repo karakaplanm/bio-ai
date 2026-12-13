@@ -1,0 +1,30 @@
+Sıra,Bileşik Adı,Tahmini pIC50,Tahmini IC50 (µM),SMILES,Grup,Molekül Adı,Tahmini IC50 (nM)
+1,,6.3213,,C[C@H]1[C@H]([C@H]([C@@H]([C@@H](O1)OS(=O)(=O)O)O)OS(=O)(=O)O)O,Fucoidan,"Fucoidan (L-Fucose 2,4-disulfate monomer)",477.2
+2,,6.2778,,C1[C@@H]2[C@H]([C@@H](O1)[C@H](O2)O[C@@H]3[C@H]([C@H]([C@@H]([C@H](O3)CO)OS(=O)(=O)O)O)O)O,Carrageenan,Kappa-Carrageenan Disaccharide Unit,527.47
+3,,5.9185,,C[C@H]1[C@H]([C@H]([C@@H]([C@@H](O1)O)O)OS(=O)(=O)O)O,Fucoidan,Fucoidan (L-Fucose 4-sulfate monomer),1206.42
+4,Hesperetin,5.898,1.27,O=C1CC(c2ccc(O)c(OC)c2)Oc3cc(O)cc(O)c13,Flavonoidler,,
+5,Kaempferol,5.753,1.77,O=C1C(O)=C(c2ccc(O)cc2)OC3=CC(O)=CC(O)=C13,Flavonoidler,,
+6,Myricetin,5.714,1.93,O=C1C(O)=C(c2cc(O)c(O)c(O)c2)OC3=CC(O)=CC(O)=C13,Flavonoidler,,
+7,,5.6795,,O=C(C=Cc1ccc(O)cc1)c2ccc(O)cc2O,Kalkonlar,Isoliquiritigenin,2091.7
+8,Quercetin,5.671,2.13,O=C1C(O)=C(c2ccc(O)c(O)c2)OC3=CC(O)=CC(O)=C13,Flavonoidler,,
+9,Luteolin,5.665,2.16,O=C1C=C(c2ccc(O)c(O)c2)OC3=CC(O)=CC(O)=C13,Flavonoidler,,
+10,Genistein,5.659,2.19,O=C1C=C(Oc2cc(O)cc(O)c12)c3ccc(O)cc3,Flavonoidler,,
+11,Apigenin,5.659,2.19,O=C1C=C(c2ccc(O)cc2)OC3=CC(O)=CC(O)=C13,Flavonoidler,,
+12,Epigallocatechin gallate,5.608,2.46,O=C(Oc1cc(O)cc(O)c1O)C2Cc3c(O)cc(O)cc3OC2c4cc(O)c(O)c(O)c4,Flavonoidler,,
+13,,5.6014,,O=C1C=Cc2ccc(O)cc2O1,Kumarinler,Umbelliferone (7-hydroxycoumarin),2503.8
+14,Fisetin,5.456,3.5,O=C1C(O)=C(c2ccc(O)c(O)c2)OC3=CC(O)=CC=C13,Flavonoidler,,
+15,,5.4546,,Oc1ccc(C=Cc2cc(O)cc(O)c2)c(O)c1,Stilbenoid / Kurkuminoid,Piceatannol,3510.75
+16,,5.4442,,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@H](O[C@H]([C@@H]([C@H]2O)O)O)CO)O)O)O)O,Laminarin,"Laminarin (Laminaribiose - β-1,3-Glucan Dimer)",3595.84
+17,,5.4387,,O=S(=O)(O)c1cc2cc(S(=O)(=O)O)cc(S(=O)(=O)O)c2cc1,Sülfonatlı Yapılar,"Naphthalene-1,3,6-trisulfonic acid",3641.67
+18,,5.3984,,O=C(C=Cc1ccc(O)c(OC)c1)CC(=O)C=Cc2ccc(O)c(OC)c2,Stilbenoid / Kurkuminoid,Curcumin,3995.77
+19,Curcumin,5.398,4.0,O=C(\C=C\c1ccc(O)c(OC)c1)CC(=O)\C=C\c2ccc(O)c(OC)c2,Flavonoidler,,
+20,,5.382,,CC(C)=CCc1ccc(O)c(C(=O)C=Cc2ccc(O)c(OC)c2)c1,Kalkonlar,Licochalcone A,4149.54
+21,,5.337,,Nc1cc(S(=O)(=O)O)cc2cc(S(=O)(=O)O)cc(O)c12,Sülfonatlı Yapılar,"4-Amino-5-hydroxynaphthalene-2,7-disulfonic acid",4602.57
+22,,5.2666,,COc1ccc2c(c1OC)CN3CCc4cc5OCOc5cc4C3C2,İzoşinolin Alkaloidleri,Berberine (Neutral Derivative),5412.53
+23,,5.2435,,O=C1C=Cc2cc(O)c(O)cc2O1,Kumarinler,"Esculetin (6,7-dihydroxycoumarin)",5708.21
+24,Resveratrol,5.147,7.13,Oc1ccc(/C=C/c2cc(O)cc(O)c2)cc1,Flavonoidler,,
+25,,5.1467,,Oc1ccc(C=Cc2cc(O)cc(O)c2)cc1,Stilbenoid / Kurkuminoid,Resveratrol,7133.46
+26,,5.0382,,O=C1C=Cc2ccccc2O1,Kumarinler,Coumarin (Iskelet),9157.99
+27,,4.9068,,COc1ccc2c(c1OC)CN3CCc4cc(OC)c(OC)cc4C3C2,İzoşinolin Alkaloidleri,Palmatine (Neutral Derivative),12393.67
+28,,4.8467,,O=C(C=Cc1ccccc1)c2ccccc2,Kalkonlar,Chalcone (Iskelet),14233.12
+29,Baicalein,4.58,26.28,O=C1C=C(c2ccccc2)OC3=C1C(O)=C(O)C(O)=C3,Flavonoidler,,

@@ -1,0 +1,1435 @@
+Sıra,Molekül Kodu,Molekül Adı,Kategori,SMILES,Tahmini pIC50,Tahmini IC50 (nM)
+1,CHEMBL1922294,CHEMBL1922294,Kalkon Türevleri,Cc1ccc(NC(=O)Nc2ccc(C(=O)/C=C/c3ccc(Br)cc3)cc2)cc1,7.1559,69.84
+2,CHEMBL513438,CHEMBL513438,Kalkon Türevleri,O=C(/C=C/c1ccc2c(c1)OCO2)c1c(O)cc(O)cc1O,6.9611,109.37
+3,CHEMBL445332,SALVINORIN A,İzoşinolin Alkaloidleri,COC(=O)[C@@H]1C[C@H](OC(C)=O)C(=O)[C@H]2[C@@]1(C)CC[C@H]1C(=O)O[C@H](c3ccoc3)C[C@]21C,6.8576,138.8
+4,CHEMBL1922194,CHEMBL1922194,Kalkon Türevleri,O=C(Nc1ccc(F)cc1)Nc1ccc(/C=C/C(=O)c2ccc(Cl)cc2)cc1,6.8458,142.63
+5,CHEMBL1922195,CHEMBL1922195,Kalkon Türevleri,Cc1ccc(NC(=O)Nc2ccc(/C=C/C(=O)c3ccc(Cl)cc3)cc2)cc1,6.8441,143.19
+6,CHEMBL1922295,CHEMBL1922295,Kalkon Türevleri,Cc1ccc(NC(=O)Nc2ccc(C(=O)/C=C/c3ccc(Cl)cc3)cc2)cc1,6.8441,143.19
+7,CHEMBL1922197,CHEMBL1922197,Kalkon Türevleri,Cc1ccc(C(=O)/C=C/c2ccc(NC(=O)Nc3ccc(F)cc3)cc2)cc1,6.8134,153.67
+8,CHEMBL1922198,CHEMBL1922198,Kalkon Türevleri,Cc1ccc(NC(=O)Nc2ccc(/C=C/C(=O)c3ccc(C)cc3)cc2)cc1,6.7469,179.1
+9,CHEMBL1922296,CHEMBL1922296,Kalkon Türevleri,Cc1ccc(/C=C/C(=O)c2ccc(NC(=O)Nc3ccc(C)cc3)cc2)cc1,6.7469,179.1
+10,CHEMBL365216,CHEMBL365216,Sülfonatlı & Sülfatlı Küçük Moleküller,COC(=O)[C@@H]1C[C@H](OS(C)(=O)=O)C(=O)[C@H]2[C@@]1(C)CC[C@H]1C(=O)O[C@H](c3ccoc3)C[C@]21C,6.7341,184.46
+11,CHEMBL513110,CHEMBL513110,Kalkon Türevleri,C=CCc1c(O)ccc(C(=O)/C=C/c2ccc3c(c2)OCO3)c1O,6.7123,193.95
+12,CHEMBL301267,ARTEMOTIL,Doğal Ürünler (Natural Products),CCO[C@H]1O[C@@H]2O[C@@]3(C)CC[C@H]4[C@H](C)CC[C@@H]([C@H]1C)[C@@]24OO3,6.6998,199.62
+13,CHEMBL366970,CHEMBL366970,Sülfonatlı & Sülfatlı Küçük Moleküller,C[C@@H]1C[C@@]2(NC(=O)CS2)C2(O)O[C@@H]3C[C@@]4(COS(C)(=O)=O)[C@@H](CC[C@@H]5[C@@H]4CC[C@]4(C)[C@@H](C6=CC(=O)OC6)CC[C@]54CO)C[C@H]3O[C@@H]2O1,6.6803,208.79
+14,CHEMBL135570,CHEMBL135570,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1CN(S(C)(=O)=O)c2cc(O)c(Br)cc21,6.6697,213.94
+15,CHEMBL485995,CHEMBL485995,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@H](CC(=O)OC(C)(C)C)NC(=O)OC(C)(C)C,6.6555,221.05
+16,CHEMBL691,ETHINYL ESTRADIOL,Doğal Ürünler (Natural Products),C#C[C@]1(O)CC[C@H]2[C@@H]3CCc4cc(O)ccc4[C@H]3CC[C@@]21C,6.6541,221.77
+17,CHEMBL486874,CHEMBL486874,Kalkon Türevleri,CC(C)=CCc1c(O)cc(O)c(C(=O)/C=C/c2ccc3c(c2)OCO3)c1O,6.6342,232.17
+18,CHEMBL311548,CHEMBL311548,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCOS(=O)(=O)c1ccc2nc(S(N)(=O)=O)sc2c1,6.6206,239.55
+19,CHEMBL378646,CHEMBL378646,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn(C2OC(CO[Si](C)(C)C(C)(C)C)C3(OS(=O)(=O)C=C3N)C2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCNC(=O)[C@@H]2C[C@@H](OCc3ccccc3)CN2C(=O)[C@@H](N)C(C)C)c1=O,6.5838,260.74
+20,CHEMBL175716,CHEMBL175716,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OC[C@]23C[C@H]4OC5(O)[C@@H](O[C@H](C)C[C@@]56NC(=O)CS6)O[C@@H]4C[C@@H]2CC[C@@H]2[C@@H]3CC[C@]3(C)[C@@H](C4=CC(=O)OC4)CC[C@]23CO)cc1,6.5657,271.83
+21,CHEMBL1222318,CHEMBL1222318,Doğal Ürünler (Natural Products),COC(=O)NC/C=C\c1nc(CC/C=C\C(=O)O[C@@H]2C[C@H]3C[C@H](OC)C[C@H]4O[C@@H](CC[C@@H]4C)C[C@H](/C=C/CC(C)C)OC(=O)C[C@@H](C2)O3)co1,6.5539,279.32
+22,CHEMBL452813,CHEMBL452813,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@H](C)[C@@H](OC)[C@@H]1CCCN1C(=O)OC(C)(C)C,6.553,279.9
+23,CHEMBL344679,CHEMBL344679,Sülfonatlı & Sülfatlı Küçük Moleküller,C=C[C@@]1(C)CC(=O)[C@@]2(O)[C@H](O1)C(OS(=O)(=O)c1ccc(C)cc1)C(O)[C@H]1C(C)(C)CC[C@H](O)C12C,6.5419,287.14
+24,CHEMBL1922196,CHEMBL1922196,Kalkon Türevleri,COc1cccc(NC(=O)Nc2ccc(/C=C/C(=O)c3ccc(Cl)cc3)cc2)c1,6.5242,299.09
+25,CHEMBL1627102,CHEMBL1627102,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@H](Cc1ccc(OP(=O)([O-])O)cc1)NP(=O)(O)O.[Na+],6.5008,315.65
+26,CHEMBL141624,CHEMBL141624,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1nc2ccc(OCCOS(=O)(=O)c3c(F)c(F)c(F)c(F)c3F)cc2s1,6.4979,317.76
+27,CHEMBL1922297,CHEMBL1922297,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccc(NC(=O)Nc3ccc(C)cc3)cc2)cc1,6.4969,318.49
+28,CHEMBL1922292,CHEMBL1922292,Kalkon Türevleri,COc1ccc(C(=O)/C=C/c2ccc(NC(=O)Nc3ccc(C)cc3)cc2)cc1,6.4969,318.49
+29,CHEMBL147625,CHEMBL147625,Sülfonatlı & Sülfatlı Küçük Moleküller,C=C[C@@]1(C)CC(=O)[C@]2(O)C3(C)[C@@H](O)CCC(C)(C)[C@@H]3C(O)C(OS(=O)(=O)c3ccc(C)cc3)[C@@]2(C)O1,6.4922,321.96
+30,CHEMBL3952228,CHEMBL3952228,Doğal Ürünler (Natural Products),CC[C@H](C)[C@@H]1NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](C(C)C)NC(=O)[C@H]2CSSC[C@@H](NC1=O)C(=O)N2,6.4518,353.35
+31,CHEMBL184564,CHEMBL184564,Sülfonatlı & Sülfatlı Küçük Moleküller,C=C1C[C@@H]2CC[C@@]34C[C@@H]5O[C@@H]6C(O[C@H]7CC[C@H](CC(=O)C[C@@H]8[C@@H](OC)[C@@H](C[C@H](O)COS(=O)(=O)c9ccc(C)cc9)O[C@H]8C[C@H]8O[C@@H](CC[C@@H]1O2)C[C@@H](C)C8=C)O[C@@H]7[C@@H]6O3)[C@H]5O4,6.4491,355.55
+32,CHEMBL5178842,CHEMBL5178842,Doğal Ürünler (Natural Products),C=C(CC[C@@H]1[C@@]2(C)CC[C@H](Br)C(C)(C)[C@@H]2CC[C@@]1(C)O)C(=O)CO,6.448,356.45
+33,CHEMBL184192,CHEMBL184192,Sülfonatlı & Sülfatlı Küçük Moleküller,C=C1C[C@@H]2CC[C@@]34C[C@@H]5O[C@@H]6C(O[C@H]7CC[C@H](CC(=O)C[C@@H]8[C@@H](OC)[C@@H](C[C@H](O)COS(C)(=O)=O)O[C@H]8C[C@H]8O[C@@H](CC[C@@H]1O2)C[C@@H](C)C8=C)O[C@@H]7[C@@H]6O3)[C@H]5O4,6.4294,372.05
+34,CHEMBL135190,CHEMBL135190,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1CN(S(C)(=O)=O)c2cc(O)ccc21,6.4216,378.79
+35,CHEMBL458122,CHEMBL458122,Kalkon Türevleri,O=C(/C=C/c1cccc(Br)c1)c1c(O)cc(O)cc1O,6.4164,383.35
+36,CHEMBL2375860,CHEMBL2375860,Kumarin Yapıları,Cc1cc2nc(-c3cc4cc(Br)ccc4oc3=O)[nH]c2cc1C,6.4139,385.57
+37,CHEMBL269671,ARTEMISININ,Doğal Ürünler (Natural Products),C[C@@H]1CC[C@H]2[C@@H](C)C(=O)O[C@@H]3O[C@@]4(C)CC[C@@H]1[C@]32OO4,6.4109,388.24
+38,CHEMBL379337,CHEMBL379337,Sülfonatlı & Sülfatlı Küçük Moleküller,COC(=O)C(=O)NC1=CS(=O)(=O)O[C@@]12[C@@H](COCc1ccccc1)O[C@@H](n1cc(C)c(=O)n(C)c1=O)[C@@H]2O[Si](C)(C)C(C)(C)C,6.4052,393.37
+39,CHEMBL284937,CHEMBL284937,Stilbenoidler & Kurkuminoidler,CCc1cc2c(cc1/C(C)=C/c1ccc(C(=O)O)cc1)C(C)(C)CCC2(C)C,6.3913,406.16
+40,CHEMBL2314124,CHEMBL2314124,Doğal Ürünler (Natural Products),C/C(=C\C=C\[C@@H]1[C@H]2[C@H](C)[C@@H](O)[C@H](C)C[C@@H]2C=C[C@@H]1C)C(=O)NCc1cccnc1,6.3807,416.2
+41,CHEMBL1922293,CHEMBL1922293,Kalkon Türevleri,O=C(Nc1ccccc1)Nc1ccc(C(=O)/C=C/c2ccc(Br)cc2)cc1,6.3703,426.28
+42,CHEMBL153602,CHEMBL153602,Sülfonatlı & Sülfatlı Küçük Moleküller,COC(=O)C1C(c2ccc(I)cc2)CC2CCC1N2CCCOS(C)(=O)=O,6.3701,426.48
+43,CHEMBL481,IRINOTECAN,İzoşinolin Alkaloidleri,CCc1c2c(nc3ccc(OC(=O)N4CCC(N5CCCCC5)CC4)cc13)-c1cc3c(c(=O)n1C2)COC(=O)[C@]3(O)CC,6.3696,426.97
+44,CHEMBL503466,CHEMBL503466,Stilbenoidler & Kurkuminoidler,CC[C@H](C)[C@@H]([C@@H](CC(=O)N1CCC[C@H]1[C@H](OC)[C@@H](C)C(=O)Nc1cc(/C=C\c2cc(OC)c3c(c2)OCO3)ccc1OC)OC)N(C)C(=O)[C@@H](NC(=O)[C@H](C(C)C)N(C)C)C(C)C,6.3476,449.16
+45,CHEMBL267385,CHEMBL267385,Stilbenoidler & Kurkuminoidler,Oc1ccc(C2=Cc3cc(O)ccc3C23Cc2ccc(OCCN4CCCCC4)cc2C3)cc1,6.3472,449.57
+46,CHEMBL178933,CHEMBL178933,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OC[C@]23C[C@H]4OC5(O)[C@@H](O[C@H](C)C[C@@]56N=C(N)CS6)O[C@@H]4C[C@@H]2CC[C@@H]2[C@@H]3CC[C@]3(C)[C@@H](C4=CC(=O)OC4)CC[C@]23CO)cc1,6.3427,454.26
+47,CHEMBL85115,CHEMBL85115,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)OCC1=C(C(=O)OC(C)(C)C)N2C(=O)[C@H](OS(=O)(=O)c3ccc(C)cc3)[C@H]2SC1,6.342,454.99
+48,CHEMBL556,DEFEROXAMINE,Doğal Ürünler (Natural Products),CC(=O)N(O)CCCCCNC(=O)CCC(=O)N(O)CCCCCNC(=O)CCC(=O)N(O)CCCCCN,6.3394,457.72
+49,CHEMBL5593686,CHEMBL5593686,Doğal Ürünler (Natural Products),CC1(C)[C@@H](O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)C[C@H](O)[C@@]4(C)[C@]3(C)CC[C@@H]12,6.3384,458.78
+50,CHEMBL307261,ARTENIMOL,Doğal Ürünler (Natural Products),C[C@H]1[C@@H](O)O[C@@H]2O[C@@]3(C)CC[C@H]4[C@H](C)CC[C@@H]1[C@@]24OO3,6.3314,466.23
+51,CHEMBL346251,CHEMBL346251,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ncnc2c1ncn2[C@@H]1O[C@H](COS(C)(=O)=O)[C@@H](OS(C)(=O)=O)[C@@H]1OS(C)(=O)=O,6.3295,468.27
+52,CHEMBL362565,CHEMBL362565,Sülfonatlı & Sülfatlı Küçük Moleküller,CN1C2CCC1C(C(=O)OCCOS(=O)(=O)c1ccccc1)C(c1ccc(Br)cc1)C2,6.3219,476.54
+53,CHEMBL4090697,CHEMBL4090697,Kalkon Türevleri,C=C(C)[C@H]1CC[C@](C)([C@@H](O)Cc2c(O)ccc(C(=O)/C=C/c3ccc(O)cc3)c2O)O1,6.316,483.06
+54,CHEMBL1807165,CHEMBL1807165,Doğal Ürünler (Natural Products),COC(=O)[C@@]1(C)CC[C@]2(C)CC[C@]3(C)C(=CC(=O)[C@@H]4[C@@]5(C)CCC(=O)C(C)(C)[C@@H]5CC[C@]43C)[C@@H]2C1,6.3138,485.51
+55,CHEMBL2105394,PROMESTRIENE,Doğal Ürünler (Natural Products),CCCOc1ccc2c(c1)CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H](OC)CC[C@@H]12,6.3101,489.67
+56,CHEMBL496064,NAVICULYL CAFFEATE,Doğal Ürünler (Natural Products),C[C@@H]1CC[C@@]2(C)[C@H](C)/C(=C\COC(=O)/C=C/c3ccc(O)c(O)c3)CC[C@@]12C,6.3089,491.02
+57,CHEMBL1922300,CHEMBL1922300,Kalkon Türevleri,Cc1ccc(NC(=S)Nc2ccc(C(=O)/C=C/c3ccc(Cl)cc3)cc2)cc1,6.2932,509.1
+58,CHEMBL455092,CHEMBL455092,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@H](C)[C@@H](OC)[C@@H]1CCCN1.O=C(O)C(F)(F)F,6.2855,518.2
+59,CHEMBL1790209,CHEMBL1790209,Doğal Ürünler (Natural Products),C/C=C1/NC(=O)[C@H]([C@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](NC(=O)CC(O)C(O)CCCCCCCCCC)COC(=O)[C@H]([C@H](O)CCl)NC(=O)[C@H]([C@H](O)C(=O)O)NC1=O,6.2827,521.55
+60,CHEMBL1790221,CHEMBL1790221,Doğal Ürünler (Natural Products),C/C=C1/NC(=O)[C@H]([C@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](NC(=O)CC(O)C(O)CCCCCCCCCCCC)COC(=O)[C@H]([C@H](O)CCl)NC(=O)[C@H]([C@H](O)C(=O)O)NC1=O,6.2827,521.55
+61,CHEMBL1790222,CHEMBL1790222,Doğal Ürünler (Natural Products),C/C=C1/NC(=O)[C@H]([C@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](NC(=O)CC(O)C(O)CCCCCCCCCCC)COC(=O)[C@H]([C@H](O)CCl)NC(=O)[C@H]([C@H](O)C(=O)O)NC1=O,6.2827,521.55
+62,CHEMBL436937,CHEMBL436937,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn(C2OC(CO[Si](C)(C)C(C)(C)C)C3(OS(=O)(=O)C=C3N)C2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCNC(=O)[C@@H]2CCCN2C(=O)[C@H](C)N)c1=O,6.2696,537.53
+63,CHEMBL6009379,CHEMBL6009379,Doğal Ürünler (Natural Products),CCN1C(=O)c2c([O-])c(=O)c(C(=O)NCc3cccc(Cl)c3F)cn2C[C@]12C[C@@H](OC)C2.[Na+],6.2666,541.25
+64,CHEMBL15768,CAMPHOR,Doğal Ürünler (Natural Products),CC12CCC(CC1=O)C2(C)C,6.2623,546.64
+65,CHEMBL491512,XANTHOANGELOL J,Kalkon Türevleri,CC(C)=CCCC(C)(O)CCc1c(O)ccc(C(=O)/C=C/c2ccc(O)cc2)c1O,6.2534,557.96
+66,CHEMBL2106828,NORVINISTERONE,İzoşinolin Alkaloidleri,C=C[C@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@@H]4[C@H]3CC[C@@]21C,6.2503,561.95
+67,CHEMBL5592554,CHEMBL5592554,Doğal Ürünler (Natural Products),CC1(C)C(=O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)C[C@H](O)[C@@]4(C)[C@]3(C)CC[C@@H]12,6.2478,565.2
+68,CHEMBL132579,CHEMBL132579,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1CN(S(C)(=O)=O)c2cc(OCc3ccccc3)ccc21,6.2258,594.57
+69,CHEMBL485996,CHEMBL485996,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@@H](N)CC(=O)[O-].[Na+],6.2224,599.24
+70,CHEMBL486595,CHEMBL486595,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@@H](N)Cc1ccc(O)cc1.Cl,6.2094,617.45
+71,CHEMBL269182,CHEMBL269182,Doğal Ürünler (Natural Products),CC(C)C[C@@H]1OC(=O)[C@H](C(C)C)NC(=O)[C@@H](C(C)C)OC(=O)[C@@H](C)NC(=O)[C@H](CC(C)C)OC(=O)[C@H](C(C)C)NC(=O)[C@@H](C(C)C)OC(=O)[C@@H](C)NC(=O)[C@H](CC(C)C)OC(=O)[C@H](C(C)C)NC(=O)[C@@H](C(C)C)OC(=O)[C@@H](C)NC1=O,6.2064,621.73
+72,CHEMBL5839516,CHEMBL5839516,Doğal Ürünler (Natural Products),CCN1C(=O)c2c([O-])c(=O)c(C(=O)NCc3cccc(Cl)c3F)cn2C[C@]12C[C@@H](OC)C2.[K+],6.203,626.61
+73,CHEMBL9989,CHEMBL9989,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(=O)(=O)CC(=O)NCC1OC(n2cc(C)c(=O)[nH]c2=O)CC1O,6.1998,631.25
+74,CHEMBL3707289,DIHYDROERGOCRYPTINE MESYLATE,İzoşinolin Alkaloidleri,CC(C)C[C@H]1C(=O)N2CCC[C@H]2[C@]2(O)O[C@](NC(=O)[C@@H]3C[C@@H]4c5cccc6[nH]cc(c56)C[C@H]4N(C)C3)(C(C)C)C(=O)N12.CS(=O)(=O)O,6.1948,638.56
+75,CHEMBL127409,"3,4,2',4',6'-PENTAHYDROXYCHALCONE",Kalkon Türevleri,O=C(/C=C/c1ccc(O)c(O)c1)c1c(O)cc(O)cc1O,6.1929,641.36
+76,CHEMBL327774,CHEMBL327774,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)O[C@H]1CC[C@@]2(C)C(C[C@H](OC(C)=O)[C@@]3(C)Oc4cc(-c5cccnc5)oc(=O)c4[C@H](O)C23)[C@]1(C)COS(C)(=O)=O,6.189,647.14
+77,CHEMBL89511,CHEMBL89511,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cc(=O)oc2c3c(ccc12)OC(C)(C)[C@H](OS(=O)(=O)CC12CCC(CC1=O)C2(C)C)[C@@H]3O,6.1795,661.45
+78,CHEMBL4784318,CIRTUVIVINT,İzoşinolin Alkaloidleri,CN1CCN(c2cc(C(=O)Nc3cc4cc(-c5cnn(C)c5)ccc4cn3)ccn2)CC1,6.1783,663.28
+79,CHEMBL501663,CHEMBL501663,Doğal Ürünler (Natural Products),CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B1O[C@@H]2C[C@@H]3C[C@@H](C3(C)C)[C@]2(C)O1,6.1769,665.43
+80,CHEMBL1405,ESTRONE,Doğal Ürünler (Natural Products),C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CCC2=O,6.1714,673.91
+81,CHEMBL486184,CHEMBL486184,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@@H](N)Cc1ccc(OP(=O)(O)O)cc1,6.1663,681.87
+82,CHEMBL963,OXYMORPHONE,İzoşinolin Alkaloidleri,CN1CC[C@]23c4c5ccc(O)c4O[C@H]2C(=O)CC[C@@]3(O)[C@H]1C5,6.163,687.07
+83,CHEMBL280009,CHEMBL280009,Stilbenoidler & Kurkuminoidler,CC1(O)OC(=O)C(c2ccc(F)c(F)c2)=C1c1ccc(S(C)(=O)=O)cc1,6.1573,696.15
+84,CHEMBL456682,CHEMBL456682,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@H](Cc1ccc(OC(C)(C)C)cc1)NC(=O)OCc1ccccc1,6.1566,697.27
+85,CHEMBL4847579,CHEMBL4847579,Kalkon Türevleri,CC(C)(O)[C@H](O)Cc1cc(C(=O)/C=C/c2ccc(O)c(O)c2)c(O)cc1O,6.1549,700.0
+86,CHEMBL5765979,CHEMBL5765979,Doğal Ürünler (Natural Products),CCN1C(=O)c2c(O)c(=O)c(C(=O)NCc3cccc(Cl)c3F)cn2C[C@]12C[C@@H](OC)C2,6.1541,701.29
+87,CHEMBL6052881,CHEMBL6052881,Doğal Ürünler (Natural Products),COC[C@H]1C[C@]2(CN(C)C(=O)c3c(OC(=O)/C=C/C(=O)O)c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1,6.1494,708.92
+88,CHEMBL48577,CHEMBL48577,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCC/C=C1\CC(CO)(COS(C)(=O)=O)OC1=O,6.1483,710.72
+89,CHEMBL378037,CHEMBL378037,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn(C2OC(CO[Si](C)(C)C(C)(C)C)C3(OS(=O)(=O)C=C3N)C2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCNC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)C(C)C)c1=O,6.144,717.79
+90,CHEMBL5976464,CHEMBL5976464,Doğal Ürünler (Natural Products),COC[C@H]1C[C@]2(CN(C)C(=O)c3c(O)c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1,6.132,737.9
+91,CHEMBL3601411,TEGAVIVINT,İzoşinolin Alkaloidleri,C[C@@H]1C[C@H](C)CN(S(=O)(=O)c2ccc3c(c2)C(=NO)c2cc(S(=O)(=O)N4C[C@H](C)C[C@H](C)C4)ccc2C3=NO)C1,6.1299,741.48
+92,CHEMBL5171180,CHEMBL5171180,Doğal Ürünler (Natural Products),C=C(C=O)CC[C@@H]1[C@@]2(C)CC[C@H](Br)C(C)(C)[C@@H]2CC[C@@]1(C)O,6.1269,746.62
+93,CHEMBL4297639,LORECIVIVINT,İzoşinolin Alkaloidleri,CC(C)CC(=O)Nc1cncc(-c2ccc3[nH]nc(-c4nc5cncc(-c6cccc(F)c6)c5[nH]4)c3c2)c1,6.1265,747.31
+94,CHEMBL462787,CHEMBL462787,Kalkon Türevleri,C=CCc1c(O)ccc(C(=O)/C=C/c2ccc(O)cc2)c1O,6.1227,753.88
+95,CHEMBL273340,CHEMBL273340,Stilbenoidler & Kurkuminoidler,CC1(O)OC(=O)C(c2cccc(F)c2)=C1c1ccc(S(C)(=O)=O)cc1,6.1172,763.48
+96,CHEMBL331733,CHEMBL331733,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1cc2c(cc1OC)S(=O)(=O)OC(C(=O)N[C@H](C=O)CC(C)C)C2,6.1138,769.48
+97,CHEMBL493512,CHEMBL493512,Doğal Ürünler (Natural Products),CC1(C)C(=O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@@H]12,6.1135,770.02
+98,CHEMBL297462,CHEMBL297462,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn(C2CC(F)C(COS(C)(=O)=O)O2)c(=O)[nH]c1=O,6.1108,774.82
+99,CHEMBL4853510,CHEMBL4853510,Kalkon Türevleri,CC(C)(O)[C@H](O)Cc1cc(C(=O)/C=C/c2ccc(O)cc2)c(O)cc1O,6.1102,775.89
+100,CHEMBL135,ESTRADIOL,Doğal Ürünler (Natural Products),C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CC[C@@H]2O,6.102,790.68
+101,CHEMBL458837,CHEMBL458837,Kalkon Türevleri,C=CCc1c(O)cc(O)c(C(=O)/C=C/c2ccc(O)cc2)c1O,6.1014,791.77
+102,CHEMBL418079,CHEMBL418079,Sülfonatlı & Sülfatlı Küçük Moleküller,CC[C@H]1OC(=O)C[C@@H](O)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)[C@@H](O)[C@H](N(C)C)[C@H]2O)[C@@H](CCOS(=O)(=O)c2ccc(C)cc2)C[C@@H](C)C(=O)/C=C/C(C)=C/[C@@H]1CO[C@@H]1O[C@H](C)[C@@H](O)[C@@H](OC)[C@H]1OC,6.1005,793.41
+103,CHEMBL4211931,CHEMBL4211931,Doğal Ürünler (Natural Products),CCCCCCC[C@H](CCCCCCCCCC[C@H](O)[C@H](O)CC[C@H](O)[C@H](O)CCOC[C@H](O)CO)OC(C)=O,6.1,794.33
+104,CHEMBL44271,CHEMBL44271,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)c1ccc(N2CC(COS(=O)(=O)c3ccc(C)cc3)OC2=O)cc1,6.0962,801.31
+105,CHEMBL23245,CHEMBL23245,Stilbenoidler & Kurkuminoidler,CS(=O)(=O)c1ccc(C2=C(c3cccc(F)c3)C(=O)CC2)cc1,6.0953,802.97
+106,CHEMBL257485,CHEMBL257485,Kumarin Yapıları,O=c1ccc2c(Br)c(S(=O)(=O)N3CCNCC3)ccc2o1,6.0927,807.79
+107,CHEMBL42131,CHEMBL42131,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(=O)c(/C(C)=N/OCC)c(O)oc3c2C)OC(C)(C)[C@@H]1OC,6.092,809.1
+108,CHEMBL398707,HYDROMORPHONE,İzoşinolin Alkaloidleri,CN1CC[C@]23c4c5ccc(O)c4O[C@H]2C(=O)CC[C@H]3[C@H]1C5,6.0909,811.15
+109,CHEMBL5773713,CHEMBL5773713,Doğal Ürünler (Natural Products),COC[C@H]1C[C@]2(CN(C)C(=O)c3c(OC(C)=O)c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1,6.0895,813.77
+110,CHEMBL165643,BROVINCAMINE,İzoşinolin Alkaloidleri,CC[C@]12CCCN3CCc4c(n(c5cc(Br)ccc45)[C@@](O)(C(=O)OC)C1)[C@@H]32,6.0875,817.52
+111,CHEMBL36464,CHEMBL36464,Stilbenoidler & Kurkuminoidler,C/C(=C\c1ccc(C(=O)O)cc1)c1cc2c(cc1Cl)C(C)(C)CCC2(C)C,6.0811,829.66
+112,CHEMBL80,NALOXONE,Doğal Ürünler (Natural Products),C=CCN1CC[C@]23c4c5ccc(O)c4O[C@H]2C(=O)CC[C@@]3(O)[C@H]1C5,6.0791,833.49
+113,CHEMBL22812,CHEMBL22812,Stilbenoidler & Kurkuminoidler,CS(=O)(=O)c1ccc(C2=C(c3ccc(F)cc3)C(=O)CC2)cc1,6.0772,837.14
+114,CHEMBL134507,CHEMBL134507,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1CN(S(C)(=O)=O)c2cc(O)c([N+](=O)[O-])cc21,6.0755,840.43
+115,CHEMBL4105101,CHEMBL4105101,Kumarin Yapıları,NS(=O)(=O)Oc1ccc2cc(-c3ccc(NC(=O)c4c(F)c(F)c(F)c(F)c4F)cc3)c(=O)oc2c1,6.0736,844.11
+116,CHEMBL447074,CHEMBL447074,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c3c(c2)OCO3)cc1NC(=O)[C@H](Cc1ccc(OP(=O)(OCc2ccccc2)OCc2ccccc2)cc1)NC(=O)OCc1ccccc1,6.0731,845.08
+117,CHEMBL168031,CHEMBL168031,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)(C)NC(=O)N1N=C(OS(C)(=O)=O)CC1(C)C,6.0676,855.85
+118,CHEMBL408333,CHEMBL408333,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn(C2OC(CO[Si](C)(C)C(C)(C)C)C3(OS(=O)(=O)C=C3N)C2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCNC(=O)[C@H]2CCCN2C(=O)[C@@H](N)C(C)C)c1=O,6.0674,856.25
+119,CHEMBL438175,CHEMBL438175,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn(C2OC(CO[Si](C)(C)C(C)(C)C)C3(OS(=O)(=O)C=C3N)C2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCNC(=O)[C@@H]2CCCN2C(=O)[C@@H](N)C(C)C)c1=O,6.0674,856.25
+120,CHEMBL462984,CHEMBL462984,Kalkon Türevleri,C=CCc1cc(O)cc(C(=O)/C=C/c2ccc(O)cc2)c1O,6.065,860.99
+121,CHEMBL486183,JAVANISIDE,Doğal Ürünler (Natural Products),C=C[C@H]1[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)OC=C2C(=O)N3CC[C@@]4(C(=O)Nc5ccccc54)[C@H]3C[C@H]21,6.0593,872.37
+122,CHEMBL194281,CHEMBL194281,Kalkon Türevleri,O=C(Nc1ccccc1)Nc1ccc(C(=O)/C=C/c2ccc(Cl)cc2)cc1,6.0585,873.98
+123,CHEMBL517510,CHEMBL517510,Kalkon Türevleri,Cc1ccc(/C=C/C(=O)c2cc(OCC(C)C)ccc2O)s1,6.0545,882.06
+124,CHEMBL1790214,CHEMBL1790214,Doğal Ürünler (Natural Products),C/C=C1/NC(=O)[C@H]([C@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](NC(=O)CC(O)CCCCCCCCCCCCC)COC(=O)[C@H]([C@H](O)CCl)NC(=O)[C@H]([C@H](O)C(=O)O)NC1=O,6.0508,889.61
+125,CHEMBL1790220,CHEMBL1790220,Doğal Ürünler (Natural Products),C/C=C1/NC(=O)[C@H]([C@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](NC(=O)CC(O)CCCCCCCCC)COC(=O)[C@H]([C@H](O)CCl)NC(=O)[C@H]([C@H](O)C(=O)O)NC1=O,6.0508,889.61
+126,CHEMBL1790223,CHEMBL1790223,Doğal Ürünler (Natural Products),C/C=C1/NC(=O)[C@H]([C@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](CCN)NC(=O)[C@@H](NC(=O)CC(O)CCCCCCCCCCC)COC(=O)[C@H]([C@H](O)CCl)NC(=O)[C@H]([C@H](O)C(=O)O)NC1=O,6.0508,889.61
+127,CHEMBL5435071,CHEMBL5435071,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2c(O)cc(O[C@@H]3O[C@H](CO[C@@H]4O[C@@H](C)[C@H](O)[C@@H](O)[C@H]4O)[C@@H](O)[C@H](O)[C@H]3O)cc2OC)cc1O,6.0475,896.4
+128,CHEMBL338066,"4,2',4',6'-TETRAHYDROXYCHALCONE",Kalkon Türevleri,O=C(/C=C/c1ccc(O)cc1)c1c(O)cc(O)cc1O,6.0456,900.33
+129,CHEMBL4161959,CHEMBL4161959,Doğal Ürünler (Natural Products),CC(C)=CCC[C@H](C)[C@@H]1C=C[C@]2(C(=O)O)[C@@H](CC(C)=C[C@H]2/C=C(\C)C2CCC(C(=O)O)CC2)C1,6.0451,901.36
+130,CHEMBL160783,CHEMBL160783,Sülfonatlı & Sülfatlı Küçük Moleküller,O=C1CS(=O)(=O)OC12C1CC3CC(C1)CC2C3,6.0434,904.9
+131,CHEMBL282924,CHEMBL282924,Stilbenoidler & Kurkuminoidler,CS(=O)(=O)c1ccc(C2=C(c3cc(Cl)cc(Cl)c3)C(=O)CC2)cc1,6.0427,906.36
+132,CHEMBL27137,CHEMBL27137,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)O[C@@H]2[C@@H](CO[C@@]3(COS(C)(=O)=O)OC(C)(C)O[C@@H]23)O1,6.0353,921.93
+133,CHEMBL49945,CHEMBL49945,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCCCS(=O)(=O)OCC1(CO)CCC(=O)O1,6.0352,922.15
+134,CHEMBL193482,ESTRIOL,Doğal Ürünler (Natural Products),C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1C[C@@H](O)[C@@H]2O,6.0317,929.61
+135,CHEMBL262176,CHEMBL262176,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn(C2OC(CO[Si](C)(C)C(C)(C)C)C3(OS(=O)(=O)C=C3N)C2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCNC(=O)[C@@H]2CCCN2C(=O)[C@@H](NC(=O)OCc2ccccc2)C(C)C)c1=O,6.029,935.41
+136,CHEMBL373290,CHEMBL373290,Kalkon Türevleri,Cc1ccc(/C=C/C(=O)c2ccc(NC(=O)Nc3ccccc3)cc2)cc1,6.0261,941.67
+137,CHEMBL143271,CHEMBL143271,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)CC(=O)C=C(OS(=O)(=O)C(F)(F)F)C1,6.0231,948.2
+138,CHEMBL140370,CHEMBL140370,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1nc2ccc(OCCOS(=O)(=O)C(F)(F)F)cc2s1,6.0215,951.7
+139,CHEMBL3545233,PAVINETANT,İzoşinolin Alkaloidleri,CC[C@H](NC(=O)c1c(NS(C)(=O)=O)c(-c2ccccc2)nc2ccccc12)c1ccccc1,6.0209,953.02
+140,CHEMBL561240,ANTIPROTEALIDE,Doğal Ürünler (Natural Products),CC(C)[C@H](O)[C@@]12NC(=O)[C@H](CCCl)[C@]1(C)OC2=O,6.0202,954.55
+141,CHEMBL684,DIETHYLCARBAMAZINE,Doğal Ürünler (Natural Products),CCN(CC)C(=O)N1CCN(C)CC1,6.0183,958.74
+142,CHEMBL430632,CHEMBL430632,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1c(F)cc(NC(=O)N[C@@H](CCCC(=O)O)C(=O)O)cc1F,6.0181,959.18
+143,CHEMBL1091679,POLYMYXIN B OCTAPEPTIDE,Doğal Ürünler (Natural Products),CC(C)C[C@@H]1NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CCN)NC(=O)[C@@H](NC(=O)[C@@H](N)CCN)CCNC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCN)NC1=O,6.0157,964.5
+144,CHEMBL478455,CHEMBL478455,Kalkon Türevleri,CCCOc1ccc(O)c(C(=O)/C=C/c2ccc(C)s2)c1,6.0136,969.17
+145,CHEMBL503565,VINBARBITAL,İzoşinolin Alkaloidleri,CC/C=C(\C)C1(CC)C(=O)NC(=O)NC1=O,5.9998,1000.46
+146,CHEMBL379255,CHEMBL379255,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C(/C=C/CO)=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)[nH]c1=O,5.9942,1013.44
+147,CHEMBL140692,CHEMBL140692,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1ccc(CCOS(=O)(=O)c2c(F)c(F)c(F)c(F)c2F)cc1,5.9894,1024.71
+148,CHEMBL509891,CHEMBL509891,Kumarin Yapıları,CC1CCN(C(=O)c2cc3ccccc3oc2=O)CC1,5.9852,1034.67
+149,CHEMBL1922191,CHEMBL1922191,Kalkon Türevleri,O=C(Nc1ccc(F)cc1)Nc1ccc(/C=C/C(=O)c2ccccc2)cc1,5.9833,1039.2
+150,CHEMBL302378,CHEMBL302378,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)[C@H](C(=O)OCc2ccccc2)N2C(=O)[C@H](OS(=O)(=O)C(F)(F)F)[C@H]2S1(=O)=O,5.983,1039.92
+151,CHEMBL342026,CHEMBL342026,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1nc2ccc(OCCOS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc2s1,5.9817,1043.04
+152,CHEMBL1922192,CHEMBL1922192,Kalkon Türevleri,Cc1ccc(NC(=O)Nc2ccc(/C=C/C(=O)c3ccccc3)cc2)cc1,5.9815,1043.52
+153,CHEMBL52329,CHEMBL52329,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCC/C=C1\CC(CO)(COC(C)=O)OS1(=O)=O,5.9681,1076.22
+154,CHEMBL168127,CHEMBL168127,Sülfonatlı & Sülfatlı Küçük Moleküller,CCOC(=O)N1N=C(OS(C)(=O)=O)CC1(C)C,5.9653,1083.18
+155,CHEMBL509131,CHEMBL509131,Kumarin Yapıları,Cc1ccccc1N1CCN(C(=O)c2cc3ccccc3oc2=O)CC1,5.9636,1087.43
+156,CHEMBL300837,CHEMBL300837,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OC(F)(F)F)c1ccc(C2CC3CCC2N3)cn1,5.963,1088.93
+157,CHEMBL4857922,CHEMBL4857922,Kalkon Türevleri,CC1(C)O[C@H]1Cc1cc(C(=O)/C=C/c2ccc(O)c(O)c2)c(O)cc1O,5.9628,1089.43
+158,CHEMBL166781,CHEMBL166781,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)CC(OS(C)(=O)=O)=NN1C(=O)NC1CCCCC1,5.9559,1106.88
+159,CHEMBL212868,CHEMBL212868,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N=C(N)N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)[nH]c1=O,5.9526,1115.32
+160,CHEMBL169275,CHEMBL169275,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCCCC(CCOS(C)(=O)=O)COS(C)(=O)=O,5.9509,1119.7
+161,CHEMBL2408767,CHEMBL2408767,Kumarin Yapıları,O=C(c1ccc(O)cc1)c1cc2cc(Br)ccc2oc1=O,5.9494,1123.57
+162,CHEMBL353824,CHEMBL353824,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OCCOCCOCCN[C@@H]2CC[C@@]3(O)C4Cc5ccc(O)c6c5C3(CCN4CC3CC3)[C@H]2O6)cc1,5.9468,1130.32
+163,CHEMBL1922301,CHEMBL1922301,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccc(NC(=S)Nc3ccc(C)cc3)cc2)cc1,5.946,1132.4
+164,CHEMBL3338401,CHEMBL3338401,Kalkon Türevleri,CC(C)(O)/C=C/CC1(C)C=Cc2c(O)c(C(=O)/C=C/c3cc(O)ccc3O)cc(O)c2O1,5.945,1135.01
+165,CHEMBL96292,IMPROSULFAN,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCCNCCCOS(C)(=O)=O,5.9394,1149.74
+166,CHEMBL8769,CHEMBL8769,Stilbenoidler & Kurkuminoidler,CC(=O)Nc1ccc(/C=C/c2ccc(C#N)cc2)cc1,5.9394,1149.74
+167,CHEMBL76240,CHEMBL76240,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OCCNP2(=O)OCCCN2CCCl)cc1,5.9369,1156.38
+168,CHEMBL445417,CHEMBL445417,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn(C2OC(CO[Si](C)(C)C(C)(C)C)C3(OS(=O)(=O)C=C3N)C2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCNC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H](N)C(C)C)c1=O,5.9293,1176.79
+169,CHEMBL160780,CHEMBL160780,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ncnc2c1ncn2[C@@H]1O[C@H](COS(=O)(=O)c2ccc(C)cc2)[C@@H](OS(=O)(=O)c2ccc(C)cc2)[C@@H]1OS(=O)(=O)c1ccc(C)cc1,5.9285,1178.96
+170,CHEMBL140481,CHEMBL140481,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1nc2ccc(OCCOS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc2s1,5.9223,1195.91
+171,CHEMBL167353,CHEMBL167353,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)CC(OS(C)(=O)=O)=NN1S(C)(=O)=O,5.9207,1200.33
+172,CHEMBL4862235,CHEMBL4862235,Kalkon Türevleri,CC1(C)O[C@H]1Cc1cc(C(=O)/C=C/c2ccc(O)cc2)c(O)cc1O,5.9181,1207.54
+173,CHEMBL3037903,CHEMBL3037903,İzoşinolin Alkaloidleri,COC(=O)[C@@]12C[C@@H]3C[C@@H]([C@H](C)O)[C@@H]1NCCc1c2n(c2cc(OC)ccc12)[C@H]3O,5.9135,1220.39
+174,CHEMBL111,RIMONABANT,Doğal Ürünler (Natural Products),Cc1c(C(=O)NN2CCCCC2)nn(-c2ccc(Cl)cc2Cl)c1-c1ccc(Cl)cc1,5.9124,1223.49
+175,CHEMBL167254,CHEMBL167254,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC1CN(c2c(F)cc3c(=O)c(C(=O)O)cn(C4CC4)c3c2F)C1,5.9085,1234.53
+176,CHEMBL563697,CHEMBL563697,Stilbenoidler & Kurkuminoidler,C=CCN1CCN(C(=O)c2ccc(/C=C/c3ccc(O)c(O)c3)cc2)CC1,5.9054,1243.37
+177,CHEMBL352924,CHEMBL352924,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCNS(=O)(=O)N1N=C(OS(C)(=O)=O)CC1(C)C,5.904,1247.38
+178,CHEMBL550125,CHEMBL550125,Stilbenoidler & Kurkuminoidler,CC1CCN(C(=O)c2ccc(/C=C/c3ccc(O)c(O)c3)cc2)CC1,5.9007,1256.9
+179,CHEMBL4216725,CHEMBL4216725,Kalkon Türevleri,O=C(/C=C/c1ccc(O)cc1)O[C@H]1[C@H](O)[C@@H](O)[C@H](Oc2cc(O)c(O)c(C(=O)/C=C/c3ccc(O)cc3)c2)O[C@@H]1CO,5.9004,1257.77
+180,CHEMBL2234675,CHEMBL2234675,Kumarin Yapıları,CC(=O)Nc1cccc(OCc2cc(=O)oc3ccc(Br)cc23)c1,5.8992,1261.25
+181,CHEMBL182120,VOACANGINE,İzoşinolin Alkaloidleri,CC[C@H]1C[C@@H]2CN3CCc4c([nH]c5ccc(OC)cc45)[C@](C(=O)OC)(C2)[C@H]13,5.8991,1261.54
+182,CHEMBL428420,CHEMBL428420,Kalkon Türevleri,C=C(C)C(O)Cc1c(O)ccc(C(=O)/C=C/c2ccc(O)cc2)c1O,5.8991,1261.54
+183,CHEMBL424185,CHEMBL424185,Sülfonatlı & Sülfatlı Küçük Moleküller,C[C@]12CC=C3C(CCC4=CC(=O)CC[C@@]43CCOS(C)(=O)=O)C1CCC2=O,5.8884,1293.0
+184,CHEMBL478457,CHEMBL478457,Kalkon Türevleri,CCCCOc1ccc(O)c(C(=O)/C=C/c2ccc(C)s2)c1,5.8883,1293.3
+185,CHEMBL308086,DUOCARMYCIN,Doğal Ürünler (Natural Products),COC(=O)c1cc2c([nH]1)C(=O)C=C1N(C(=O)c3cc4cc(OC)c(OC)c(OC)c4[nH]3)C[C@H]3C[C@]123,5.8878,1294.79
+186,CHEMBL142677,CHEMBL142677,Sülfonatlı & Sülfatlı Küçük Moleküller,O=C1OCC/C1=C\OS(=O)(=O)C(F)(F)F,5.8873,1296.28
+187,CHEMBL1275,PERGOLIDE MESYLATE,İzoşinolin Alkaloidleri,CCCN1C[C@H](CSC)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21.CS(=O)(=O)O,5.8838,1306.77
+188,CHEMBL4250953,CHEMBL4250953,Doğal Ürünler (Natural Products),COc1cc(-c2nnc(O)n2C)ccc1Nc1ncc2ccnc(NCC(C)(C)C)c2n1,5.8832,1308.58
+189,CHEMBL86682,CHEMBL86682,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)O[C@@H]2C[C@H](C(=O)N[C@H](C=O)Cc3ccccc3)N(S(=O)(=O)c3ccccc3)C2)cc1,5.8819,1312.5
+190,CHEMBL86712,CHEMBL86712,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)O[C@H]2C[C@H](C(=O)N[C@H](C=O)Cc3ccccc3)N(S(=O)(=O)c3ccc(C)cc3)C2)cc1,5.8819,1312.5
+191,CHEMBL253467,ISOBAVACHALCONE,Kalkon Türevleri,CC(C)=CCc1c(O)ccc(C(=O)/C=C/c2ccc(O)cc2)c1O,5.8817,1313.11
+192,CHEMBL1743263,DIHYDROERGOCRYPTINE,İzoşinolin Alkaloidleri,CC(C)C[C@H]1C(=O)N2CCC[C@H]2[C@]2(O)O[C@](NC(=O)[C@@H]3C[C@@H]4c5cccc6[nH]cc(c56)C[C@H]4N(C)C3)(C(C)C)C(=O)N12,5.8786,1322.51
+193,CHEMBL371116,CHEMBL371116,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccc(NC(=O)Nc3ccccc3)cc2)cc1,5.8786,1322.51
+194,CHEMBL3338399,CHEMBL3338399,Kalkon Türevleri,C=C(C)C(O)CCC1(C)C=Cc2c(O)c(C(=O)/C=C/c3cc(O)ccc3O)cc(O)c2O1,5.8784,1323.12
+195,CHEMBL476915,CHEMBL476915,Kalkon Türevleri,Cc1ccc(/C=C/C(=O)c2ccc(O)c(O)c2O)s1,5.8764,1329.23
+196,CHEMBL263410,CHEMBL263410,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1CN(S(C)(=O)=O)c2cc(OCc3ccccc3)c(Br)cc21,5.8754,1332.29
+197,CHEMBL518424,CHEMBL518424,Kalkon Türevleri,CCOc1ccc(O)c(C(=O)/C=C/c2ccc(C)s2)c1,5.8731,1339.37
+198,CHEMBL17537,CHEMBL17537,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OCCCl)c1c(F)c(F)c(F)c(F)c1F,5.8725,1341.22
+199,CHEMBL274858,CHEMBL274858,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)N(C)CC#CCN1CCC(OS(C)(=O)=O)C1,5.8724,1341.53
+200,CHEMBL6068012,FOVINACICLIB,İzoşinolin Alkaloidleri,CN1CCN(C2CCN(c3ccc(Nc4ncc5sc(C(=O)N(C)C)c(C6CCCC6)c5n4)nc3)CC2)CC1,5.869,1352.07
+201,CHEMBL487037,CHEMBL487037,Kalkon Türevleri,CC(C)=CCc1c(O)cc(O)c(C(=O)/C=C/c2ccc(Cl)cc2)c1O,5.8667,1359.25
+202,CHEMBL109357,CHEMBL109357,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCCCCC(=O)C1=C(O)O[C@H](COS(C)(=O)=O)C1=O,5.8658,1362.07
+203,CHEMBL5919712,CHEMBL5919712,Doğal Ürünler (Natural Products),COC[C@H]1C[C@@]2(CN(C)C(=O)c3c(OCc4ccccc4)c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1,5.86,1380.38
+204,CHEMBL5813652,CHEMBL5813652,Doğal Ürünler (Natural Products),COC[C@H]1C[C@]2(CN(C)C(=O)c3c(OCc4ccccc4)c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1,5.86,1380.38
+205,CHEMBL263212,CHEMBL263212,Stilbenoidler & Kurkuminoidler,C=CCOc1ccc2c(c1)CCc1ccccc1/C(CC)=C\2c1ccc(O)cc1,5.8574,1388.67
+206,CHEMBL1091680,POLYMYXIN B HEPTAPEPTIDE,Doğal Ürünler (Natural Products),CC(C)C[C@@H]1NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CCN)NC(=O)[C@@H](N)CCNC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCN)NC1=O,5.8551,1396.05
+207,CHEMBL551603,CHEMBL551603,Stilbenoidler & Kurkuminoidler,O=C(O)C(F)(F)F.O=C(O)CNNc1ccc(/C=C/c2cc(F)cc(F)c2)cc1,5.8519,1406.37
+208,CHEMBL277118,CHEMBL277118,Stilbenoidler & Kurkuminoidler,CSc1ccc(C2=C(c3ccc(S(C)(=O)=O)cc3)C(C)(O)OC2=O)cc1,5.8458,1426.26
+209,CHEMBL51992,CHEMBL51992,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCCC(=O)OCC1(CO)CCS(=O)(=O)O1,5.8456,1426.92
+210,CHEMBL1777849,CHEMBL1777849,Kumarin Yapıları,O=c1oc2c(O)cc(Br)cc2cc1-c1ccc(O)cc1,5.8445,1430.54
+211,CHEMBL5095206,25-HYDROXYERGOCALCIFEROL-,İzoşinolin Alkaloidleri,C=C1CC[C@H](O)C/C1=C/C=C1\CCC[C@]2(C)[C@@H]([C@H](C)/C=C/[C@H](C)C(C)(C)O)CC[C@@H]12,5.8392,1448.1
+212,CHEMBL314853,CHEMBL314853,Sülfonatlı & Sülfatlı Küçük Moleküller,O=C[C@H](Cc1ccccc1)NC(=O)[C@H]1C[C@H](OS(=O)(=O)c2ccccc2)CN1S(=O)(=O)c1ccccc1,5.8357,1459.82
+213,CHEMBL87146,CHEMBL87146,Sülfonatlı & Sülfatlı Küçük Moleküller,O=C[C@H](Cc1ccccc1)NC(=O)[C@@H]1C[C@@H](OS(=O)(=O)c2ccccc2)CN1S(=O)(=O)c1ccccc1,5.8357,1459.82
+214,CHEMBL357682,CHEMBL357682,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)O/C=C1\CCOC1=O,5.8354,1460.83
+215,CHEMBL329584,CHEMBL329584,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)O[C@H]1CC[C@@]2(C)C(C[C@H](OC(C)=O)[C@@]3(C)Oc4cc(-c5cccnc5)oc(=O)c4[C@H](O)C23)[C@]1(C)COS(=O)(=O)c1ccccc1,5.8302,1478.43
+216,CHEMBL2110773,CIMETROPIUM,İzoşinolin Alkaloidleri,C[N+]1(CC2CC2)[C@@H]2C[C@@H](OC(=O)[C@H](CO)c3ccccc3)C[C@H]1[C@@H]1O[C@@H]12,5.8299,1479.45
+217,CHEMBL5314431,ZAMAPORVINT,İzoşinolin Alkaloidleri,Cc1c(-c2ccnc(C(F)(F)F)c2)ncn1CC(=O)Nc1ccc(-c2cnccn2)cn1,5.8268,1490.05
+218,CHEMBL5742760,CHEMBL5742760,Doğal Ürünler (Natural Products),CN[C@@H](C)C(=O)N[C@H]1CCS[C@H]2CC(C)(C)C(C(=O)N[C@@H]3CCCc4ccccc43)N2C1=O,5.8267,1490.39
+219,CHEMBL3402550,CHEMBL3402550,Kalkon Türevleri,CCOC1c2c(OC)ccc(C(=O)/C=C/c3ccc(O)cc3)c2OC1C(C)(C)O,5.8259,1493.14
+220,CHEMBL4080965,CHEMBL4080965,Kumarin Yapıları,O=c1ccc2ccc(-c3ccncc3)cc2o1,5.8259,1493.14
+221,CHEMBL476786,CHEMBL476786,Kalkon Türevleri,CCCCCOc1ccc(O)c(C(=O)/C=C/c2ccc(C)s2)c1,5.8214,1508.69
+222,CHEMBL1922193,CHEMBL1922193,Kalkon Türevleri,COc1cccc(NC(=O)Nc2ccc(/C=C/C(=O)c3ccccc3)cc2)c1,5.8201,1513.21
+223,CHEMBL1618102,BUTYLSCOPOLAMINE,İzoşinolin Alkaloidleri,CCCC[N+]1(C)[C@@H]2C[C@@H](OC(=O)[C@H](CO)c3ccccc3)C[C@H]1[C@@H]1O[C@@H]12,5.8194,1515.65
+224,CHEMBL1201748,CABAZITAXEL,İzoşinolin Alkaloidleri,CO[C@H]1C(=O)[C@]2(C)[C@@H](OC)C[C@H]3OC[C@@]3(OC(C)=O)[C@H]2[C@H](OC(=O)c2ccccc2)[C@]2(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)OC(C)(C)C)c3ccccc3)C(C)=C1C2(C)C,5.8182,1519.85
+225,CHEMBL1668,RESCINNAMINE,İzoşinolin Alkaloidleri,COC(=O)[C@H]1[C@H]2C[C@@H]3c4[nH]c5cc(OC)ccc5c4CCN3C[C@H]2C[C@@H](OC(=O)/C=C/c2cc(OC)c(OC)c(OC)c2)[C@@H]1OC,5.8168,1524.75
+226,CHEMBL188796,CHEMBL188796,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OCCc2scnc2C(=O)Nc2nccs2)cc1,5.8164,1526.16
+227,CHEMBL139763,CHEMBL139763,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1ccc(COS(=O)(=O)c2c(F)c(F)c(F)c(F)c2F)cc1,5.8144,1533.2
+228,CHEMBL4163760,CHEMBL4163760,Doğal Ürünler (Natural Products),N=C(N)NCC/C=C(\NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](CCCN)NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)[C@@H](O)CN)[C@@H](O)CN)C(=O)N[C@@H](CCCCN)C(=O)NCCCCN,5.8137,1535.68
+229,CHEMBL1835226,CHEMBL1835226,Kumarin Yapıları,CC(=O)COc1ccc2oc(=O)c(-c3ccc(C)cc3)cc2c1,5.8131,1537.8
+230,CHEMBL59691,CHEMBL59691,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)(C)C(=O)OCOC(=O)[C@@H]1N2C(=O)[C@H](OS(=O)(=O)C(F)(F)F)[C@H]2S(=O)(=O)C1(C)C,5.8118,1542.41
+231,CHEMBL478456,CHEMBL478456,Kalkon Türevleri,Cc1ccc(/C=C/C(=O)c2cc(OC(C)C)ccc2O)s1,5.8088,1553.1
+232,CHEMBL3633589,CHEMBL3633589,Kalkon Türevleri,C=C(CCC=C(C)C)C(O)Cc1c(O)ccc(C(=O)/C=C/c2ccc(O)cc2)c1O,5.8066,1560.99
+233,CHEMBL354008,CHEMBL354008,Sülfonatlı & Sülfatlı Küçük Moleküller,C=CCNC(=O)N1N=C(OS(C)(=O)=O)CC1(C)C,5.8052,1566.03
+234,CHEMBL453853,CHEMBL453853,Kumarin Yapıları,O=C(c1ccc(Cl)cc1)N1CCN(C(=O)c2cc3ccccc3oc2=O)CC1,5.8048,1567.47
+235,CHEMBL139679,CHEMBL139679,Kalkon Türevleri,O=C(/C=C/c1ccc(Cl)cc1)c1ccc(O)cc1O,5.8044,1568.92
+236,CHEMBL80596,CHEMBL80596,Doğal Ürünler (Natural Products),CC(C)(C)OC(=O)N1C[C@H]2C[C@@]23C1=CC(=O)c1ccccc13,5.801,1581.25
+237,CHEMBL187299,CHEMBL187299,Sülfonatlı & Sülfatlı Küçük Moleküller,CN1C2CCC1C(C(=O)OCCOS(=O)(=O)c1ccccc1)C(c1ccc(I)cc1)C2,5.7985,1590.38
+238,CHEMBL161737,CHEMBL161737,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)CS(=O)(=O)OCCBr,5.7983,1591.11
+239,CHEMBL351516,CHEMBL351516,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)NC(=O)N1N=C(OS(C)(=O)=O)CC1C(C)C,5.797,1595.88
+240,CHEMBL104424,CHEMBL104424,Sülfonatlı & Sülfatlı Küçük Moleküller,CCN1CCC[C@@H](c2cccc(S(=O)(=O)OC(F)(F)F)c2)C1,5.7964,1598.09
+241,CHEMBL303961,CHEMBL303961,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)(C)C(=O)OCOC(=O)[C@@H]1N2C(=O)[C@H](OS(C)(=O)=O)[C@H]2S(=O)(=O)C1(C)C,5.7959,1599.93
+242,CHEMBL4297290,TOVINONTRINE,İzoşinolin Alkaloidleri,C[C@@H]1CN(Cc2ncccn2)C[C@H]1c1cn2c(C3CCOCC3)ncc2c(=O)[nH]1,5.788,1629.3
+243,CHEMBL70,MORPHINE,İzoşinolin Alkaloidleri,CN1CC[C@]23c4c5ccc(O)c4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5,5.7863,1635.69
+244,CHEMBL1892145,VINBURNINE,İzoşinolin Alkaloidleri,CC[C@]12CCCN3CCc4c(n(c5ccccc45)C(=O)C1)[C@@H]32,5.7844,1642.86
+245,CHEMBL1163488,APOVINCAMINE,İzoşinolin Alkaloidleri,CC[C@@]12C=C(C(=O)OC)n3c4c(c5ccccc53)CCN(CCC1)[C@H]42,5.7841,1643.99
+246,CHEMBL2104065,CARBAZOCHROME SODIUM SULFONATE,Sülfonatlı & Sülfatlı Küçük Moleküller,CN1C2=CC(=O)/C(=N\NC(N)=O)C=C2CC1S(=O)(=O)[O-].[Na+],5.782,1651.96
+247,CHEMBL269374,CHEMBL269374,Stilbenoidler & Kurkuminoidler,CC(=O)Nc1ccc(/C=C/c2ccc(C(C)(C)C)cc2)cc1,5.7811,1655.39
+248,CHEMBL4228678,CHEMBL4228678,Doğal Ürünler (Natural Products),CN1CCc2cccc3c2C1=CC(=O)C3=O,5.7727,1687.72
+249,CHEMBL507543,CHEMBL507543,Kumarin Yapıları,Cc1ccc(C(=O)N2CCN(C(=O)c3cc4ccccc4oc3=O)CC2)cc1,5.7724,1688.88
+250,CHEMBL8709,CHEMBL8709,Stilbenoidler & Kurkuminoidler,CC(=O)Nc1ccc(/C=C/c2ccc(Cl)cc2)cc1,5.7677,1707.26
+251,CHEMBL6017825,CHEMBL6017825,Doğal Ürünler (Natural Products),COC[C@H]1C[C@]2(CN(C)C(=O)c3c([O-])c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1.[Na+],5.767,1710.02
+252,CHEMBL372668,CHEMBL372668,Kalkon Türevleri,COc1ccc(C(=O)/C=C/c2cc(-c3cc(C)cc(C)c3)ccc2OCC[N+](C)(C)C)c(C[N+](C)(C)C)c1,5.7639,1722.27
+253,CHEMBL3092041,ACETYLDIHYDROCODEINE,İzoşinolin Alkaloidleri,COc1ccc2c3c1O[C@H]1[C@@H](OC(C)=O)CC[C@H]4[C@@H](C2)N(C)CC[C@@]341,5.7637,1723.06
+254,CHEMBL422206,CHEMBL422206,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)NC(=O)N1N=C(OS(C)(=O)=O)CC1(C)C,5.7635,1723.85
+255,CHEMBL1528842,CHEMBL1528842,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2cc(O)ccc2O)cc1,5.7633,1724.65
+256,CHEMBL4594243,VOXERGOLIDE,İzoşinolin Alkaloidleri,CSCC1CN(C)C2Cc3c[nH]c4cccc(c34)C2O1,5.763,1725.84
+257,CHEMBL1908917,FLUCICLOVINE,İzoşinolin Alkaloidleri,N[C@]1(C(=O)O)C[C@@H](F)C1,5.7612,1733.01
+258,CHEMBL254468,FLUCICLOVINE F18,İzoşinolin Alkaloidleri,N[C@]1(C(=O)O)C[C@@H]([18F])C1,5.7612,1733.01
+259,CHEMBL1091678,DEACYL POLYMYXIN B,Doğal Ürünler (Natural Products),CC(=O)N[C@@H](CCN)C(=O)N[C@H](C(=O)N[C@@H](CCN)C(=O)N[C@H]1CCNC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCN)NC(=O)[C@H](CCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CCN)NC1=O)[C@@H](C)O,5.7607,1735.0
+260,CHEMBL212867,CHEMBL212867,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CC2CO2)c1=O,5.7606,1735.4
+261,CHEMBL382877,CHEMBL382877,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OC[C@H]2CO[C@@](CCc3ccc(Cl)cc3)(Cn3ccnc3)O2)cc1,5.7586,1743.41
+262,CHEMBL206744,CHEMBL206744,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OC[C@@H]2CO[C@](CCc3ccc(Cl)cc3)(Cn3ccnc3)O2)cc1,5.7586,1743.41
+263,CHEMBL378957,CHEMBL378957,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OC[C@@H]2CO[C@@](CCc3ccc(Cl)cc3)(Cn3ccnc3)O2)cc1,5.7586,1743.41
+264,CHEMBL381576,CHEMBL381576,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OC[C@H]2CO[C@](CCc3ccc(Cl)cc3)(Cn3ccnc3)O2)cc1,5.7586,1743.41
+265,CHEMBL71752,VINPOCETINE,İzoşinolin Alkaloidleri,CCOC(=O)C1=C[C@]2(CC)CCCN3CCc4c(n1c1ccccc41)[C@@H]32,5.7568,1750.65
+266,CHEMBL320879,CHEMBL320879,Sülfonatlı & Sülfatlı Küçük Moleküller,CN1CCC[C@@H](c2cccc(S(=O)(=O)OC(F)(F)F)c2)C1,5.7532,1765.22
+267,CHEMBL1922190,CHEMBL1922190,Kalkon Türevleri,O=C(Nc1ccccc1)Nc1ccc(/C=C/C(=O)c2ccccc2)cc1,5.7522,1769.29
+268,CHEMBL453080,CHEMBL453080,Kumarin Yapıları,O=C(c1cc2ccccc2oc1=O)N1CCN(c2cc(Cl)ccc2Cl)CC1,5.7494,1780.74
+269,CHEMBL278392,CHEMBL278392,Stilbenoidler & Kurkuminoidler,CS(=O)(=O)c1ccc(C2=C(c3cc(Cl)c(Cl)c(Cl)c3)C(=O)CC2)cc1,5.7485,1784.43
+270,CHEMBL501867,VINCRISTINE SULFATE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C=O)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1.O=S(=O)(O)O,5.7476,1788.13
+271,CHEMBL16990,CHEMBL16990,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCBr,5.7473,1789.37
+272,CHEMBL29306,CHEMBL29306,Stilbenoidler & Kurkuminoidler,CC/C(=C(\CC(F)(F)F)c1ccc(O)cc1)c1ccc(O)cc1,5.7471,1790.19
+273,CHEMBL29318,CHEMBL29318,Stilbenoidler & Kurkuminoidler,CC/C(=C(/CC(F)(F)F)c1ccc(O)cc1)c1ccc(O)cc1,5.7471,1790.19
+274,CHEMBL4161004,CHEMBL4161004,Kumarin Yapıları,C/C(=C\COc1ccc2ccc(=O)oc2c1)C/C=C/C(C)(C)OO,5.7454,1797.21
+275,CHEMBL3989536,VINEPIDINE SULFATE,İzoşinolin Alkaloidleri,CC[C@H]1C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C=O)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1.O=S(=O)(O)O,5.7443,1801.77
+276,CHEMBL88503,CHEMBL88503,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)N2C[C@@H](OS(C)(=O)=O)C[C@@H]2C(=O)N[C@H](C=O)Cc2ccccc2)cc1,5.7395,1821.8
+277,CHEMBL5923813,CHEMBL5923813,Doğal Ürünler (Natural Products),CO[C@H]1C[C@]2(CN(C)C(=O)c3c(OCc4ccccc4)c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1,5.739,1823.9
+278,CHEMBL2069540,CHEMBL2069540,Kumarin Yapıları,O=c1oc2ccc(Cl)cc2c(O)c1-c1cccc(O)c1,5.7358,1837.38
+279,CHEMBL2111084,BELOTECAN,İzoşinolin Alkaloidleri,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccccc1c2CCNC(C)C,5.7349,1841.2
+280,CHEMBL1928763,CHEMBL1928763,Kalkon Türevleri,COCOc1ccc(/C=C/C(=O)c2ccc(O)c(C)c2O)c(OCOC)c1,5.7339,1845.44
+281,CHEMBL2106851,NICOMORPHINE,İzoşinolin Alkaloidleri,CN1CC[C@]23c4c5ccc(OC(=O)c6cccnc6)c4O[C@H]2[C@@H](OC(=O)c2cccnc2)C=C[C@H]3[C@H]1C5,5.7334,1847.57
+282,CHEMBL91530,CHEMBL91530,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)OC[C@@]1(C)C2C[C@H](OS(C)(=O)=O)[C@@]3(C)Oc4cc(-c5cccnc5)oc(=O)c4[C@H](O)C3[C@@]2(C)CC[C@@H]1OC(C)=O,5.7302,1861.23
+283,CHEMBL1835328,CHEMBL1835328,Kumarin Yapıları,CC(=O)COc1cccc(-c2cc3cc(C)ccc3oc2=O)c1,5.7293,1865.09
+284,CHEMBL159079,CHEMBL159079,Sülfonatlı & Sülfatlı Küçük Moleküller,CCOP(=O)(OCC)C(CCC/C=C(\C)CC/C=C(\C)CCC=C(C)C)S(=O)(=O)OC1CCCCC1,5.725,1883.65
+285,CHEMBL2408770,CHEMBL2408770,Kumarin Yapıları,O=C(c1ccc(O)c(O)c1)c1cc2cc(Br)ccc2oc1=O,5.7246,1885.38
+286,CHEMBL3329258,CHEMBL3329258,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2c(O)cccc2O)cc1,5.7232,1891.47
+287,CHEMBL4797160,CHEMBL4797160,Kumarin Yapıları,C=C(C)[C@H](CC/C(C)=C/COc1ccc2ccc(=O)oc2c1)OO,5.7208,1901.95
+288,CHEMBL319841,CHEMBL319841,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCN1CCC[C@@H](c2cccc(S(=O)(=O)OC(F)(F)F)c2)C1,5.7205,1903.27
+289,CHEMBL1915316,CHEMBL1915316,Kumarin Yapıları,O=c1oc2cc(O)ccc2cc1-c1ccc(O)c(O)c1,5.7181,1913.82
+290,CHEMBL451208,CHEMBL451208,Kumarin Yapıları,O=C(c1cc2ccccc2oc1=O)N1CCOCC1,5.7167,1919.99
+291,CHEMBL338686,METHANESULFONIC ACID ETHYL ESTER,Sülfonatlı & Sülfatlı Küçük Moleküller,CCOS(C)(=O)=O,5.7159,1923.53
+292,CHEMBL292476,CHEMBL292476,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)[C@H](C(=O)OCc2ccccc2)N2C(=O)[C@H](OS(C)(=O)=O)[C@H]2S1(=O)=O,5.7147,1928.86
+293,CHEMBL2296457,CHEMBL2296457,Kalkon Türevleri,CN(C)c1ccc(/C=C/C(=O)c2cc(O)ccc2O)cc1,5.7083,1957.49
+294,CHEMBL164546,CHEMBL164546,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)NC(=O)N1N=C(OS(C)(=O)=O)CC1C,5.7079,1959.3
+295,CHEMBL69308,PELUBIPROFEN,Doğal Ürünler (Natural Products),CC(C(=O)O)c1ccc(/C=C2\CCCCC2=O)cc1,5.7077,1960.2
+296,CHEMBL168173,CHEMBL168173,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)CC(OS(C)(=O)=O)=NN1C(N)=O,5.7037,1978.34
+297,CHEMBL5744033,CHEMBL5744033,Doğal Ürünler (Natural Products),COC[C@H]1C[C@]2(CN(C)C(=O)c3c([O-])c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1.[K+],5.7034,1979.7
+298,CHEMBL167434,CHEMBL167434,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)C(=O)N1N=C(OS(C)(=O)=O)CC1(C)C,5.7003,1993.88
+299,CHEMBL596268,CHEMBL596268,Kalkon Türevleri,COCOc1cc(O)c(C(=O)/C=C/c2ccc(OCOC)c(OCOC)c2)c(OCOC)c1,5.6993,1998.48
+300,CHEMBL416849,CHEMBL416849,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)O[C@H]2C(=O)N3[C@@H](C(=O)OCc4ccccc4)C(C)(C)S(=O)(=O)[C@H]23)cc1,5.6973,2007.71
+301,CHEMBL199739,CHEMBL199739,Kumarin Yapıları,O=c1oc2c(O)cc(O)cc2cc1-c1cc(O)cc(O)c1,5.6961,2013.26
+302,CHEMBL133553,CHEMBL133553,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,5.695,2018.37
+303,CHEMBL423484,CHEMBL423484,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1OC(CO)C(O)C(O)C1O,5.695,2018.37
+304,CHEMBL494612,CHEMBL494612,Kalkon Türevleri,COc1cc(O)cc(O)c1C(=O)/C=C/c1ccc(O)c(O)c1,5.6915,2034.7
+305,CHEMBL1201087,CABERGOLINE,İzoşinolin Alkaloidleri,C=CCN1C[C@H](C(=O)N(CCCN(C)C)C(=O)NCC)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,5.6898,2042.68
+306,CHEMBL199829,CHEMBL199829,Kalkon Türevleri,Cc1ccc(S(=O)(=O)Nc2ccc(C(=O)/C=C/c3ccc(O)c(O)c3)cc2)cc1,5.6884,2049.27
+307,CHEMBL418507,CHEMBL418507,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)O[C@H]2C(=O)N3[C@@H](C(=O)OCOC(=O)C(C)(C)C)C(C)(C)S(=O)(=O)[C@H]23)cc1,5.6876,2053.05
+308,CHEMBL1835225,CHEMBL1835225,Kumarin Yapıları,Cc1ccc(-c2cc3cc(O)ccc3oc2=O)cc1,5.6859,2061.1
+309,CHEMBL298734,LONAFARNIB,Doğal Ürünler (Natural Products),NC(=O)N1CCC(CC(=O)N2CCC([C@H]3c4ncc(Br)cc4CCc4cc(Cl)cc(Br)c43)CC2)CC1,5.6853,2063.95
+310,CHEMBL196213,CHEMBL196213,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(S(=O)(=O)OCC(CO)COc2ccc(/C=C/c3ccc(N(C)C)cc3)cc2)cc1,5.6846,2067.28
+311,CHEMBL163229,CHEMBL163229,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OCc2ccc3c(c2)C(=O)C=CC3=O)cc1,5.6836,2072.05
+312,CHEMBL414213,CHEMBL414213,Stilbenoidler & Kurkuminoidler,CCC1Cc2cc(O)ccc2C2=C1c1ccc(O)cc1CC2CC,5.6825,2077.3
+313,CHEMBL4099654,CHEMBL4099654,Kalkon Türevleri,COc1cccc(/C=C/C(=O)c2c(O)cccc2O)c1,5.6823,2078.26
+314,CHEMBL279268,CHEMBL279268,Stilbenoidler & Kurkuminoidler,CC1(O)OC(=O)C(c2ccc(F)c(Cl)c2)=C1c1ccc(S(C)(=O)=O)cc1,5.6819,2080.18
+315,CHEMBL3116093,CHEMBL3116093,Kumarin Yapıları,C/C(=C\COc1c2c(cc3oc(=O)ccc13)OCO2)CO,5.6814,2082.57
+316,CHEMBL18867,CHEMBL18867,Stilbenoidler & Kurkuminoidler,CC(C)c1ccc(C2=C(c3ccc(S(C)(=O)=O)cc3)C(C)(O)OC2=O)cc1,5.681,2084.49
+317,CHEMBL1098610,CHEMBL1098610,Kalkon Türevleri,O=C(/C=C/c1ccc2ccccc2c1)c1ccc2ccccc2c1,5.6794,2092.18
+318,CHEMBL2234682,CHEMBL2234682,Kumarin Yapıları,CCN(CC)c1cccc(OCc2cc(=O)oc3ccc(Br)cc23)c1,5.6786,2096.04
+319,CHEMBL471184,PRENYL CAFFEATE,Doğal Ürünler (Natural Products),CC(C)=CCOC(=O)/C=C/c1ccc(O)c(O)c1,5.6786,2096.04
+320,CHEMBL14881,CHEMBL14881,Stilbenoidler & Kurkuminoidler,C=CCOc1ccc2c(c1)Sc1ccccc1C(CC)=C2c1ccc(O)cc1,5.6778,2099.91
+321,CHEMBL376897,METHSCOPOLAMINE,İzoşinolin Alkaloidleri,C[N+]1(C)[C@@H]2C[C@@H](OC(=O)[C@H](CO)c3ccccc3)C[C@H]1[C@@H]1O[C@@H]12,5.6723,2126.67
+322,CHEMBL50,QUERCETIN,Doğal Ürünler (Natural Products),O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5.6709,2133.54
+323,CHEMBL4211636,CHEMBL4211636,Kumarin Yapıları,C/C=C(/CO)COc1ccc2ccc(=O)oc2c1,5.6709,2133.54
+324,CHEMBL4211130,CHEMBL4211130,Kumarin Yapıları,CC(C)CCOc1ccc2ccc(=O)oc2c1,5.6705,2135.5
+325,CHEMBL15770,SULINDAC,Stilbenoidler & Kurkuminoidler,CC1=C(CC(=O)O)c2cc(F)ccc2/C1=C\c1ccc([S+](C)[O-])cc1,5.67,2137.96
+326,CHEMBL1173475,QUERCETIN DIHYDRATE,Doğal Ürünler (Natural Products),O.O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5.6669,2153.28
+327,CHEMBL1520590,CHEMBL1520590,Doğal Ürünler (Natural Products),O.O.O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5.6669,2153.28
+328,CHEMBL11169,CHEMBL11169,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)N(C)CC#CCN1CCC(OS(=O)(=O)c2ccc(C)cc2)C1,5.6662,2156.75
+329,CHEMBL3633588,CHEMBL3633588,Kalkon Türevleri,COC(C)(C)/C=C/C/C(C)=C/Cc1c(O)ccc(C(=O)/C=C/c2ccc(O)cc2)c1O,5.6644,2165.71
+330,CHEMBL212649,CHEMBL212649,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C(I)=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)[nH]c1=O,5.6639,2168.2
+331,CHEMBL2104751,THEBACON,İzoşinolin Alkaloidleri,COc1ccc2c3c1O[C@H]1C(OC(C)=O)=CC[C@H]4[C@@H](C2)N(C)CC[C@]314,5.6622,2176.71
+332,CHEMBL257484,CHEMBL257484,Kumarin Yapıları,O=c1ccc2c(Br)cc(O)c(S(=O)(=O)N3CCNCC3)c2o1,5.6615,2180.22
+333,CHEMBL42336,METHIONINE,Doğal Ürünler (Natural Products),CSCC[C@H](N)C(=O)O,5.6608,2183.74
+334,CHEMBL559748,CHEMBL559748,Stilbenoidler & Kurkuminoidler,O=C(c1ccc(/C=C/c2ccc(O)c(O)c2)cc1)N1CCOCC1,5.6602,2186.75
+335,CHEMBL551680,CHEMBL551680,Stilbenoidler & Kurkuminoidler,CCCCCCCCCCNC(=O)c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,5.6594,2190.79
+336,CHEMBL43622,CHEMBL43622,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(O)c(C(=O)NOCC=C(C)C)c(=O)oc3c2C)OC(C)(C)[C@@H]1OC,5.6589,2193.31
+337,CHEMBL312782,CHEMBL312782,Sülfonatlı & Sülfatlı Küçük Moleküller,CO[C@H]1O[C@]2(C)CC[C@H]3CCC[C@@H](CCOS(=O)(=O)c4ccc(C)cc4)[C@]31OO2,5.658,2197.86
+338,CHEMBL517808,CHEMBL517808,Kalkon Türevleri,COc1ccc(O)c(C(=O)/C=C/c2ccc(C)s2)c1,5.6542,2217.18
+339,CHEMBL2268531,7-(2-BUTYNYLOXY)COUMARIN,Kumarin Yapıları,CC#CCOc1ccc2ccc(=O)oc2c1,5.651,2233.57
+340,CHEMBL3989849,FENTONIUM,İzoşinolin Alkaloidleri,C[N+]1(CC(=O)c2ccc(-c3ccccc3)cc2)[C@@H]2CC[C@H]1C[C@@H](OC(=O)[C@H](CO)c1ccccc1)C2,5.6501,2238.21
+341,CHEMBL161281,CHEMBL161281,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(CCl)OCCBr,5.6486,2245.95
+342,CHEMBL3338402,CHEMBL3338402,Kalkon Türevleri,CC(C)(O)/C=C/CC1(C)C=Cc2c(O)c(C(=O)/C=C/c3ccccc3O)cc(O)c2O1,5.6469,2254.76
+343,CHEMBL160293,AMESERGIDE,İzoşinolin Alkaloidleri,CC(C)n1cc2c3c(cccc31)[C@H]1C[C@@H](C(=O)NC3CCCCC3)CN(C)[C@@H]1C2,5.6468,2255.28
+344,CHEMBL145073,CHEMBL145073,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCC[C@@H](CCC[C@H](OS(C)(=O)=O)[C@H]1CC[C@H]([C@H]2CC[C@H]([C@@H](CCCCCCCCCCCCC3=C[C@H](C)OC3=O)OS(C)(=O)=O)O2)O1)OS(C)(=O)=O,5.6468,2255.28
+345,CHEMBL1029,MIGLUSTAT,Doğal Ürünler (Natural Products),CCCCN1C[C@H](O)[C@@H](O)[C@H](O)[C@H]1CO,5.6466,2256.32
+346,CHEMBL5860419,CHEMBL5860419,Doğal Ürünler (Natural Products),CO[C@H]1C[C@]2(CN(C)C(=O)c3c([O-])c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1.[Na+],5.646,2259.44
+347,CHEMBL2158051,XEVINAPANT,İzoşinolin Alkaloidleri,CN[C@@H](C)C(=O)N[C@H]1CN(C(=O)CC(C)C)CC[C@H]2CC[C@@H](C(=O)NC(c3ccccc3)c3ccccc3)N2C1=O,5.6445,2267.25
+348,CHEMBL4104940,CHEMBL4104940,Kalkon Türevleri,COc1cccc(/C=C/C(=O)c2cc(O)ccc2O)c1,5.6436,2271.96
+349,CHEMBL107269,CHEMBL107269,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCN1CCC[C@@H](c2cccc(S(=O)(=O)OC(F)(F)F)c2)C1,5.6434,2273.0
+350,CHEMBL157138,LISURIDE,İzoşinolin Alkaloidleri,CCN(CC)C(=O)N[C@H]1C=C2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1,5.6431,2274.57
+351,CHEMBL498464,CYCLOKURARIDIN,Kalkon Türevleri,COc1cc2c(c(O)c1C(=O)/C=C/c1ccc(O)cc1O)CC(CC=C(C)C)C(C)(C)O2,5.6424,2278.24
+352,CHEMBL454614,CHEMBL454614,Kumarin Yapıları,O=C(c1ccc([N+](=O)[O-])cc1)N1CCN(C(=O)c2cc3ccccc3oc2=O)CC1,5.6399,2291.4
+353,CHEMBL84,TOPOTECAN,İzoşinolin Alkaloidleri,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3c(CN(C)C)c(O)ccc3nc2-1,5.6386,2298.26
+354,CHEMBL17525,CHEMBL17525,Sülfonatlı & Sülfatlı Küçük Moleküller,O=[N+]([O-])c1ccc(/C=C/S(=O)(=O)OCCCl)cc1,5.6376,2303.56
+355,CHEMBL161738,CHEMBL161738,Sülfonatlı & Sülfatlı Küçük Moleküller,CCOS(=O)(=O)CS(C)(=O)=O,5.6355,2314.73
+356,CHEMBL450449,TRABECTEDIN,İzoşinolin Alkaloidleri,COc1cc2c(cc1O)CCN[C@]21CS[C@@H]2c3c(OC(C)=O)c(C)c4c(c3[C@H](COC1=O)N1[C@@H]2[C@H]2c3c(cc(C)c(OC)c3O)C[C@@H]([C@@H]1O)N2C)OCO4,5.634,2322.74
+357,CHEMBL3596579,CHEMBL3596579,Kumarin Yapıları,CC(=O)Oc1cc(OC(C)=O)c2ccc(=O)oc2c1CC=C(C)C,5.6325,2330.77
+358,CHEMBL1200843,METHYLERGONOVINE MALEATE,İzoşinolin Alkaloidleri,CC[C@@H](CO)NC(=O)[C@@H]1C=C2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1.O=C(O)/C=C\C(=O)O,5.632,2333.46
+359,CHEMBL1669133,CHEMBL1669133,Kumarin Yapıları,CCN(CC)c1ccc2c(-c3ccc(Br)cc3)c(C#N)c(=O)oc2c1,5.6314,2336.68
+360,CHEMBL1796808,CHEMBL1796808,Kumarin Yapıları,O=C(c1ccc(O)cc1)c1cc2cc(Br)cc(O)c2oc1=O,5.6311,2338.3
+361,CHEMBL5871293,CHEMBL5871293,Doğal Ürünler (Natural Products),COC[C@H]1C[C@]2(CN(C)C(=O)c3c(OC(=O)N(C)C)c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1,5.6291,2349.09
+362,CHEMBL2104211,BROMERGURIDE,İzoşinolin Alkaloidleri,CCN(CC)C(=O)N[C@H]1C=C2c3cccc4[nH]c(Br)c(c34)C[C@H]2N(C)C1,5.629,2349.63
+363,CHEMBL17356,CHEMBL17356,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OCCCl)c1ccc(F)cc1,5.6285,2352.34
+364,CHEMBL379493,CHEMBL379493,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CC(N)=O)c1=O,5.628,2355.05
+365,CHEMBL166116,CHEMBL166116,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OCCCl)cc1,5.6267,2362.11
+366,CHEMBL508208,CHEMBL508208,Kumarin Yapıları,Cc1ccc(N2CCN(C(=O)c3cc4ccccc4oc3=O)CC2)cc1,5.6261,2365.37
+367,CHEMBL182653,CHEMBL182653,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccc(O)cc2O)cc1,5.6245,2374.11
+368,CHEMBL70927,DEFERIPRONE,Doğal Ürünler (Natural Products),Cc1c(O)c(=O)ccn1C,5.6212,2392.21
+369,CHEMBL573523,CHEMBL573523,Kalkon Türevleri,COc1cccc(/C=C/C(=O)c2ccc(O)cc2O)c1,5.6197,2400.49
+370,CHEMBL94,PHYSOSTIGMINE,Doğal Ürünler (Natural Products),CNC(=O)Oc1ccc2c(c1)[C@]1(C)CCN(C)[C@@H]1N2C,5.6195,2401.6
+371,CHEMBL17472,CHEMBL17472,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(S(=O)(=O)OCCCl)cc1,5.6194,2402.15
+372,CHEMBL1172400,CHEMBL1172400,Stilbenoidler & Kurkuminoidler,CC(=O)Oc1cc(/C=C/c2ccc(N)cc2)cc(OC(C)=O)c1,5.6182,2408.8
+373,CHEMBL16462,CHEMBL16462,Sülfonatlı & Sülfatlı Küçük Moleküller,CCS(=O)(=O)OCCF,5.6177,2411.57
+374,CHEMBL3359863,CHEMBL3359863,Kumarin Yapıları,O=c1oc2ccc(Cl)cc2cc1-c1ccc(Cl)cc1,5.617,2415.46
+375,CHEMBL4594225,VINTIAMOL,İzoşinolin Alkaloidleri,CC(=C(CCO)SC=CC(=O)c1ccccc1)N(C=O)Cc1cnc(C)nc1N,5.616,2421.03
+376,CHEMBL17309,CHEMBL17309,Sülfonatlı & Sülfatlı Küçük Moleküller,CCOS(=O)(=O)CCl,5.6147,2428.29
+377,CHEMBL2282865,"TRANS-6-(3,5-DIMETHOXYSTYRYL)-3-(4-METHOXYPHENYL)COUMARIN",Kumarin Yapıları,COc1ccc(-c2cc3cc(/C=C/c4cc(OC)cc(OC)c4)ccc3oc2=O)cc1,5.6145,2429.41
+378,CHEMBL2282864,"CIS-6-(3,5-DIMETHOXYSTYRYL)-3-(4-METHOXYPHENYL)COUMARIN",Kumarin Yapıları,COc1ccc(-c2cc3cc(/C=C\c4cc(OC)cc(OC)c4)ccc3oc2=O)cc1,5.6145,2429.41
+379,CHEMBL17524,CHEMBL17524,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1c(C)c(C)c(S(=O)(=O)OCCCl)c(C)c1C,5.6093,2458.67
+380,CHEMBL106857,CHEMBL106857,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCN1CCC[C@@H](c2cccc(S(=O)(=O)OC)c2)C1,5.6055,2480.28
+381,CHEMBL500104,CHEMBL500104,Kumarin Yapıları,O=c1cc(COc2ccc(F)cc2)c2cc(Cl)ccc2o1,5.6047,2484.85
+382,CHEMBL2104885,ROMERGOLINE,İzoşinolin Alkaloidleri,CN1C[C@H](CN2CC(=O)NC(=O)C2)C=C2c3cccc4[nH]cc(c34)C[C@H]21,5.6023,2498.62
+383,CHEMBL2114966,STILSTATIN 1,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2cc(O)c(OC)c(O)c2)cc2c1OCO2,5.6014,2503.8
+384,CHEMBL289829,CHEMBL289829,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(O)c(/C(C)=N/OCCN4CCOCC4)c(=O)oc3c2C)OC(C)(C)[C@@H]1OC,5.596,2535.13
+385,CHEMBL2234681,CHEMBL2234681,Kumarin Yapıları,CCN(CC)c1cccc(OCc2cc(=O)oc3ccc(Cl)cc23)c1,5.5949,2541.56
+386,CHEMBL1908222,CHEMBL1908222,Kumarin Yapıları,C#Cc1ccc2ccc(=O)oc2c1,5.5931,2552.11
+387,CHEMBL142207,CHEMBL142207,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)=COS(=O)(=O)C(F)(F)F,5.5919,2559.18
+388,CHEMBL282625,CHEMBL282625,Stilbenoidler & Kurkuminoidler,N=C(N)c1cc2c(/C=C/c3ccc4c(c3)OCO4)cccc2s1,5.5918,2559.76
+389,CHEMBL415507,CHEMBL415507,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OC(F)(F)F)c1cccc([C@@H]2CCCN(CCc3ccccc3)C2)c1,5.5906,2566.85
+390,CHEMBL4075096,CHEMBL4075096,Doğal Ürünler (Natural Products),CC(C)=CCC/C(C)=C/COc1ccc(-c2cnc(-c3cccnc3)o2)cc1,5.5884,2579.88
+391,CHEMBL1006,AMIFOSTINE,Doğal Ürünler (Natural Products),NCCCNCCSP(=O)(O)O,5.5838,2607.35
+392,CHEMBL1200517,DIHYDROERGOTAMINE MESYLATE,İzoşinolin Alkaloidleri,CN1C[C@H](C(=O)N[C@]2(C)O[C@@]3(O)[C@@H]4CCCN4C(=O)[C@H](Cc4ccccc4)N3C2=O)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21.CS(=O)(=O)O,5.5837,2607.95
+393,CHEMBL562874,CHEMBL562874,Stilbenoidler & Kurkuminoidler,O=C(NCCCN1CCCC1=O)c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,5.583,2612.16
+394,CHEMBL5865678,CHEMBL5865678,Doğal Ürünler (Natural Products),CO[C@H]1C[C@]2(CN(C)C(=O)c3c([O-])c(=O)c(C(=O)NCc4cccc(Cl)c4F)cn32)C1.[K+],5.5824,2615.77
+395,CHEMBL656,OXYCODONE,İzoşinolin Alkaloidleri,COc1ccc2c3c1O[C@H]1C(=O)CC[C@@]4(O)[C@@H](C2)N(C)CC[C@]314,5.5805,2627.24
+396,CHEMBL3337465,CHEMBL3337465,Kalkon Türevleri,C=C(C)C(O)CCC1(C)C=Cc2c(O)c(C(=O)/C=C/c3ccccc3O)cc(O)c2O1,5.5804,2627.85
+397,CHEMBL257486,CHEMBL257486,Kumarin Yapıları,O=c1ccc2cc(S(=O)(=O)N3CCNCC3)cc(Br)c2o1,5.58,2630.27
+398,CHEMBL1697827,CARBAZOCHROME SULFONIC ACID,Sülfonatlı & Sülfatlı Küçük Moleküller,CN1C2=CC(=O)/C(=N\NC(N)=O)C=C2CC1S(=O)(=O)O,5.5798,2631.48
+399,CHEMBL111003,CHEMBL111003,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)(C)[Si](C)(C)OC[C@H]1O[C@@H](n2cnc3c(O)ncnc32)[C@H](O[Si](C)(C)C(C)(C)C)[C@]12OS(=O)(=O)C=C2N,5.5797,2632.09
+400,CHEMBL416956,MEFLOQUINE,Doğal Ürünler (Natural Products),OC(c1cc(C(F)(F)F)nc2c(C(F)(F)F)cccc12)C1CCCCN1,5.5743,2665.02
+401,CHEMBL5595404,CHEMBL5595404,Kumarin Yapıları,O=c1oc2cc(O)ccc2cc1-c1cccc(O)c1,5.5735,2669.93
+402,CHEMBL3220732,CHEMBL3220732,Kumarin Yapıları,O=C(CBr)Nc1cc2ccccc2oc1=O,5.5735,2669.93
+403,CHEMBL1096286,CHEMBL1096286,Kalkon Türevleri,O=C(/C=C/c1cccc([N+](=O)[O-])c1)c1ccc2ccccc2c1,5.5711,2684.73
+404,CHEMBL441,THIOPENTAL,Doğal Ürünler (Natural Products),CCCC(C)C1(CC)C(=O)NC(=S)NC1=O,5.5709,2685.96
+405,CHEMBL280268,CHEMBL280268,Sülfonatlı & Sülfatlı Küçük Moleküller,CCS(=O)(=O)OCCCl,5.5706,2687.82
+406,CHEMBL87493,FENFLURAMINE,Doğal Ürünler (Natural Products),CCNC(C)Cc1cccc(C(F)(F)F)c1,5.5702,2690.3
+407,CHEMBL2263059,CHEMBL2263059,Kalkon Türevleri,CN(C)c1ccc(/C=C/C(=O)c2ccc(O)cc2O)cc1,5.5695,2694.64
+408,CHEMBL17255,CHEMBL17255,Sülfonatlı & Sülfatlı Küçük Moleküller,C=C(Br)S(=O)(=O)OCCCl,5.5678,2705.2
+409,CHEMBL18790,CHEMBL18790,Stilbenoidler & Kurkuminoidler,CC1(OCC(F)(F)F)OC(=O)C(c2ccc(F)cc2)=C1c1ccc(S(C)(=O)=O)cc1,5.565,2722.7
+410,CHEMBL2311030,ERGOLOID MESYLATES,İzoşinolin Alkaloidleri,CC(C)C[C@H]1C(=O)N2CCC[C@H]2[C@]2(O)O[C@](NC(=O)[C@@H]3C[C@@H]4c5cccc6[nH]cc(c56)C[C@H]4N(C)C3)(C(C)C)C(=O)N12.CC(C)[C@@]1(NC(=O)[C@@H]2C[C@@H]3c4cccc5[nH]cc(c45)C[C@H]3N(C)C2)O[C@@]2(O)[C@@H]3CCCN3C(=O)[C@H](Cc3ccccc3)N2C1=O.CC(C)[C@H]1C(=O)N2CCC[C@H]2[C@]2(O)O[C@](NC(=O)[C@@H]3C[C@@H]4c5cccc6[nH]cc(c56)C[C@H]4N(C)C3)(C(C)C)C(=O)N12.CCC(C)[C@H]1C(=O)N2CCC[C@H]2[C@]2(O)O[C@](NC(=O)[C@@H]3C[C@@H]4c5cccc6[nH]cc(c56)C[C@H]4N(C)C3)(C(C)C)C(=O)N12.CS(=O)(=O)O.CS(=O)(=O)O.CS(=O)(=O)O.CS(=O)(=O)O,5.5623,2739.68
+411,CHEMBL1835227,CHEMBL1835227,Kumarin Yapıları,Cc1ccc(-c2cc3cc(OC4CCCC4)ccc3oc2=O)cc1,5.5602,2752.96
+412,CHEMBL964,DISULFIRAM,Doğal Ürünler (Natural Products),CCN(CC)C(=S)SSC(=S)N(CC)CC,5.559,2760.58
+413,CHEMBL36,PYRIMETHAMINE,Doğal Ürünler (Natural Products),CCc1nc(N)nc(N)c1-c1ccc(Cl)cc1,5.5586,2763.12
+414,CHEMBL5483014,VINLEUROSINE SULFATE,İzoşinolin Alkaloidleri,CC[C@]12CN3CCc4c([nH]c5ccccc45)[C@@](C(=O)OC)(c4cc5c(cc4OC)N(C)[C@H]4[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]6(CC)C=CCN7CC[C@]54[C@@H]76)C[C@@H](C3)[C@H]1O2.CC[C@]12CN3CCc4c([nH]c5ccccc45)[C@@](C(=O)OC)(c4cc5c(cc4OC)N(C)[C@H]4[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]6(CC)C=CCN7CC[C@]54[C@@H]76)C[C@@H](C3)[C@H]1O2.O=S(=O)(O)O,5.5542,2791.26
+415,CHEMBL157995,CHEMBL157995,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)CS(=O)(=O)OCCF,5.5535,2795.76
+416,CHEMBL510790,CHEMBL510790,Kumarin Yapıları,Cc1ccc2c(COc3ccc(Br)cc3)cc(=O)oc2c1,5.5487,2826.83
+417,CHEMBL3311470,CHEMBL3311470,Kumarin Yapıları,O=C(CCCCCCC(=O)Nc1ccc2oc(=O)ccc2c1)NO,5.548,2831.39
+418,CHEMBL478458,CHEMBL478458,Kalkon Türevleri,CCOc1ccc(OCC)c(C(=O)/C=C/c2ccc(C)s2)c1,5.5466,2840.53
+419,CHEMBL199904,CHEMBL199904,Kumarin Yapıları,COc1cc(OC)cc(-c2cc3cc(OC)ccc3oc2=O)c1,5.546,2844.46
+420,CHEMBL565161,CHEMBL565161,Stilbenoidler & Kurkuminoidler,O=C(NC1CCCCC1)c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,5.5459,2845.12
+421,CHEMBL508379,CHEMBL508379,Kumarin Yapıları,O=c1cc(CNc2ccc(F)cc2)c2cc(Cl)ccc2o1,5.5447,2852.99
+422,CHEMBL507998,HELICHRYSETIN,Kalkon Türevleri,COc1cc(O)cc(O)c1C(=O)/C=C/c1ccc(O)cc1,5.5443,2855.62
+423,CHEMBL92,DOCETAXEL ANHYDROUS,İzoşinolin Alkaloidleri,CC(=O)O[C@@]12CO[C@@H]1C[C@H](O)[C@@]1(C)C(=O)[C@H](O)C3=C(C)[C@@H](OC(=O)[C@H](O)[C@@H](NC(=O)OC(C)(C)C)c4ccccc4)C[C@@](O)([C@@H](OC(=O)c4ccccc4)[C@H]21)C3(C)C,5.5435,2860.88
+424,CHEMBL1275946,CHEMBL1275946,Stilbenoidler & Kurkuminoidler,CN(CCO)c1ccc(/C=C/c2ccc(Br)cc2)cc1,5.5429,2864.84
+425,CHEMBL550693,CHEMBL550693,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccc(OC)c(O[Si](C)(C)C(C)(C)C)c2O[Si](C)(C)C(C)(C)C)cc2c1OCO2,5.5416,2873.43
+426,CHEMBL820,BUSULFAN,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCCCOS(C)(=O)=O,5.5414,2874.75
+427,CHEMBL6790,CHEMBL6790,Stilbenoidler & Kurkuminoidler,Oc1ccc(/C(=C(/c2ccc(O)cc2)C(F)(F)F)C(F)(F)F)cc1,5.5401,2883.37
+428,CHEMBL3134416,CHEMBL3134416,Doğal Ürünler (Natural Products),CCCCCc1cc(OC(=O)c2c(O)cc(O)cc2CCCCC)cc(O)c1C(=O)O,5.5397,2886.02
+429,CHEMBL119186,CHEMBL119186,Sülfonatlı & Sülfatlı Küçük Moleküller,CN1C[C@@H](OS(C)(=O)=O)C[C@H]1c1cccnc1,5.5394,2888.02
+430,CHEMBL16673,CHEMBL16673,Sülfonatlı & Sülfatlı Küçük Moleküller,N#CCS(=O)(=O)OCCCl,5.5369,2904.69
+431,CHEMBL8959,CHEMBL8959,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)cc1,5.536,2910.72
+432,CHEMBL145064,CHEMBL145064,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCC(CCCC[C@H](OS(C)(=O)=O)[C@H]1CC[C@H]([C@H]2CC[C@H]([C@@H](CCCCCCCCCCCCC3=C[C@H](C)OC3=O)OS(C)(=O)=O)O2)O1)OS(C)(=O)=O,5.5358,2912.06
+433,CHEMBL1237066,CALCIUM GLUCEPTATE,Doğal Ürünler (Natural Products),O=C([O-])C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO.O=C([O-])C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO.[Ca+2],5.5354,2914.74
+434,CHEMBL3989836,VINFORMIDE,İzoşinolin Alkaloidleri,CC[C@]12CN3CCc4c([nH]c5ccccc45)[C@@](C(=O)OC)(c4cc5c(cc4OC)N(C=O)[C@H]4[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]6(CC)C=CCN7CC[C@]54[C@@H]76)C[C@@H](C3)[C@H]1O2,5.5334,2928.2
+435,CHEMBL4860177,CHEMBL4860177,Doğal Ürünler (Natural Products),Brc1c2c(c(Br)c3[nH]ccc13)OCO2,5.5318,2939.0
+436,CHEMBL3305985,ALCURONIUM,İzoşinolin Alkaloidleri,C=CC[N@@+]12CC[C@@]34c5ccccc5N5/C=C6/[C@H]7C[C@H]8[C@@]9(CC[N@@+]8(CC=C)C/C7=C/CO)c7ccccc7N(/C=C(/[C@@H](C[C@@H]31)/C(=C\CO)C2)[C@H]54)[C@@H]69,5.5317,2939.68
+437,CHEMBL1915320,CHEMBL1915320,Kumarin Yapıları,COc1cc(-c2cc3ccc(O)cc3oc2=O)ccc1O,5.5305,2947.81
+438,CHEMBL2268722,7-(4-CHLOROBENZOYLOXY)COUMARIN,Kumarin Yapıları,O=C(Oc1ccc2ccc(=O)oc2c1)c1ccc(Cl)cc1,5.5295,2954.61
+439,CHEMBL4098990,CHEMBL4098990,Kumarin Yapıları,O=c1ccc2ccc(-c3cccnc3)cc2o1,5.5288,2959.37
+440,CHEMBL3818079,CHEMBL3818079,Kumarin Yapıları,CCOP(=O)(Nc1ccc(-c2cc3ccc(OS(N)(=O)=O)cc3oc2=O)cc1)OCC,5.528,2964.83
+441,CHEMBL44657,ETOPOSIDE,İzoşinolin Alkaloidleri,COc1cc([C@@H]2c3cc4c(cc3[C@@H](O[C@@H]3O[C@@H]5CO[C@@H](C)O[C@H]5[C@H](O)[C@H]3O)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1O,5.5239,2992.95
+442,CHEMBL23307,METHANESULFONIC ACID DODECYL ESTER,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCOS(C)(=O)=O,5.5234,2996.4
+443,CHEMBL24332,METHANESULFONIC ACID NONYL ESTER,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCOS(C)(=O)=O,5.5234,2996.4
+444,CHEMBL3338400,CHEMBL3338400,Kalkon Türevleri,C=C(C)C(O)CCC1(C)C=Cc2c(O)c(C(=O)/C=C/c3c(O)cccc3O)cc(O)c2O1,5.5232,2997.78
+445,CHEMBL1915317,CHEMBL1915317,Kumarin Yapıları,O=c1oc2cc(O)c(O)cc2cc1-c1ccc(O)cc1,5.5229,2999.85
+446,CHEMBL274930,CHEMBL274930,Sülfonatlı & Sülfatlı Küçük Moleküller,C=CS(=O)(=O)OCCCl,5.5217,3008.15
+447,CHEMBL126657,CHEMBL126657,Kalkon Türevleri,COc1cc(/C=C/C(=O)c2ccc(Cl)cc2)ccc1O,5.5209,3013.7
+448,CHEMBL2272783,CHEMBL2272783,Doğal Ürünler (Natural Products),C=C1C(=O)C(C)=C(C)C1(C)C,5.5208,3014.39
+449,CHEMBL213419,CHEMBL213419,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(/C=C/CO)c1=O,5.5201,3019.26
+450,CHEMBL378943,CHEMBL378943,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(/C=C\CO)c1=O,5.5201,3019.26
+451,CHEMBL240573,CHEMBL240573,Kalkon Türevleri,CN(C)c1ccc(/C=C/C(=O)c2ccc(I)cc2)cc1,5.5191,3026.22
+452,CHEMBL2107181,LERGOTRILE MESYLATE,İzoşinolin Alkaloidleri,CN1C[C@H](CC#N)C[C@@H]2c3cccc4[nH]c(Cl)c(c34)C[C@H]21.CS(=O)(=O)O,5.5179,3034.59
+453,CHEMBL379794,CHEMBL379794,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CC(=O)N[C@@H](C)C(=O)O)c1=O,5.5171,3040.18
+454,CHEMBL11367,CHEMBL11367,Stilbenoidler & Kurkuminoidler,CC/C(=C(\c1ccc(OC(C)=O)cc1)c1cccc(OC(C)=O)c1)c1cccc(OC(C)=O)c1,5.5169,3041.59
+455,CHEMBL11041,CHEMBL11041,Stilbenoidler & Kurkuminoidler,CC/C(=C(\c1ccc(OC(C)=O)cc1)c1cccc(OC(C)=O)c1)c1ccc(OC(C)=O)cc1,5.5169,3041.59
+456,CHEMBL140820,CHEMBL140820,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1ccc(CCOS(=O)(=O)C(F)(F)F)cc1,5.513,3069.02
+457,CHEMBL91725,CHEMBL91725,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)OC[C@@]1(C)C2C[C@H](OS(=O)(=O)c3ccccc3)[C@@]3(C)Oc4cc(-c5cccnc5)oc(=O)c4[C@H](O)C3[C@@]2(C)CC[C@@H]1OC(C)=O,5.5129,3069.73
+458,CHEMBL166742,CHEMBL166742,Sülfonatlı & Sülfatlı Küçük Moleküller,O=[N+]([O-])c1ccc(S(=O)(=O)OCCCl)cc1,5.5128,3070.44
+459,CHEMBL38828,CHEMBL38828,Sülfonatlı & Sülfatlı Küçük Moleküller,CC[C@@](C)(c1ccc(O)cc1)[C@H](CCCCOS(C)(=O)=O)c1ccc(O)cc1,5.5125,3072.56
+460,CHEMBL422757,CHEMBL422757,Stilbenoidler & Kurkuminoidler,COc1ccc2c(c1)OCC(c1ccc(F)cc1)=C2c1ccc(OCCN2CCOCC2)cc1,5.5125,3072.56
+461,CHEMBL3989419,ACETERGAMINE,İzoşinolin Alkaloidleri,CC(=O)NC[C@@H]1C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1,5.5116,3078.93
+462,CHEMBL572323,CHEMBL572323,Kalkon Türevleri,COc1cc(O)c(C(=O)/C=C/c2ccc(Cl)cc2)c(OC)c1,5.5115,3079.64
+463,CHEMBL160782,CHEMBL160782,Sülfonatlı & Sülfatlı Küçük Moleküller,NC1=CS(=O)(=O)OC12C1CC3CC(C1)CC2C3,5.5104,3087.45
+464,CHEMBL2107714,VINCONATE,İzoşinolin Alkaloidleri,CCN1CCc2c3n(c4ccccc24)C(C(=O)OC)=CCC31,5.5103,3088.16
+465,CHEMBL44948,CHEMBL44948,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(O)c(C(=O)NCCO)c(=O)oc3c2C)OC(C)(C)[C@@H]1OC,5.5092,3095.99
+466,CHEMBL170630,ETHANE DIMETHANE SULFONATE,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCOS(C)(=O)=O,5.5091,3096.71
+467,CHEMBL1922298,CHEMBL1922298,Kalkon Türevleri,O=C(/C=C/c1ccc(Cl)cc1)c1ccc(NC(=S)Nc2ccccc2)cc1,5.5076,3107.42
+468,CHEMBL1213135,ERGONOVINE MALEATE,İzoşinolin Alkaloidleri,C[C@@H](CO)NC(=O)[C@@H]1C=C2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1.O=C(O)/C=C\C(=O)O,5.5073,3109.57
+469,CHEMBL290487,CHEMBL290487,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)CS(=O)(=O)OCCCl,5.5064,3116.02
+470,CHEMBL458904,PATENTIFLORIN A,Doğal Ürünler (Natural Products),COc1cc2c(O[C@@H]3O[C@H](C)[C@@H](O)[C@H](O)[C@H]3O)c3c(c(-c4ccc5c(c4)OCO5)c2cc1OC)C(=O)OC3,5.5056,3121.76
+471,CHEMBL4288948,CHEMBL4288948,Kalkon Türevleri,COCOc1ccccc1/C=C/C(=O)c1cc(F)ccc1O,5.5046,3128.96
+472,CHEMBL154568,CHEMBL154568,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OC[C@]2(O)O[C@H](C)[C@@H](C)C[C@H]2C)cc1,5.5035,3136.9
+473,CHEMBL17071,CHEMBL17071,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCF,5.5024,3144.85
+474,CHEMBL1490955,CHEMBL1490955,Kumarin Yapıları,COc1ccc(COc2ccc3ccc(=O)oc3c2)cc1,5.5012,3153.55
+475,CHEMBL44391,CHEMBL44391,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(=O)c(/C(C)=N/OC)c(O)oc3c2C)OC(C)(C)[C@@H]1OC,5.5008,3156.46
+476,CHEMBL3833410,KAOLIN ANHYDROUS,Doğal Ürünler (Natural Products),O=[Al]O[Si](=O)O[Si](=O)O[Al]=O,5.5005,3158.64
+477,CHEMBL1712170,ETHYLMORPHINE,İzoşinolin Alkaloidleri,CCOc1ccc2c3c1O[C@H]1[C@@H](O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341,5.4994,3166.65
+478,CHEMBL194793,CHEMBL194793,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)OC1CC2CC(OS(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC1N2C,5.4983,3174.68
+479,CHEMBL2268725,7-(6-CHLORONICOTINOYLOXY)COUMARIN,Kumarin Yapıları,O=C(Oc1ccc2ccc(=O)oc2c1)c1ccc(Cl)nc1,5.4979,3177.61
+480,CHEMBL561002,CHEMBL561002,Stilbenoidler & Kurkuminoidler,C=CCNC(=O)c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,5.4967,3186.4
+481,CHEMBL3833365,KAOLIN,Doğal Ürünler (Natural Products),O.O.O=[Al]O[Si](=O)O[Si](=O)O[Al]=O,5.4966,3187.13
+482,CHEMBL141714,CHEMBL141714,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)=C(C)OS(=O)(=O)C(F)(F)F,5.4963,3189.33
+483,CHEMBL930,GLUTAMINE,Doğal Ürünler (Natural Products),NC(=O)CC[C@H](N)C(=O)O,5.4962,3190.07
+484,CHEMBL2268543,"7-(3,5-DIMETHOXYBENZYLOXY)COUMARIN",Kumarin Yapıları,COc1cc(COc2ccc3ccc(=O)oc3c2)cc(OC)c1,5.4961,3190.8
+485,CHEMBL132094,CHEMBL132094,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC[C@]1(O)O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,5.4954,3195.95
+486,CHEMBL2105586,VINCANTRIL,İzoşinolin Alkaloidleri,O=C1CCC2NCCc3c2n1c1ccc(Cl)cc31,5.4948,3200.37
+487,CHEMBL167526,CHEMBL167526,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OCCCl)C(F)(F)F,5.4939,3207.01
+488,CHEMBL487052,CHEMBL487052,Kalkon Türevleri,O=C(/C=C/c1cccc2ccccc12)c1ccc([N+](=O)[O-])cc1,5.4939,3207.01
+489,CHEMBL3134390,CHEMBL3134390,Doğal Ürünler (Natural Products),CC(C)=CCC/C(C)=C/CC/C(C)=C/CC/C(C)=C/Cc1cc(C(=O)O)ccc1O,5.4922,3219.59
+490,CHEMBL1200938,METHYSERGIDE MALEATE,İzoşinolin Alkaloidleri,CC[C@@H](CO)NC(=O)[C@@H]1C=C2c3cccc4c3c(cn4C)C[C@H]2N(C)C1.O=C(O)/C=C\C(=O)O,5.4912,3227.01
+491,CHEMBL341930,CHEMBL341930,Sülfonatlı & Sülfatlı Küçük Moleküller,O=C(Cc1ccccc1)N[C@@H]1C(=O)N2C(C(=O)OCc3ccccc3)=C(OS(=O)(=O)C(F)(F)F)NC[C@H]12,5.489,3243.4
+492,CHEMBL448042,CHEMBL448042,Kumarin Yapıları,Cc1ccc2c(CNc3ccc(Br)cc3)cc(=O)oc2c1,5.4887,3245.64
+493,CHEMBL264607,CHEMBL264607,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(=O)c(C(=O)NOCC)c(O)oc3c2C)OC(C)(C)[C@@H]1OC,5.4879,3251.62
+494,CHEMBL262129,CHEMBL262129,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(=O)c(/C(C)=N/OCOCCOC)c(O)oc3c2C)OC(C)(C)[C@@H]1OC,5.4874,3255.37
+495,CHEMBL76,CHLOROQUINE,Doğal Ürünler (Natural Products),CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12,5.4871,3257.62
+496,CHEMBL358353,CHEMBL358353,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OC=C1CCCCC1)C(F)(F)F,5.4865,3262.12
+497,CHEMBL3086767,CHEMBL3086767,Doğal Ürünler (Natural Products),CCOC(=O)NCCCC(=O)NCCc1ccccc1,5.4865,3262.12
+498,CHEMBL609,TRIENTINE,Doğal Ürünler (Natural Products),NCCNCCNCCN,5.4846,3276.42
+499,CHEMBL337704,CHEMBL337704,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1CN(S(C)(=O)=O)c2cc(OCc3ccccc3)c([N+](=O)[O-])cc21,5.4823,3293.82
+500,CHEMBL264587,CHEMBL264587,Sülfonatlı & Sülfatlı Küçük Moleküller,CNC(=O)CCCCn1c(=O)c(C)cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c1=O,5.4796,3314.36
+501,CHEMBL42232,CHEMBL42232,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(=O)c(C(=O)NOC)c(O)oc3c2C)OC(C)(C)[C@@H]1OC,5.4785,3322.77
+502,CHEMBL167267,CHEMBL167267,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)NS(=O)(=O)N1N=C(OS(C)(=O)=O)CC1(C)C,5.4785,3322.77
+503,CHEMBL2106986,PROTERGURIDE,İzoşinolin Alkaloidleri,CCCN1C[C@@H](NC(=O)N(CC)CC)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,5.4784,3323.53
+504,CHEMBL4468869,CHEMBL4468869,Kumarin Yapıları,CC(=O)Oc1ccc(-c2cc3ccc(OC(C)=O)c(OC(C)=O)c3oc2=O)cc1OC(C)=O,5.4782,3325.06
+505,CHEMBL3109308,CHEMBL3109308,Stilbenoidler & Kurkuminoidler,CC(C)=CCc1c(O)cc(/C=C/c2ccc(O)c(O)c2)cc1O,5.4772,3332.73
+506,CHEMBL352170,CHEMBL352170,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(=O)(=O)CS(C)(=O)=O,5.4769,3335.03
+507,CHEMBL1172401,CHEMBL1172401,Stilbenoidler & Kurkuminoidler,CC(=O)Oc1cc(/C=C/c2ccc([N+](=O)[O-])cc2)cc(OC(C)=O)c1,5.4764,3338.87
+508,CHEMBL341600,CHEMBL341600,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1ccc(CCOS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1,5.4732,3363.57
+509,CHEMBL194196,CHEMBL194196,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)OC1CC2CC(OS(=O)(=O)c3cccc(C)c3)CC1N2C,5.4722,3371.32
+510,CHEMBL3985253,CHEMBL3985253,Kalkon Türevleri,CC(C)=CCOc1ccc(C(=O)/C=C/c2ccc3ccccc3c2)c(O)c1,5.4718,3374.43
+511,CHEMBL2348584,CHEMBL2348584,Doğal Ürünler (Natural Products),CC(C)(C)OC(=O)N1C[C@@H](CCl)c2c1cc1c3c(cccc23)C(=O)NO1,5.4694,3393.13
+512,CHEMBL1761764,CHEMBL1761764,Kumarin Yapıları,COc1ccc2oc(=O)c(-c3ccsc3)cc2c1,5.468,3404.08
+513,CHEMBL3184846,MEFESERPINE,İzoşinolin Alkaloidleri,COC(=O)[C@H]1[C@H]2C[C@@H]3c4[nH]c5cc(OC)ccc5c4CCN3C[C@H]2C[C@@H](OC(=O)COc2ccc(OC)cc2)[C@@H]1OC,5.4677,3406.43
+514,CHEMBL2408769,CHEMBL2408769,Kumarin Yapıları,O=C(c1ccc(O)cc1)c1cc2cc(O)ccc2oc1=O,5.4672,3410.36
+515,CHEMBL486875,CHEMBL486875,Kalkon Türevleri,COc1cc(/C=C/C(=O)c2c(O)cc(O)c(CC=C(C)C)c2O)cc(OC)c1OC,5.4665,3415.86
+516,CHEMBL2333805,CHEMBL2333805,Kalkon Türevleri,COc1ccc(C(=O)/C=C/c2ccc(O)cc2)c(O)c1,5.4651,3426.89
+517,CHEMBL275363,CHEMBL275363,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(CBr)OCCCl,5.4626,3446.67
+518,CHEMBL91772,CHEMBL91772,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1c(F)cc(OC(=O)N[C@@H](CCCC(=O)O)C(=O)O)cc1F,5.4625,3447.47
+519,CHEMBL2375859,CHEMBL2375859,Kumarin Yapıları,O=c1oc2ccccc2cc1-c1nc2cc(F)ccc2[nH]1,5.4609,3460.19
+520,CHEMBL2104653,CLORFENVINFOS,İzoşinolin Alkaloidleri,CCOP(=O)(OCC)O/C(=C\Cl)c1ccc(Cl)cc1Cl,5.4592,3473.76
+521,CHEMBL2106009,CIANERGOLINE,İzoşinolin Alkaloidleri,CN1C[C@H](CC(C#N)C(N)=O)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,5.4573,3488.99
+522,CHEMBL45220,CHEMBL45220,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(O)c(C(=O)NCCN4CCOCC4)c(=O)oc3c2C)OC(C)(C)[C@@H]1OC,5.4571,3490.6
+523,CHEMBL4240413,CHEMBL4240413,Doğal Ürünler (Natural Products),COc1cc(-c2nncn2C)ccc1Nc1ncc2cc(C)nc(NC(O)C(C)(C)C)c2n1,5.4569,3492.21
+524,CHEMBL31574,FISETIN,Doğal Ürünler (Natural Products),O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12,5.4556,3502.68
+525,CHEMBL275438,CHEMBL275438,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCCl,5.4554,3504.29
+526,CHEMBL388343,CHEMBL388343,Kumarin Yapıları,O=c1oc2cc(O)c(O)cc2cc1-c1ccc(O)c(O)c1,5.4543,3513.18
+527,CHEMBL243829,FLAVOKAWAIN A,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2c(O)cc(OC)cc2OC)cc1,5.454,3515.6
+528,CHEMBL378544,VINBLASTINE SULFATE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1.O=S(=O)(O)O,5.4523,3529.39
+529,CHEMBL1728023,CHEMBL1728023,Doğal Ürünler (Natural Products),O.O.O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12,5.4517,3534.27
+530,CHEMBL387278,CHEMBL387278,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCn1c(=O)c(C)cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c1=O,5.4501,3547.32
+531,CHEMBL210927,CHEMBL210927,Kumarin Yapıları,Cc1cc(=O)oc2cc(O)c3c4c(oc3c12)CCCC4,5.45,3548.13
+532,CHEMBL504,DIMETHYL SULFOXIDE,Doğal Ürünler (Natural Products),C[S+](C)[O-],5.4487,3558.77
+533,CHEMBL4553497,CHEMBL4553497,Kumarin Yapıları,O=c1oc2c(O)c(O)ccc2cc1-c1ccc(O)cc1,5.4463,3578.49
+534,CHEMBL214391,CHEMBL214391,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CCc2ccccc2)c1=O,5.4459,3581.79
+535,CHEMBL280041,CHEMBL280041,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(CCl)OCCCl,5.4457,3583.44
+536,CHEMBL38992,ETISULERGINE,İzoşinolin Alkaloidleri,CCN(CC)S(=O)(=O)N[C@H]1C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1,5.4456,3584.26
+537,CHEMBL373341,CHEMBL373341,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)OC1CC2CC(OS(=O)(=O)c3ccc(C)cc3)CC1N2C,5.4449,3590.05
+538,CHEMBL2234673,CHEMBL2234673,Kumarin Yapıları,COc1ccc2oc(=O)cc(COc3cccc(NC(C)=O)c3)c2c1,5.4401,3629.94
+539,CHEMBL44,GENISTEIN,İzoşinolin Alkaloidleri,O=c1c(-c2ccc(O)cc2)coc2cc(O)cc(O)c12,5.4401,3629.94
+540,CHEMBL142078,CHEMBL142078,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1ccc(COS(=O)(=O)C(F)(F)F)cc1,5.4394,3635.8
+541,CHEMBL196151,CHEMBL196151,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(S(=O)(=O)OC2CC3CC(OC(C)=O)C(C2)N3C)cc1,5.4376,3650.9
+542,CHEMBL444775,PHAKELLI STATIN 11,Doğal Ürünler (Natural Products),CC[C@H](C)[C@@H]1NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCN2C(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCN2C(=O)[C@H](CCC(N)=O)NC(=O)[C@@H]2CCCN2C(=O)[C@H](Cc2ccccc2)NC1=O,5.4368,3657.63
+543,CHEMBL476787,CHEMBL476787,Kalkon Türevleri,CCOc1ccc(OC)cc1C(=O)/C=C/c1ccc(C)s1,5.4362,3662.69
+544,CHEMBL3402548,CHEMBL3402548,Kalkon Türevleri,C=C(C)C(=O)Cc1c(OC)ccc(C(=O)/C=C/c2ccc(O)cc2)c1O,5.436,3664.38
+545,CHEMBL145555,CHEMBL145555,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCC[C@H](OS(C)(=O)=O)[C@H]1CC[C@@H]([C@@H]2CC[C@H]([C@@H](CCCCCCCCCC[C@H](CC3=C[C@H](C)OC3=O)OS(C)(=O)=O)OS(C)(=O)=O)O2)O1,5.4346,3676.21
+546,CHEMBL378474,CHEMBL378474,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCN(CC(=O)O)CC(=O)O)c1=O,5.4343,3678.75
+547,CHEMBL1201356,METHYLERGONOVINE,İzoşinolin Alkaloidleri,CC[C@@H](CO)NC(=O)[C@@H]1C=C2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1,5.4337,3683.83
+548,CHEMBL3039083,HYDROLYSIS PRODUCT OF BUSSEIN,Doğal Ürünler (Natural Products),CC(C)/C(O)=C1/C(=O)O[C@@H](c2ccoc2)[C@]2(C)C(O)[C@@H](O)[C@@]34OC5(C)OC67CC(C)(C(O)[C@]6(O)[C@@H](O)[C@]3(O5)C12)[C@H](CC(=O)O)[C@]74C,5.4332,3688.08
+549,CHEMBL4562261,CHEMBL4562261,Kumarin Yapıları,Cc1cccc2cc(-c3ccc([N+](=O)[O-])cc3)c(=O)oc12,5.4319,3699.13
+550,CHEMBL467827,CHEMBL467827,Kumarin Yapıları,O=C(OCc1ccccc1)c1ccc2oc(=O)ccc2c1,5.4317,3700.84
+551,CHEMBL90555,VINCRISTINE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C=O)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,5.4314,3703.39
+552,CHEMBL3989595,BIETASERPINE,İzoşinolin Alkaloidleri,CCN(CC)CCn1c2c(c3ccc(OC)cc31)CCN1C[C@H]3C[C@@H](OC(=O)c4cc(OC)c(OC)c(OC)c4)[C@H](OC)[C@@H](C(=O)OC)[C@H]3C[C@H]21,5.4311,3705.95
+553,CHEMBL19299,LOXOPROFEN,Doğal Ürünler (Natural Products),CC(C(=O)O)c1ccc(CC2CCCC2=O)cc1,5.4308,3708.51
+554,CHEMBL1184529,"3,6-DIAMINO-10-METHYLACRIDINIUM",İzoşinolin Alkaloidleri,C[n+]1c2cc(N)ccc2cc2ccc(N)cc21,5.4307,3709.37
+555,CHEMBL14574,CHEMBL14574,Stilbenoidler & Kurkuminoidler,C=CCOc1ccc2c(c1)CCc1ccccc1/C(CC)=C\2c1ccccc1,5.4294,3720.49
+556,CHEMBL2105224,PHOLCODINE,İzoşinolin Alkaloidleri,CN1CC[C@]23c4c5ccc(OCCN6CCOCC6)c4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5,5.4282,3730.78
+557,CHEMBL3991433,VINEPIDINE,İzoşinolin Alkaloidleri,CC[C@H]1C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C=O)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,5.428,3732.5
+558,CHEMBL211582,CHEMBL211582,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(C)c1=O,5.426,3749.73
+559,CHEMBL545,ALCOHOL,Doğal Ürünler (Natural Products),CCO,5.4258,3751.46
+560,CHEMBL437717,CHEMBL437717,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)(C)[Si](C)(C)OC[C@H]1O[C@@H](n2nncc2C(N)=O)[C@H](O[Si](C)(C)C(C)(C)C)[C@]12OS(=O)(=O)C=C2N,5.4237,3769.64
+561,CHEMBL451507,CHEMBL451507,Kalkon Türevleri,CCCOc1ccc(OC)cc1C(=O)/C=C/c1ccc(C)s1,5.422,3784.43
+562,CHEMBL4213360,CHEMBL4213360,Stilbenoidler & Kurkuminoidler,O=[N+]([O-])c1ccc(/C=C/c2cc(O)c(O)c(O)c2)cc1,5.4218,3786.17
+563,CHEMBL373496,GRAMICIDIN S,Doğal Ürünler (Natural Products),CC(C)C[C@@H]1NC(=O)[C@H](CCCN)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCN)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccccc2)NC1=O,5.4216,3787.91
+564,CHEMBL2105552,VINYLBITAL,İzoşinolin Alkaloidleri,C=CC1(C(C)CCC)C(=O)NC(=O)NC1=O,5.4216,3787.91
+565,CHEMBL452555,CHEMBL452555,Kumarin Yapıları,COc1ccc(N2CCN(C(=O)c3cc4ccccc4oc3=O)CC2)cc1,5.4214,3789.66
+566,CHEMBL3311171,CHEMBL3311171,Kumarin Yapıları,O=C(CCCCCOc1ccc2oc(=O)ccc2c1)NO,5.4205,3797.52
+567,CHEMBL444729,CHEMBL444729,Kalkon Türevleri,COc1ccc(C(=O)/C=C/c2ccc(C)s2)c(O)c1O,5.4192,3808.9
+568,CHEMBL518508,CHEMBL518508,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)[C@H](CC(C)C)NP(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,5.4175,3823.84
+569,CHEMBL18316,CHEMBL18316,Stilbenoidler & Kurkuminoidler,CC1(O)OC(=O)C(c2ccccc2)=C1c1ccc(S(C)(=O)=O)cc1,5.4161,3836.19
+570,CHEMBL436400,CHEMBL436400,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1ccc(CCOS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1,5.4138,3856.56
+571,CHEMBL1548614,CHEMBL1548614,Kumarin Yapıları,COc1ccc(-c2c(C)c3ccc(O)cc3oc2=O)cc1,5.4135,3859.22
+572,CHEMBL56716,CHEMBL56716,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC(=O)Nc1ccc(CCCC(N)=O)cc1,5.4132,3861.89
+573,CHEMBL3359871,CHEMBL3359871,Kumarin Yapıları,COc1cccc(-c2cc3cc(Br)cc(OC)c3oc2=O)c1,5.4132,3861.89
+574,CHEMBL3989538,VINROSIDINE SULFATE,İzoşinolin Alkaloidleri,CC[C@@H]1CN2CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C[C@@H](C2)C1O.O=S(=O)(O)O,5.4125,3868.12
+575,CHEMBL463371,CHEMBL463371,Stilbenoidler & Kurkuminoidler,C1COCCN1.C1COCCN1.COc1ccc(/C=C\c2cc(F)c(OC)c(OC)c2)cc1OP(=O)(O)O,5.4124,3869.01
+576,CHEMBL453852,CHEMBL453852,Kumarin Yapıları,O=C(c1ccccc1)N1CCN(C(=O)c2cc3ccccc3oc2=O)CC1,5.4113,3878.82
+577,CHEMBL1331216,HYOSCYAMINE,İzoşinolin Alkaloidleri,CN1[C@@H]2CC[C@H]1C[C@@H](OC(=O)[C@H](CO)c1ccccc1)C2,5.4103,3887.76
+578,CHEMBL517712,ATROPINE,İzoşinolin Alkaloidleri,CN1[C@@H]2CC[C@H]1C[C@@H](OC(=O)C(CO)c1ccccc1)C2,5.4103,3887.76
+579,CHEMBL5195695,CHEMBL5195695,Stilbenoidler & Kurkuminoidler,C[N+](C)(CCOc1ccc(/C=C/c2ccccc2)cc1)C1CCCCC1.[I-],5.41,3890.45
+580,CHEMBL2106110,BRAZERGOLINE,İzoşinolin Alkaloidleri,CN1C[C@H](COC(=O)N2CCCCCC2)C[C@@H]2c3cccc4[nH]c(Br)c(c34)C[C@H]21,5.41,3890.45
+581,CHEMBL295182,CHEMBL295182,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(O)c(/C(C)=N/OCc4ccsc4)c(=O)oc3c2C)OC(C)(C)[C@@H]1OC,5.4098,3892.24
+582,CHEMBL83063,RITODRINE,Doğal Ürünler (Natural Products),CC(NCCc1ccc(O)cc1)C(O)c1ccc(O)cc1,5.4097,3893.14
+583,CHEMBL5288106,CHEMBL5288106,Stilbenoidler & Kurkuminoidler,CCOc1cc(/C=C/c2ccc(O)c(O)c2)cc(OCC)c1,5.4081,3907.51
+584,CHEMBL1165452,CHEMBL1165452,Kalkon Türevleri,COc1cc2c(c(O)c1C(=O)/C=C/c1ccc(O)c(O)c1)C=CC(C)(C)O2,5.4068,3919.22
+585,CHEMBL463153,CHEMBL463153,Stilbenoidler & Kurkuminoidler,C1CCNCC1.C1CCNCC1.COc1ccc(/C=C\c2cc(F)c(OC)c(OC)c2)cc1OP(=O)(O)O,5.4062,3924.64
+586,CHEMBL1595,DIHYDROCODEINE,İzoşinolin Alkaloidleri,COc1ccc2c3c1O[C@H]1[C@@H](O)CC[C@H]4[C@@H](C2)N(C)CC[C@@]341,5.4057,3929.16
+587,CHEMBL52440,DEXTROMETHORPHAN,İzoşinolin Alkaloidleri,COc1ccc2c(c1)[C@]13CCCC[C@@H]1[C@H](C2)N(C)CC3,5.4056,3930.07
+588,CHEMBL3819219,CHEMBL3819219,Kumarin Yapıları,CC(C)OP(=O)(Nc1ccc(-c2cc3ccc(OS(N)(=O)=O)cc3oc2=O)cc1)OC(C)C,5.4044,3940.94
+589,CHEMBL17428,CHEMBL17428,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(CCl)OCCF,5.4037,3947.3
+590,CHEMBL2268546,(E)-7-(2-BUTENYLOXY)COUMARIN,Kumarin Yapıları,C/C=C/COc1ccc2ccc(=O)oc2c1,5.403,3953.67
+591,CHEMBL44406,CHEMBL44406,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(O)c(C(C)=O)c(=O)oc3c2C)OC(C)(C)[C@@H]1OC,5.4005,3976.49
+592,CHEMBL73151,TERGURIDE,İzoşinolin Alkaloidleri,CCN(CC)C(=O)N[C@H]1C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1,5.4003,3978.32
+593,CHEMBL1744473,CHEMBL1744473,Stilbenoidler & Kurkuminoidler,COC(=O)CNOP(=O)(ONCC(=O)OC)Oc1cc(/C=C\c2cc(F)c(OC)c(OC)c2)ccc1OC,5.3999,3981.99
+594,CHEMBL380100,CHEMBL380100,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCN)c1=O,5.3997,3983.82
+595,CHEMBL342390,CHEMBL342390,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1ccc(COS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1,5.3996,3984.74
+596,CHEMBL396806,CHEMBL396806,Kalkon Türevleri,COc1ccc(OC)c(C(=O)/C=C/c2occc2Br)c1,5.3987,3993.01
+597,CHEMBL1916041,CHEMBL1916041,Doğal Ürünler (Natural Products),CO[13c]1[13cH][13c](/C=C/C(=O)CC(=O)/C=C/[13c]2[13cH][13cH][13c](O)[13c](OC)[13cH]2)[13cH][13cH][13c]1O,5.3984,3995.77
+598,CHEMBL140,CURCUMIN,Doğal Ürünler (Natural Products),COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,5.3984,3995.77
+599,CHEMBL3596580,CHEMBL3596580,Kumarin Yapıları,CC(C)=CCc1c(O)cc(O)c2ccc(=O)oc12,5.3983,3996.69
+600,CHEMBL2106325,DIMEMORFAN,İzoşinolin Alkaloidleri,Cc1ccc2c(c1)[C@]13CCCC[C@@H]1[C@H](C2)N(C)CC3,5.3981,3998.53
+601,CHEMBL354349,EUFLAVINE,İzoşinolin Alkaloidleri,C[n+]1c2cc(N)ccc2cc2ccc(N)cc21.[Cl-],5.3981,3998.53
+602,CHEMBL342743,CHEMBL342743,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OC1=CCCCC1)C(F)(F)F,5.3974,4004.98
+603,CHEMBL142437,CHEMBL142437,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OC1=CCCCCC1)C(F)(F)F,5.3974,4004.98
+604,CHEMBL442490,CHEMBL442490,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(O/C1=C/CCCCCC1)C(F)(F)F,5.3974,4004.98
+605,CHEMBL5953060,CHEMBL5953060,Doğal Ürünler (Natural Products),CN[C@@H](C)C(=O)N[C@H]1CCO[C@H]2CC(C)(C)C(C(=O)N[C@@H]3CCCc4ccccc43)N2C1=O,5.3965,4013.28
+606,CHEMBL1457,HYDROCODONE,İzoşinolin Alkaloidleri,COc1ccc2c3c1O[C@H]1C(=O)CC[C@H]4[C@@H](C2)N(C)CC[C@]314,5.3915,4059.76
+607,CHEMBL3426676,CHEMBL3426676,Kumarin Yapıları,COc1cc2cc(COC(=O)CC(C)C)ccc2c2oc(=O)ccc12,5.391,4064.43
+608,CHEMBL2296455,CHEMBL2296455,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2cc(O)ccc2O)cc1OC,5.3909,4065.37
+609,CHEMBL364613,CORONARIDINE,İzoşinolin Alkaloidleri,CC[C@H]1C[C@@H]2CN3CCc4c([nH]c5ccccc45)[C@](C(=O)OC)(C2)[C@H]13,5.3893,4080.37
+610,CHEMBL3359862,CHEMBL3359862,Kumarin Yapıları,COc1cc(-c2cc3cc(Cl)ccc3oc2=O)cc(OC)c1OC,5.3891,4082.25
+611,CHEMBL4294564,CHEMBL4294564,Kalkon Türevleri,O=C(/C=C/c1ccccc1O)c1cc(I)ccc1O,5.3879,4093.55
+612,CHEMBL4081652,CHEMBL4081652,Kalkon Türevleri,COc1ccccc1/C=C/C(=O)c1c(O)cccc1O,5.3872,4100.15
+613,CHEMBL1096287,CHEMBL1096287,Kalkon Türevleri,O=C(/C=C/c1ccc([N+](=O)[O-])cc1)c1ccc2ccccc2c1,5.3852,4119.08
+614,CHEMBL1275978,CHEMBL1275978,Stilbenoidler & Kurkuminoidler,CNc1ccc(/C=C/c2ccc(Br)cc2)cc1,5.3826,4143.81
+615,CHEMBL2268532,7-(2-PENTYNYLOXY)COUMARIN,Kumarin Yapıları,CCC#CCOc1ccc2ccc(=O)oc2c1,5.3814,4155.28
+616,CHEMBL1164296,CHEMBL1164296,Kalkon Türevleri,COc1cc(/C=C/C(=O)c2c(OC)cc3c(c2O)C=CC(C)(C)O3)ccc1O,5.381,4159.11
+617,CHEMBL3109305,CHEMBL3109305,Stilbenoidler & Kurkuminoidler,CC(C)=CCC/C(C)=C/Cc1c(O)cc(O)cc1/C=C/c1ccc(O)c(O)c1,5.3793,4175.42
+618,CHEMBL1060,"SODIUM PHOSPHATE, DIBASIC, ANHYDROUS",Doğal Ürünler (Natural Products),O=P([O-])([O-])O.[Na+].[Na+],5.3779,4188.9
+619,CHEMBL3989546,VINZOLIDINE SULFATE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@]5(OC(=O)N(CCCl)C5=O)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1.Cl.O=S(=O)(O)O,5.3778,4189.86
+620,CHEMBL2268726,"7-(2,4-DICHLOROBENZOYLOXY)COUMARIN",Kumarin Yapıları,O=C(Oc1ccc2ccc(=O)oc2c1)c1ccc(Cl)cc1Cl,5.3778,4189.86
+621,CHEMBL511341,CHEMBL511341,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Mg+2],5.3772,4195.66
+622,CHEMBL1458040,7-(4-METHOXYBENZOYLOXY)COUMARIN,Kumarin Yapıları,COc1ccc(C(=O)Oc2ccc3ccc(=O)oc3c2)cc1,5.3744,4222.8
+623,CHEMBL2094006,CHEMBL2094006,Doğal Ürünler (Natural Products),CCCCCC[C@@H](C)[C@H](O)CC(=O)NCC(=O)N[C@H](C(=O)C[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](Cc1ccccc1)C(=O)OC)C(C)C,5.3727,4239.36
+624,CHEMBL139775,CHEMBL139775,Sülfonatlı & Sülfatlı Küçük Moleküller,COC1OC(CO[Si](C)(C)C(C)(C)C)C2(OS(=O)(=O)C=C2N)C1O[Si](C)(C)C(C)(C)C,5.372,4246.2
+625,CHEMBL2348583,CHEMBL2348583,Doğal Ürünler (Natural Products),CN1Oc2cc3c(c4cccc(c24)C1=O)[C@H](CCl)CN3C(=O)OC(C)(C)C,5.3718,4248.15
+626,CHEMBL1835229,CHEMBL1835229,Kumarin Yapıları,Cc1cccc(-c2cc3cc(C)ccc3oc2=O)c1,5.3688,4277.6
+627,CHEMBL431110,CHEMBL431110,Stilbenoidler & Kurkuminoidler,CCCC/C(=C(/CCCC)c1cccc(OC(C)=O)c1)c1cccc(OC(C)=O)c1,5.3687,4278.58
+628,CHEMBL355399,CHEMBL355399,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OCC2=C(COS(=O)(=O)c3ccc(C)cc3)C(=O)c3ccccc3C2=O)cc1,5.3687,4278.58
+629,CHEMBL985,UREA,Doğal Ürünler (Natural Products),NC(N)=O,5.3684,4281.54
+630,CHEMBL3360731,CHEMBL3360731,Kumarin Yapıları,Cc1ccc2oc(=O)c(-c3cccc([N+](=O)[O-])c3)cc2c1,5.3679,4286.47
+631,CHEMBL310219,CHEMBL310219,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)O[C@H]1C(=O)[C@@]2(C)C([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2OS(C)(=O)=O,5.3671,4294.38
+632,CHEMBL1964546,PROFLAVINE SULFATE,İzoşinolin Alkaloidleri,Nc1ccc2cc3ccc(N)cc3nc2c1.O=S(=O)(O)O,5.367,4295.36
+633,CHEMBL295446,CHEMBL295446,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(O)c(C(N)=O)c(=O)oc3c2C)OC(C)(C)[C@@H]1OC,5.3647,4318.17
+634,CHEMBL1503830,7-(4-NITROBENZOYLOXY)COUMARIN,Kumarin Yapıları,O=C(Oc1ccc2ccc(=O)oc2c1)c1ccc([N+](=O)[O-])cc1,5.3646,4319.17
+635,CHEMBL2282871,"TRANS-3-(3,4-DIMETHOXYPHENYL)-6-(3,5-DIMETHOXYSTYRYL)COUMARIN",Kumarin Yapıları,COc1cc(/C=C/c2ccc3oc(=O)c(-c4ccc(OC)c(OC)c4)cc3c2)cc(OC)c1,5.3636,4329.12
+636,CHEMBL2282870,"CIS-3-(3,4-DIMETHOXYPHENYL)-6-(3,5-DIMETHOXYSTYRYL)COUMARIN",Kumarin Yapıları,COc1cc(/C=C\c2ccc3oc(=O)c(-c4ccc(OC)c(OC)c4)cc3c2)cc(OC)c1,5.3636,4329.12
+637,CHEMBL408504,TYROCIDINE A,Doğal Ürünler (Natural Products),CC(C)C[C@@H]1NC(=O)[C@H](CCCN)NC(=O)[C@H](C(C)C)NC(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2ccccc2)NC1=O,5.3617,4348.1
+638,CHEMBL3219156,CHEMBL3219156,Kumarin Yapıları,O=C(c1ccc(O)c(O)c1)c1cc2cc(O)ccc2oc1=O,5.3609,4356.12
+639,CHEMBL17267,CHEMBL17267,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(CI)OCCCl,5.3602,4363.15
+640,CHEMBL387370,CHEMBL387370,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CCCO)c1=O,5.3588,4377.24
+641,CHEMBL2268544,7-(4-NITROPHENOXY)COUMARIN,Kumarin Yapıları,O=c1ccc2ccc(Oc3ccc([N+](=O)[O-])cc3)cc2o1,5.3586,4379.25
+642,CHEMBL280485,CHEMBL280485,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OCCCl)c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,5.358,4385.31
+643,CHEMBL2260553,3-(2-BROMOACETYL)-COUMARIN,Kumarin Yapıları,O=C(CBr)c1cc2ccccc2oc1=O,5.3576,4389.35
+644,CHEMBL389990,CHEMBL389990,Kumarin Yapıları,O=c1oc2cc(O)ccc2cc1-c1cccs1,5.3546,4419.77
+645,CHEMBL202076,CHEMBL202076,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OC[C@H]2CO[C@](Cn3ccnc3)(c3ccc(Cl)cc3Cl)O2)cc1,5.3537,4428.94
+646,CHEMBL2376886,CHEMBL2376886,Kumarin Yapıları,CCOC(=O)Nc1cc2ccccc2oc1=O,5.3534,4432.0
+647,CHEMBL379599,CHEMBL379599,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CC(=O)O)c1=O,5.3521,4445.29
+648,CHEMBL290773,CHEMBL290773,Sülfonatlı & Sülfatlı Küçük Moleküller,CC[C@@H](c1ccc(O)cc1)[C@H](CCCCOS(C)(=O)=O)c1ccc(O)cc1,5.3496,4470.95
+649,CHEMBL229165,CHEMBL229165,Stilbenoidler & Kurkuminoidler,N=C(N)NCc1ccc(/C=C\c2ccc(CNC(=N)N)cc2)cc1,5.3429,4540.46
+650,CHEMBL264069,CHEMBL264069,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)n(CC(=O)N[C@@H](CC(=O)O)C(=O)O)c1=O,5.3423,4546.74
+651,CHEMBL199527,CHEMBL199527,Kumarin Yapıları,COc1cc(OC)cc(-c2cc3ccc(OC)cc3oc2=O)c1,5.3421,4548.83
+652,CHEMBL292707,IBUPROXAM,Doğal Ürünler (Natural Products),CC(C)Cc1ccc(C(C)C(=O)NO)cc1,5.342,4549.88
+653,CHEMBL344237,CHEMBL344237,Sülfonatlı & Sülfatlı Küçük Moleküller,NS(=O)(=O)c1ccc(COS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1,5.3401,4569.83
+654,CHEMBL17523,CHEMBL17523,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1cc(C)c(S(=O)(=O)OCCCl)c(C)c1,5.3399,4571.93
+655,CHEMBL1165342,VINCAMINE,İzoşinolin Alkaloidleri,CC[C@]12CCCN3CCc4c(n(c5ccccc45)[C@@](O)(C(=O)OC)C1)[C@@H]32,5.3398,4572.99
+656,CHEMBL490887,CHEMBL490887,Kumarin Yapıları,O=c1oc2ccccc2cc1CSc1nc2ccccc2s1,5.339,4581.42
+657,CHEMBL2376887,CHEMBL2376887,Kumarin Yapıları,CC(C)OC(=O)Nc1cc2ccccc2oc1=O,5.3388,4583.53
+658,CHEMBL4228102,CHEMBL4228102,Doğal Ürünler (Natural Products),CNCCc1cccc2c3c(ccc12)C=CC(=O)C3=O,5.3386,4585.64
+659,CHEMBL2375855,CHEMBL2375855,Kumarin Yapıları,O=C(O)c1ccc2[nH]c(-c3cc4ccccc4oc3=O)nc2c1,5.3375,4597.27
+660,CHEMBL12691,CHEMBL12691,Stilbenoidler & Kurkuminoidler,C/C(=C\c1ccc(C(=O)O)cc1)c1ccc(C(C)C)c(C(C)C)c1,5.3367,4605.75
+661,CHEMBL4543278,CHEMBL4543278,Kumarin Yapıları,CC(=O)Oc1ccc(-c2cc3ccc(OC(C)=O)c(OC(C)=O)c3oc2=O)cc1,5.3367,4605.75
+662,CHEMBL1915319,CHEMBL1915319,Kumarin Yapıları,COc1cc2cc(-c3ccc(O)cc3)c(=O)oc2cc1O,5.3362,4611.05
+663,CHEMBL2268723,"7-(3,5-DINITROBENZOYLOXY)COUMARIN",Kumarin Yapıları,O=C(Oc1ccc2ccc(=O)oc2c1)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1,5.3347,4627.01
+664,CHEMBL169400,CHEMBL169400,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCCCC(COS(C)(=O)=O)OS(C)(=O)=O,5.3337,4637.67
+665,CHEMBL1835224,CHEMBL1835224,Kumarin Yapıları,COc1ccc2oc(=O)c(-c3ccc(C)cc3)cc2c1,5.3335,4639.81
+666,CHEMBL4066488,CHEMBL4066488,Kumarin Yapıları,O=c1oc2ccc(O)cc2cc1-c1cccs1,5.3321,4654.79
+667,CHEMBL3220513,CHEMBL3220513,Kumarin Yapıları,O=C(Nc1cc2ccccc2oc1=O)c1ccc(Cl)c(Cl)c1,5.3319,4656.93
+668,CHEMBL449857,CHEMBL449857,Kalkon Türevleri,O=C(/C=C/c1ccc2ccccc2c1)c1ccc([N+](=O)[O-])cc1,5.3317,4659.08
+669,CHEMBL2105887,MERGOCRIPTINE,İzoşinolin Alkaloidleri,Cc1[nH]c2cccc3c2c1C[C@@H]1C3=C[C@@H](C(=O)N[C@]2(C(C)C)O[C@@]3(O)[C@@H]4CCCN4C(=O)[C@H](CC(C)C)N3C2=O)CN1C,5.3301,4676.27
+670,CHEMBL288905,CHEMBL288905,Kumarin Yapıları,C#CCONC(=O)O[C@H]1[C@@H](O)[C@H](Oc2ccc3c(O)c(C(=O)Nc4cccnc4)c(=O)oc3c2C)OC(C)(C)[C@@H]1OC,5.3293,4684.9
+671,CHEMBL5177606,CHEMBL5177606,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCC[N+]23CCC(CC2)CC3)cc1)\c1ccccc1.[I-],5.3289,4689.21
+672,CHEMBL1922299,CHEMBL1922299,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccc(NC(=S)Nc3ccccc3)cc2)cc1,5.3277,4702.19
+673,CHEMBL411317,RICCARDI C,Doğal Ürünler (Natural Products),Oc1ccc2c(c1)CCc1ccc(cc1)Oc1cc(ccc1O)CCc1ccc-2c(O)c1,5.3272,4707.6
+674,CHEMBL276795,CHEMBL276795,Stilbenoidler & Kurkuminoidler,CC/C1=C(\c2ccccc2)c2ccc(OCC(O)CO)cc2SCc2ccccc21,5.3269,4710.86
+675,CHEMBL452817,CHEMBL452817,Kumarin Yapıları,COc1ccccc1N1CCN(C(=O)c2cc3ccccc3oc2=O)CC1,5.3254,4727.16
+676,CHEMBL214143,CHEMBL214143,Sülfonatlı & Sülfatlı Küçük Moleküller,CN(C)C(=O)c1cnnn1[C@@H]1O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]2(OS(=O)(=O)C=C2N)[C@H]1O[Si](C)(C)C(C)(C)C,5.3252,4729.33
+677,CHEMBL263881,LYSERGIDE,İzoşinolin Alkaloidleri,CCN(CC)C(=O)[C@@H]1C=C2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1,5.3251,4730.42
+678,CHEMBL1201235,METHYLHOMATROPINE,İzoşinolin Alkaloidleri,C[N+]1(C)[C@@H]2CC[C@H]1C[C@@H](OC(=O)C(O)c1ccccc1)C2,5.3244,4738.05
+679,CHEMBL1835223,CHEMBL1835223,Kumarin Yapıları,COc1ccc2oc(=O)c(-c3cccc(C)c3)cc2c1,5.3237,4745.7
+680,CHEMBL162548,CHEMBL162548,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCc1ccc2c(c1)C(=O)C=CC2=O,5.3236,4746.79
+681,CHEMBL2104928,VINMEGALLATE,İzoşinolin Alkaloidleri,CC[C@]12C=CCN3CCc4c(n(c5ccccc45)C(COC(=O)c4cc(OC)c(OC)c(OC)c4)=C1)[C@@H]32,5.3219,4765.41
+682,CHEMBL124811,CHEMBL124811,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OC(F)(F)F)c1cccc(-c2ccoc2C2=CN3CCC2CC3)c1,5.3213,4772.0
+683,CHEMBL4094925,CHEMBL4094925,Kumarin Yapıları,NS(=O)(=O)Oc1ccc2cc(-c3ccc(NC(=O)Cc4ccccc4)cc3)c(=O)oc2c1,5.3208,4777.49
+684,CHEMBL1669132,CHEMBL1669132,Kumarin Yapıları,CCN(CC)c1ccc2c(-c3ccc(Cl)cc3)c(C#N)c(=O)oc2c1,5.3196,4790.71
+685,CHEMBL1372950,NICERGOLINE,İzoşinolin Alkaloidleri,CO[C@]12C[C@@H](COC(=O)c3cncc(Br)c3)CN(C)[C@@H]1Cc1cn(C)c3cccc2c13,5.3189,4798.44
+686,CHEMBL487071,CHEMBL487071,Kumarin Yapıları,Cc1cc(=O)oc2c(C)c3oc4c(c3cc12)CCC4,5.3172,4817.26
+687,CHEMBL4061169,CHEMBL4061169,Kumarin Yapıları,NS(=O)(=O)Oc1ccc2cc(-c3ccc([N+](=O)[O-])cc3)c(=O)oc2c1,5.3155,4836.15
+688,CHEMBL977,HYDROCORTISONE HEMISUCCINATE ANHYDROUS,Doğal Ürünler (Natural Products),C[C@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2[C@@H](O)C[C@@]2(C)[C@H]1CC[C@]2(O)C(=O)COC(=O)CCC(=O)O,5.3152,4839.49
+689,CHEMBL2105545,VINPOLINE,İzoşinolin Alkaloidleri,CC[C@]12CCCN3CCc4c(n(c5ccccc45)[C@@H](C(=O)OCC(C)O)C1)[C@@H]32,5.3123,4871.92
+690,CHEMBL610055,CHEMBL610055,Kalkon Türevleri,COc1cc(O)c(C(=O)/C=C/c2ccc(C)cc2)c(OC)c1,5.3118,4877.53
+691,CHEMBL343171,CHEMBL343171,Sülfonatlı & Sülfatlı Küçük Moleküller,O=C1O[C@@H]2CCCCC2/C1=C/OS(=O)(=O)C(F)(F)F,5.3104,4893.28
+692,CHEMBL32502,CHEMBL32502,Stilbenoidler & Kurkuminoidler,CC/C(=C(/CC)c1cccc(OC(C)=O)c1)c1cccc(OC(C)=O)c1,5.3103,4894.41
+693,CHEMBL1669134,CHEMBL1669134,Kumarin Yapıları,CCN(CC)c1ccc2c(-c3ccc(F)cc3)c(C#N)c(=O)oc2c1,5.3102,4895.53
+694,CHEMBL2311071,VINYL CHLORIDE,İzoşinolin Alkaloidleri,C=CCl,5.3091,4907.95
+695,CHEMBL119443,ERGONOVINE,İzoşinolin Alkaloidleri,C[C@@H](CO)NC(=O)[C@@H]1C=C2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1,5.309,4909.08
+696,CHEMBL12913,CHEMBL12913,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(C[C@H]2NC(=O)/C=C/C[C@@H](C(C#Cc3ccccc3)OS(C)(=O)=O)OC(=O)[C@H](CC(C)C)OC(=O)CCNC2=O)cc1,5.3089,4910.21
+697,CHEMBL95067,DISULERGINE,İzoşinolin Alkaloidleri,CN1C[C@@H](NS(=O)(=O)N(C)C)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,5.3081,4919.26
+698,CHEMBL507544,CHEMBL507544,Kumarin Yapıları,O=C(c1ccccc1Cl)N1CCN(C(=O)c2cc3ccccc3oc2=O)CC1,5.3072,4929.47
+699,CHEMBL488058,CHEMBL488058,Kalkon Türevleri,O=C(/C=C/c1cccc2ccccc12)c1cccc([N+](=O)[O-])c1,5.3072,4929.47
+700,CHEMBL3933208,CHEMBL3933208,Kumarin Yapıları,O=c1oc2c(O)cccc2cc1-c1cccc(O)c1,5.3071,4930.6
+701,CHEMBL242976,CHEMBL242976,Kalkon Türevleri,COc1ccc(OC)c(C(=O)/C=C/c2ccc(C)o2)c1,5.3064,4938.56
+702,CHEMBL19215,METERGOLINE,İzoşinolin Alkaloidleri,CN1C[C@H](CNC(=O)OCc2ccccc2)C[C@@H]2c3cccc4c3c(cn4C)C[C@H]21,5.3032,4975.08
+703,CHEMBL3359880,CHEMBL3359880,Kumarin Yapıları,COc1cc(Br)cc2cc(-c3cccnc3)c(=O)oc12,5.3024,4984.25
+704,CHEMBL487232,CHEMBL487232,Kalkon Türevleri,O=C(/C=C/c1ccc2ccccc2c1)c1cccc([N+](=O)[O-])c1,5.3024,4984.25
+705,CHEMBL3986137,CHEMBL3986137,Kumarin Yapıları,O=c1oc2c(O)c(O)ccc2cc1-c1cccc(O)c1,5.3008,5002.65
+706,CHEMBL2376885,CHEMBL2376885,Kumarin Yapıları,O=C(Nc1cc2ccccc2oc1=O)OCc1ccccc1,5.2999,5013.03
+707,CHEMBL5173112,CHEMBL5173112,Stilbenoidler & Kurkuminoidler,C[N+](C)(CCOc1ccc(/C=C/c2ccccc2)cc1)C12CC3CC(CC(C3)C1)C2.[I-],5.2996,5016.49
+708,CHEMBL1020,TOLMETIN,Doğal Ürünler (Natural Products),Cc1ccc(C(=O)c2ccc(CC(=O)O)n2C)cc1,5.2988,5025.74
+709,CHEMBL45,MELATONIN,Doğal Ürünler (Natural Products),COc1ccc2[nH]cc(CCNC(C)=O)c2c1,5.2975,5040.81
+710,CHEMBL476788,CHEMBL476788,Kalkon Türevleri,CCCCOc1ccc(OC)cc1C(=O)/C=C/c1ccc(C)s1,5.2966,5051.26
+711,CHEMBL1065,METHYSERGIDE,İzoşinolin Alkaloidleri,CC[C@@H](CO)NC(=O)[C@@H]1C=C2c3cccc4c3c(cn4C)C[C@H]2N(C)C1,5.2928,5095.65
+712,CHEMBL2105883,VINYL ETHER,İzoşinolin Alkaloidleri,C=COC=C,5.2917,5108.58
+713,CHEMBL1070,NABUMETONE,Doğal Ürünler (Natural Products),COc1ccc2cc(CCC(C)=O)ccc2c1,5.2913,5113.29
+714,CHEMBL5208202,CHEMBL5208202,Stilbenoidler & Kurkuminoidler,C[N+](CCOc1ccc(/C=C/c2ccccc2)cc1)(C1CCCCC1)C1CCCCC1.[I-],5.2904,5123.89
+715,CHEMBL5205894,CHEMBL5205894,Stilbenoidler & Kurkuminoidler,CC[N+](CCOc1ccc(/C=C/c2ccccc2)cc1)(Cc1ccccc1)Cc1ccccc1.[I-],5.2879,5153.47
+716,CHEMBL2234669,CHEMBL2234669,Kumarin Yapıları,CC(=O)Nc1cccc(OCc2cc(=O)oc3ccc(C)cc23)c1,5.2878,5154.66
+717,CHEMBL3989541,METHOSERPIDINE,İzoşinolin Alkaloidleri,COC(=O)[C@H]1[C@H]2C[C@@H]3c4[nH]c5ccc(OC)cc5c4CCN3C[C@H]2C[C@@H](OC(=O)c2cc(OC)c(OC)c(OC)c2)[C@@H]1OC,5.2865,5170.11
+718,CHEMBL452630,ANETHOLE,Doğal Ürünler (Natural Products),C/C=C/c1ccc(OC)cc1,5.286,5176.07
+719,CHEMBL227562,CHEMBL227562,Kumarin Yapıları,O=c1oc2ccc(O)cc2cc1-c1ccccc1O,5.2848,5190.39
+720,CHEMBL139109,(+)-CC-1065,Doğal Ürünler (Natural Products),COc1c(O)c2c(c3cc(C(=O)N4CCc5c4c(O)c(OC)c4[nH]c(C(=O)N6C[C@H]7C[C@@]78C6=CC(=O)c6[nH]cc(C)c68)cc54)[nH]c13)CCN2C(N)=O,5.2819,5225.16
+721,CHEMBL3989717,SERGOLEXOLE MALEATE,İzoşinolin Alkaloidleri,CO[C@H]1CC[C@H](OC(=O)[C@@H]2C[C@@H]3c4cccc5c4c(cn5C(C)C)C[C@H]3N(C)C2)CC1.O=C(O)/C=C\C(=O)O,5.2799,5249.28
+722,CHEMBL5174508,CHEMBL5174508,Stilbenoidler & Kurkuminoidler,C[N+]1(CCOc2ccc(/C=C/c3ccccc3)cc2)CCC1.[I-],5.2787,5263.81
+723,CHEMBL5190813,CHEMBL5190813,Stilbenoidler & Kurkuminoidler,C[N+]1(CCOc2ccc(/C=C/c3ccccc3)cc2)CCCC1.[I-],5.2787,5263.81
+724,CHEMBL5176101,CHEMBL5176101,Stilbenoidler & Kurkuminoidler,C[N+]1(CCOc2ccc(/C=C/c3ccccc3)cc2)CCCCC1.[I-],5.2787,5263.81
+725,CHEMBL4087168,CHEMBL4087168,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2cccc(O)c2O)cc1,5.2782,5269.87
+726,CHEMBL4756463,CHEMBL4756463,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccc(C(C)=O)c(O)c2)cc(OC)c1OC,5.2782,5269.87
+727,CHEMBL1187572,VINLEUROSINE,İzoşinolin Alkaloidleri,CC[C@]12CN3CCc4c([nH]c5ccccc45)[C@@](C(=O)OC)(c4cc5c(cc4OC)N(C)[C@H]4[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]6(CC)C=CCN7CC[C@]54[C@@H]76)C[C@@H](C3)[C@H]1O2,5.2764,5291.76
+728,CHEMBL3402549,CHEMBL3402549,Kalkon Türevleri,COc1ccc(C(=O)/C=C/c2ccc(O)cc2)c2c1[C@H](OC)[C@H](O)C(C)(C)O2,5.2737,5324.76
+729,CHEMBL1172908,CHEMBL1172908,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2cccc(OC(C)=O)c2)cc(OC)c1,5.2728,5335.81
+730,CHEMBL460619,CHEMBL460619,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)[C@@H]3CCCN3P(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,5.2724,5340.72
+731,CHEMBL3360735,CHEMBL3360735,Kumarin Yapıları,Cc1ccc2oc(=O)c(-c3ccc(N)cc3)cc2c1,5.27,5370.32
+732,CHEMBL4070048,CHEMBL4070048,Kalkon Türevleri,COc1ccccc1/C=C/C(=O)c1cc(O)ccc1O,5.2688,5385.18
+733,CHEMBL2268533,7-(2-OCTYNYLOXY)COUMARIN,Kumarin Yapıları,CCCCCC#CCOc1ccc2ccc(=O)oc2c1,5.2684,5390.14
+734,CHEMBL1732,DIHYDROERGOTAMINE,İzoşinolin Alkaloidleri,CN1C[C@H](C(=O)N[C@]2(C)O[C@@]3(O)[C@@H]4CCCN4C(=O)[C@H](Cc4ccccc4)N3C2=O)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,5.2675,5401.32
+735,CHEMBL11283,CHEMBL11283,Stilbenoidler & Kurkuminoidler,CC/C(=C(\Cc1ccccc1)c1ccccc1)c1ccc(OCN2CCCCC2)cc1,5.2673,5403.81
+736,CHEMBL10985,CHEMBL10985,Stilbenoidler & Kurkuminoidler,CC/C(=C(\Cc1ccccc1)c1ccccc1)c1ccc(OCN2CCCC2)cc1,5.2673,5403.81
+737,CHEMBL531,PERGOLIDE,İzoşinolin Alkaloidleri,CCCN1C[C@H](CSC)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,5.2663,5416.27
+738,CHEMBL1761761,CHEMBL1761761,Kumarin Yapıları,COc1ccc2cc(-c3ccsc3)c(=O)oc2c1,5.2641,5443.77
+739,CHEMBL242977,CHEMBL242977,Kalkon Türevleri,COc1ccc(OC)c(C(=O)/C=C/c2ccc(C)s2)c1,5.2638,5447.53
+740,CHEMBL14898,CHEMBL14898,Stilbenoidler & Kurkuminoidler,CC/C1=C(\c2ccccc2)c2ccc(OCC(O)CO)cc2CCc2ccccc21,5.2635,5451.3
+741,CHEMBL421504,CHEMBL421504,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccc(C(=O)O)cc1,5.2633,5453.81
+742,CHEMBL242978,CHEMBL242978,Kalkon Türevleri,COc1ccc(OC)c(C(=O)/C=C/c2sccc2C)c1,5.2629,5458.84
+743,CHEMBL3622017,CHEMBL3622017,Kumarin Yapıları,O=c1oc2cc(O)ccc2c2c1CCCCC2,5.2621,5468.9
+744,CHEMBL313493,METHANESULFONIC ACID METHYL ESTER,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(C)(=O)=O,5.2608,5485.3
+745,CHEMBL1777845,CHEMBL1777845,Kumarin Yapıları,COc1ccc(-c2cc3cc(Br)cc(OC)c3oc2=O)cc1,5.2595,5501.74
+746,CHEMBL3601621,CHEMBL3601621,Kalkon Türevleri,CC(C)=CCOc1ccccc1/C=C/C(=O)c1ccccc1,5.2592,5505.54
+747,CHEMBL359261,CHEMBL359261,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)O/C=C1\C(=O)O[C@@H]2CCCCC12,5.2585,5514.42
+748,CHEMBL82225,CHEMBL82225,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC1CC2CCCC1N2,5.258,5520.77
+749,CHEMBL19490,ZOMEPIRAC,Doğal Ürünler (Natural Products),Cc1cc(CC(=O)O)n(C)c1C(=O)c1ccc(Cl)cc1,5.2578,5523.32
+750,CHEMBL341798,CHEMBL341798,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC1=C(C(=O)OCc2ccccc2)N2C(=O)[C@@H](NC(=O)Cc3ccccc3)[C@H]2CN1,5.2576,5525.86
+751,CHEMBL2164615,Cherimolacyclopeptide E,Doğal Ürünler (Natural Products),CC(C)C[C@@H]1NC(=O)CNC(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@@H]2CCCN2C(=O)CNC1=O,5.2562,5543.7
+752,CHEMBL276443,ETILAMFETAMINE,Doğal Ürünler (Natural Products),CCNC(C)Cc1ccccc1,5.2561,5544.98
+753,CHEMBL11382,CHEMBL11382,Kumarin Yapıları,NS(=O)(=O)Oc1ccc2ccc(=O)oc2c1,5.2538,5574.42
+754,CHEMBL41286,DIACEREIN,Doğal Ürünler (Natural Products),CC(=O)Oc1cccc2c1C(=O)c1c(OC(C)=O)cc(C(=O)O)cc1C2=O,5.2537,5575.71
+755,CHEMBL573524,CHEMBL573524,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccc(O)cc2O)cc1OC,5.2521,5596.29
+756,CHEMBL456744,FLUORCOMBSTATIN,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(F)c(OC)c(OC)c2)cc1O,5.2516,5602.73
+757,CHEMBL451055,CHEMBL451055,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(F)c(OC)c(OC)c2)cc1O,5.2516,5602.73
+758,CHEMBL14560,CHEMBL14560,Stilbenoidler & Kurkuminoidler,C=CCOc1ccc2c(c1)Sc1ccccc1C(CC)=C2c1ccccc1,5.2498,5626.0
+759,CHEMBL2234670,CHEMBL2234670,Kumarin Yapıları,CC(=O)Nc1cccc(OCc2cc(=O)oc3cc(C)ccc23)c1,5.2498,5626.0
+760,CHEMBL83126,CHEMBL83126,Stilbenoidler & Kurkuminoidler,Nc1ccc(/C=C/c2ccc(N)cc2)cc1,5.2494,5631.19
+761,CHEMBL2282868,"CIS-3-(3,4-DIMETHOXYPHENYL)-6-(4-METHOXYSTYRYL)COUMARIN",Kumarin Yapıları,COc1ccc(/C=C\c2ccc3oc(=O)c(-c4ccc(OC)c(OC)c4)cc3c2)cc1,5.2485,5642.87
+762,CHEMBL2282869,"TRANS-3-(3,4-DIMETHOXYPHENYL)-6-(4-METHOXYSTYRYL)COUMARIN",Kumarin Yapıları,COc1ccc(/C=C/c2ccc3oc(=O)c(-c4ccc(OC)c(OC)c4)cc3c2)cc1,5.2485,5642.87
+763,CHEMBL4104177,CHEMBL4104177,Kumarin Yapıları,O=c1oc2cc(O)cc(O)c2cc1-c1cccs1,5.2484,5644.17
+764,CHEMBL1171091,CHEMBL1171091,Stilbenoidler & Kurkuminoidler,Nc1ccc(/C=C/c2cc(N)cc(N)c2)cc1,5.2483,5645.47
+765,CHEMBL1221981,CHEMBL1221981,Kumarin Yapıları,COc1cc(OC)cc(-c2cc3cc(C)cc(Br)c3oc2=O)c1,5.2482,5646.77
+766,CHEMBL209842,CHEMBL209842,Sülfonatlı & Sülfatlı Küçük Moleküller,CCc1cn([C@@H]2O[C@H](CO[Si](C)(C)C(C)(C)C)[C@@]3(OS(=O)(=O)C=C3N)[C@H]2O[Si](C)(C)C(C)(C)C)c(=O)[nH]c1=O,5.2482,5646.77
+767,CHEMBL507494,CHEMBL507494,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(OC)c(OC)c(OC)c2)c(O)c1,5.2473,5658.48
+768,CHEMBL5925162,CHEMBL5925162,Doğal Ürünler (Natural Products),CCCCc1cnc(-c2ccc(OC)cc2)c(-c2ccc(C(=O)O)c(OC)c2)n1,5.2472,5659.79
+769,CHEMBL2364968,ERGOLOID,İzoşinolin Alkaloidleri,CC(C)C[C@H]1C(=O)N2CCC[C@H]2[C@]2(O)O[C@](NC(=O)[C@@H]3C[C@@H]4c5cccc6[nH]cc(c56)C[C@H]4N(C)C3)(C(C)C)C(=O)N12.CC(C)[C@@]1(NC(=O)[C@@H]2C[C@@H]3c4cccc5[nH]cc(c45)C[C@H]3N(C)C2)O[C@@]2(O)[C@@H]3CCCN3C(=O)[C@H](Cc3ccccc3)N2C1=O.CC(C)[C@H]1C(=O)N2CCC[C@H]2[C@]2(O)O[C@](NC(=O)[C@@H]3C[C@@H]4c5cccc6[nH]cc(c56)C[C@H]4N(C)C3)(C(C)C)C(=O)N12.CCC(C)[C@H]1C(=O)N2CCC[C@H]2[C@]2(O)O[C@](NC(=O)[C@@H]3C[C@@H]4c5cccc6[nH]cc(c56)C[C@H]4N(C)C3)(C(C)C)C(=O)N12,5.246,5675.45
+770,CHEMBL243830,CHEMBL243830,Kalkon Türevleri,COc1cc(O)c(C(=O)/C=C/c2ccc(OC)c(OC)c2)c(OC)c1,5.2452,5685.91
+771,CHEMBL378715,CHEMBL378715,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(=O)(=O)CCC(=O)N1CCN(C(=S)SCCC(C#N)(c2ccccc2)c2ccccc2)CC1,5.2451,5687.22
+772,CHEMBL507658,CHEMBL507658,Kumarin Yapıları,Cc1ccc2oc(=O)cc(COc3ccc(F)cc3)c2c1,5.2443,5697.71
+773,CHEMBL1213492,GIVINOSTAT,İzoşinolin Alkaloidleri,CCN(CC)Cc1ccc2cc(COC(=O)Nc3ccc(C(=O)NO)cc3)ccc2c1,5.2433,5710.84
+774,CHEMBL556153,CHEMBL556153,Stilbenoidler & Kurkuminoidler,O=C/C=C/c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,5.2414,5735.88
+775,CHEMBL1275945,CHEMBL1275945,Stilbenoidler & Kurkuminoidler,CN(CCO)c1ccc(/C=C/c2cccc(Br)c2)cc1,5.2405,5747.78
+776,CHEMBL243199,CHEMBL243199,Kalkon Türevleri,COc1ccc(/C=C/C(=O)Oc2ccc(/C=C/C(=O)c3cc(OC)ccc3OC)cc2)cc1,5.2404,5749.1
+777,CHEMBL5193899,CHEMBL5193899,Stilbenoidler & Kurkuminoidler,C[N+]1(CCOc2ccc(/C=C/c3ccccc3)cc2)CCOCC1.[I-],5.24,5754.4
+778,CHEMBL6068400,GIVINOSTAT HYDROCHLORIDE,İzoşinolin Alkaloidleri,CCN(CC)Cc1ccc2cc(COC(=O)Nc3ccc(C(=O)NO)cc3)ccc2c1.Cl.O,5.2394,5762.35
+779,CHEMBL617,CEPHALOTHIN,Doğal Ürünler (Natural Products),CC(=O)OCC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)Cc3cccs3)[C@H]2SC1,5.2393,5763.68
+780,CHEMBL4067328,CHEMBL4067328,Kalkon Türevleri,COc1cccc(/C=C/C(=O)c2cccc(O)c2O)c1,5.2373,5790.29
+781,CHEMBL508936,CHEMBL508936,Kumarin Yapıları,Cc1ccc2c(COc3ccc(Cl)cc3)cc(=O)oc2c1,5.2369,5795.62
+782,CHEMBL282411,CHEMBL282411,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC(CN)CON,5.2366,5799.63
+783,CHEMBL325178,CHEMBL325178,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1cc2cc(C(=O)N3CC(COS(C)(=O)=O)c4c3cc(N)c3ccccc43)[nH]c2c(OC)c1OC,5.235,5821.03
+784,CHEMBL682,AMODIAQUINE,Doğal Ürünler (Natural Products),CCN(CC)Cc1cc(Nc2ccnc3cc(Cl)ccc23)ccc1O,5.2342,5831.76
+785,CHEMBL3335260,CHEMBL3335260,Kalkon Türevleri,COc1cc(OC)c(C(=O)/C=C/c2ccccc2)c(O)c1CN1CCOCC1,5.2335,5841.17
+786,CHEMBL145704,BROMCRESOL GREEN,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1c(C2(c3cc(Br)c(O)c(Br)c3C)OS(=O)(=O)c3ccccc32)cc(Br)c(O)c1Br,5.2324,5855.99
+787,CHEMBL458042,CHEMBL458042,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Rb+].[Rb+],5.2309,5876.25
+788,CHEMBL234808,CHEMBL234808,Stilbenoidler & Kurkuminoidler,COC(=O)c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,5.2306,5880.31
+789,CHEMBL72778,CHEMBL72778,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(N(S(C)(=O)=O)S(C)(=O)=O)S(C)(=O)=O,5.2282,5912.89
+790,CHEMBL4533647,CHEMBL4533647,Kumarin Yapıları,CC(=O)Oc1ccc(-c2cc3cccc(OC(C)=O)c3oc2=O)cc1OC(C)=O,5.2279,5916.98
+791,CHEMBL71271,CHEMBL71271,Kumarin Yapıları,O=c1oc2ccccc2cc1-c1ccc(O)cc1,5.2278,5918.34
+792,CHEMBL331649,CHEMBL331649,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1cc2c(cc1OC)S(=O)(=O)OC(C(=O)N[C@H](C=O)Cc1ccccc1)C2,5.2252,5953.88
+793,CHEMBL21432,CHEMBL21432,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OCc2ccc3c(c2)C(=O)c2ccccc2C3=O)cc1,5.2244,5964.86
+794,CHEMBL772,RESERPINE,İzoşinolin Alkaloidleri,COC(=O)[C@H]1[C@H]2C[C@@H]3c4[nH]c5cc(OC)ccc5c4CCN3C[C@H]2C[C@@H](OC(=O)c2cc(OC)c(OC)c(OC)c2)[C@@H]1OC,5.2225,5991.01
+795,CHEMBL416146,ETORICOXIB,Doğal Ürünler (Natural Products),Cc1ccc(-c2ncc(Cl)cc2-c2ccc(S(C)(=O)=O)cc2)cn1,5.2221,5996.53
+796,CHEMBL1790520,BACITRACIN A,Doğal Ürünler (Natural Products),CC[C@H](C)[C@@H](N)C1=N[C@@H](C(=O)N[C@H](CC(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](C(=O)N[C@@H]2CCCCNC(=O)[C@@H](CC(N)=O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](Cc3c[nH]cn3)NC(=O)[C@H](Cc3ccccc3)NC(=O)[C@@H]([C@@H](C)CC)NC(=O)[C@H](CCCN)NC2=O)[C@@H](C)CC)CS1,5.2216,6003.44
+797,CHEMBL1915322,CHEMBL1915322,Kumarin Yapıları,COc1cc(-c2cc3cc(O)c(O)cc3oc2=O)ccc1O,5.2208,6014.51
+798,CHEMBL312862,DEMECOLCINE,İzoşinolin Alkaloidleri,CN[C@H]1CCc2cc(OC)c(OC)c(OC)c2-c2ccc(OC)c(=O)cc21,5.22,6025.6
+799,CHEMBL407,FLUMAZENIL,Doğal Ürünler (Natural Products),CCOC(=O)c1ncn2c1CN(C)C(=O)c1cc(F)ccc1-2,5.22,6025.6
+800,CHEMBL517883,CHEMBL517883,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)CCNP(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,5.2195,6032.54
+801,CHEMBL2234680,CHEMBL2234680,Kumarin Yapıları,CCN(CC)c1cccc(OCc2cc(=O)oc3ccc(OC)cc23)c1,5.2194,6033.93
+802,CHEMBL44593,CHEMBL44593,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)COc3ccccc3)[C@H]2CC1,5.2194,6033.93
+803,CHEMBL602,CYSTEAMINE,Doğal Ürünler (Natural Products),NCCS,5.2193,6035.32
+804,CHEMBL278633,CHEMBL278633,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C2/C(=O)N(CCCN3CCN(c4cccc(Cl)c4)CC3)c3ccccc32)cc1,5.2183,6049.23
+805,CHEMBL459123,CHEMBL459123,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1O,5.2178,6056.2
+806,CHEMBL459124,CHEMBL459124,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(Br)c(OC)c(OC)c2)cc1O,5.2178,6056.2
+807,CHEMBL141090,CHEMBL141090,Sülfonatlı & Sülfatlı Küçük Moleküller,O=C(Cc1ccccc1)N[C@@H]1C(=O)N2C(C(=O)O)=C(OS(=O)(=O)C(F)(F)F)NC[C@H]12,5.2166,6072.95
+808,CHEMBL2376890,CHEMBL2376890,Kumarin Yapıları,O=C(Nc1cc2ccccc2oc1=O)OCCBr,5.2161,6079.95
+809,CHEMBL243832,CHEMBL243832,Kalkon Türevleri,O=C(/C=C/c1ccccc1)c1ccc(OCc2ccccc2)cc1O,5.215,6095.37
+810,CHEMBL485,CODEINE,İzoşinolin Alkaloidleri,COc1ccc2c3c1O[C@H]1[C@@H](O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341,5.2148,6098.18
+811,CHEMBL2367736,DOSERGOSIDE,İzoşinolin Alkaloidleri,CCCCCCCCCCCCC/C=C/[C@H](O)[C@@H](CO)NC(=O)[C@@H]1C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]2N(C)C1,5.2135,6116.46
+812,CHEMBL931,HALOTHANE,Doğal Ürünler (Natural Products),FC(F)(F)C(Cl)Br,5.2128,6126.32
+813,CHEMBL3601622,CHEMBL3601622,Kalkon Türevleri,CC(C)=CCC/C(C)=C/CC/C(C)=C/COc1ccccc1/C=C/C(=O)c1ccccc1,5.2118,6140.45
+814,CHEMBL146174,CHEMBL146174,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc3c(c2)COS3(=O)=O)cc1,5.2113,6147.52
+815,CHEMBL551682,CHEMBL551682,Stilbenoidler & Kurkuminoidler,CCOC(=O)c1cccc(NC(=O)c2ccc(/C=C/c3ccc(O)c(O)c3)cc2)c1,5.2107,6156.02
+816,CHEMBL3094515,CHEMBL3094515,Stilbenoidler & Kurkuminoidler,COc1cc(O)cc(/C=C/c2ccc(O)c(O)c2)c1,5.2104,6160.27
+817,CHEMBL468863,CALANQUINONE A,Doğal Ürünler (Natural Products),COC1=CC(=O)c2ccc3cc(OC)c(OC)c(O)c3c2C1=O,5.2102,6163.11
+818,CHEMBL33864,"LIPOIC ACID, ALPHA",Doğal Ürünler (Natural Products),O=C(O)CCCCC1CCSS1,5.2096,6171.63
+819,CHEMBL490673,CHEMBL490673,Stilbenoidler & Kurkuminoidler,O=[N+]([O-])c1ccc(/C=C/c2cc(O)cc(O)c2)cc1,5.2095,6173.05
+820,CHEMBL3359868,CHEMBL3359868,Kumarin Yapıları,COc1cccc(-c2cc3ccccc3oc2=O)c1,5.2065,6215.84
+821,CHEMBL333815,CHEMBL333815,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(=O)(=O)c1cccc(-c2ccoc2C2=CN3CCC2CC3)c1,5.2063,6218.71
+822,CHEMBL490581,CHEMBL490581,Kumarin Yapıları,Cc1ccc2c(COc3ccc(F)cc3)cc(=O)oc2c1,5.2063,6218.71
+823,CHEMBL4438337,CHEMBL4438337,Doğal Ürünler (Natural Products),CCCC(=O)N(C)[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N(C)[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(C)C)C(=O)N(C)[C@@H](C(=O)N[C@H](C(=O)NCC(=O)N(C)[C@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)OC)C(C)C)C(C)C,5.2062,6220.14
+824,CHEMBL18880,CHEMBL18880,Stilbenoidler & Kurkuminoidler,C(=C(/c1ccccc1)C1CCN(CCc2ccccc2)CC1)\c1ccccc1,5.2057,6227.3
+825,CHEMBL397045,CHEMBL397045,Kalkon Türevleri,COc1ccc(OC)c(C(=O)/C=C/c2ccc(OC(=O)/C=C/c3cc(OC)c(OC)c(OC)c3)cc2)c1,5.2056,6228.74
+826,CHEMBL174095,DELERGOTRILE,İzoşinolin Alkaloidleri,CN1C[C@@H](CC#N)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,5.2048,6240.22
+827,CHEMBL2237542,CHEMBL2237542,Kumarin Yapıları,Nc1nc(-c2cccc(Br)c2)cc(-c2cc3ccccc3oc2=O)n1,5.2046,6243.1
+828,CHEMBL4744764,CHEMBL4744764,Doğal Ürünler (Natural Products),CCCCCCCC(=O)[C@H](C)C(=O)N(C)[C@H](Cc1ccc(OC)cc1)C(=O)N(C)[C@H](C(N)=O)C(C)C,5.2034,6260.37
+829,CHEMBL4751803,CHEMBL4751803,Doğal Ürünler (Natural Products),CCCCCCCC(=O)[C@@H](C)C(=O)N(C)[C@H](Cc1ccc(OC)cc1)C(=O)N(C)[C@H](C(N)=O)C(C)C,5.2034,6260.37
+830,CHEMBL461888,CHEMBL461888,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)[C@@H](NP(=O)(OC(C)C)OC(C)C)C(C)C)cc2)cc(OC)c1,5.1992,6321.21
+831,CHEMBL5186396,CHEMBL5186396,Stilbenoidler & Kurkuminoidler,CC[N+](CC)(CCOc1ccc(/C=C/c2ccccc2)cc1)Cc1ccccc1.[Br-],5.199,6324.12
+832,CHEMBL514887,CHEMBL514887,Stilbenoidler & Kurkuminoidler,CC(C)C[C@H](NP(=O)(OC(C)C)OC(C)C)C(=O)Nc1ccc(/C=C/c2ccccc2)cc1,5.1985,6331.4
+833,CHEMBL488519,CHEMBL488519,Kumarin Yapıları,Cc1ccc2oc(=O)cc(N3CCN(C)CC3)c2c1,5.195,6382.63
+834,CHEMBL306627,CHEMBL306627,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccc(C(=O)O)c(F)c1,5.1925,6419.48
+835,CHEMBL452231,TENIPOSIDE,İzoşinolin Alkaloidleri,COc1cc([C@@H]2c3cc4c(cc3[C@@H](O[C@@H]3O[C@@H]5CO[C@@H](c6cccs6)O[C@H]5[C@H](O)[C@H]3O)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1O,5.1924,6420.96
+836,CHEMBL302795,TENOXICAM,Doğal Ürünler (Natural Products),CN1C(C(=O)Nc2ccccn2)=C(O)c2sccc2S1(=O)=O,5.1922,6423.92
+837,CHEMBL163044,CHEMBL163044,Sülfonatlı & Sülfatlı Küçük Moleküller,Cc1ccc(S(=O)(=O)OCC2=CC(=O)c3ccccc3C2=O)cc1,5.1918,6429.84
+838,CHEMBL8504,CHEMBL8504,Stilbenoidler & Kurkuminoidler,CC(C)(C)c1cc(/C=C/c2ccccc2C(=O)O)cc(C(C)(C)C)c1O,5.1913,6437.24
+839,CHEMBL489797,CHEMBL489797,Kumarin Yapıları,COc1ccc(-c2cc(=O)oc3cc(OC)c(OC)c(OC)c23)cn1,5.1909,6443.18
+840,CHEMBL2237543,CHEMBL2237543,Kumarin Yapıları,Nc1nc(-c2ccccc2Br)cc(-c2cc3ccccc3oc2=O)n1,5.1907,6446.14
+841,CHEMBL12314,MESULERGINE,İzoşinolin Alkaloidleri,CN1C[C@@H](NS(=O)(=O)N(C)C)C[C@@H]2c3cccc4c3c(cn4C)C[C@H]21,5.1906,6447.63
+842,CHEMBL2069539,CHEMBL2069539,Kumarin Yapıları,O=c1oc2ccccc2c(O)c1-c1cccc(O)c1,5.1905,6449.11
+843,CHEMBL501849,SIMEPREVIR,Doğal Ürünler (Natural Products),COc1ccc2c(O[C@@H]3C[C@H]4C(=O)N[C@]5(C(=O)NS(=O)(=O)C6CC6)C[C@H]5/C=C\CCCCN(C)C(=O)[C@@H]4C3)cc(-c3nc(C(C)C)cs3)nc2c1C,5.1899,6458.03
+844,CHEMBL487072,CHEMBL487072,Kumarin Yapıları,Cc1cc(=O)oc2c(C)c3oc4c(c3cc12)CCCC4,5.1893,6466.96
+845,CHEMBL491831,CHEMBL491831,Kumarin Yapıları,COc1cc(OC)c2c(-c3ccc(OC)nc3)cc(=O)oc2c1,5.1881,6484.85
+846,CHEMBL82451,CHEMBL82451,Sülfonatlı & Sülfatlı Küçük Moleküller,CN1C2CCCC1C(OS(C)(=O)=O)C2,5.1865,6508.79
+847,CHEMBL3819227,CHEMBL3819227,Kumarin Yapıları,O=c1oc2c(O)cccc2cc1-c1ccsc1,5.1857,6520.79
+848,CHEMBL601773,DIHYDROERGOCRISTINE,İzoşinolin Alkaloidleri,CC(C)[C@@]1(NC(=O)[C@@H]2C[C@@H]3c4cccc5[nH]cc(c45)C[C@H]3N(C)C2)O[C@@]2(O)[C@@H]3CCCN3C(=O)[C@H](Cc3ccccc3)N2C1=O,5.185,6531.31
+849,CHEMBL3335258,CHEMBL3335258,Kalkon Türevleri,COc1cc(OC)c(C(=O)/C=C/c2ccccc2)c(O)c1CN1CCCC1,5.1841,6544.85
+850,CHEMBL3335259,CHEMBL3335259,Kalkon Türevleri,COc1cc(OC)c(C(=O)/C=C/c2ccccc2)c(O)c1CN1CCCCC1,5.1841,6544.85
+851,CHEMBL89582,CHEMBL89582,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc2c(c1)-c1nn(CCOS(C)(=O)=O)c3cc4c(c(c13)N2C)C=CC(C)(C)O4,5.1797,6611.5
+852,CHEMBL521,IBUPROFEN,Doğal Ürünler (Natural Products),CC(C)Cc1ccc(C(C)C(=O)O)cc1,5.1779,6638.96
+853,CHEMBL522118,CHEMBL522118,Kumarin Yapıları,Cc1ccc2c(CNc3ccc(Cl)cc3)cc(=O)oc2c1,5.1769,6654.26
+854,CHEMBL7500,CHEMBL7500,Stilbenoidler & Kurkuminoidler,CN(C)c1ccc(/C=C/c2ccc(S(N)(=O)=O)cc2)cc1,5.1761,6666.53
+855,CHEMBL2234658,CHEMBL2234658,Kumarin Yapıları,O=c1cc(COc2cccc(O)c2)c2ccc3ccccc3c2o1,5.1754,6677.29
+856,CHEMBL1221980,CHEMBL1221980,Kumarin Yapıları,COc1ccc(-c2cc3cc(C)cc(Br)c3oc2=O)cc1,5.1754,6677.29
+857,CHEMBL63229,CHEMBL63229,Sülfonatlı & Sülfatlı Küçük Moleküller,COC(=O)c1cc(C(=CCCOS(C)(=O)=O)c2cc(Cl)c(OC)c(C(=O)OC)c2)cc(Cl)c1OC,5.1747,6688.06
+858,CHEMBL159,VINBLASTINE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,5.1744,6692.68
+859,CHEMBL1796806,CHEMBL1796806,Kumarin Yapıları,COc1ccc(C(=O)c2cc3cc(Br)cc(OC)c3oc2=O)cc1,5.174,6698.85
+860,CHEMBL1915323,CHEMBL1915323,Kumarin Yapıları,COc1cc2cc(-c3ccc(O)cc3)c(=O)oc2c(OC)c1O,5.1729,6715.83
+861,CHEMBL424885,CHEMBL424885,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1,5.172,6729.77
+862,CHEMBL3359860,CHEMBL3359860,Kumarin Yapıları,COc1ccc(-c2cc3cc(Cl)ccc3oc2=O)cc1OC,5.1702,6757.72
+863,CHEMBL369985,CHEMBL369985,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(OS(=O)(=O)C(C)N)C(=O)O,5.169,6776.42
+864,CHEMBL32336,CHEMBL32336,Stilbenoidler & Kurkuminoidler,CC(=O)Oc1cccc(/C(C)=C(\C)c2cccc(OC(C)=O)c2)c1,5.1684,6785.78
+865,CHEMBL3989790,PROPISERGIDE,İzoşinolin Alkaloidleri,C[C@@H](CO)NC(=O)[C@@H]1C=C2c3cccc4c3c(cn4C)C[C@H]2N(C)C1,5.1682,6788.91
+866,CHEMBL243198,CHEMBL243198,Kalkon Türevleri,COc1ccc(OC)c(C(=O)/C=C/c2ccc(OC(=O)/C=C/c3ccc(C)cc3)cc2)c1,5.1668,6810.83
+867,CHEMBL463171,CHEMBL463171,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(F)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[K+].[K+],5.1665,6815.54
+868,CHEMBL459057,CHEMBL459057,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(F)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Na+].[Na+],5.1665,6815.54
+869,CHEMBL515228,CHEMBL515228,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(F)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Li+].[Li+],5.1665,6815.54
+870,CHEMBL4757234,CHEMBL4757234,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccc(C=O)c(O)c2)cc(OC)c1OC,5.1664,6817.11
+871,CHEMBL3819209,CHEMBL3819209,Kumarin Yapıları,CC(=O)Oc1cccc2cc(-c3ccsc3)c(=O)oc12,5.1661,6821.82
+872,CHEMBL3335261,CHEMBL3335261,Kalkon Türevleri,COc1cc(OC)c(C(=O)/C=C/c2ccccc2)c(O)c1CN1CCN(C)CC1,5.163,6870.68
+873,CHEMBL1082888,CHEMBL1082888,Kumarin Yapıları,Cc1cc2oc(=O)cc(CBr)c2cc1S(=O)(=O)Cl,5.1614,6896.04
+874,CHEMBL3219155,CHEMBL3219155,Kumarin Yapıları,Cc1ccc2oc(=O)c(C(=O)c3ccc(O)c(O)c3)cc2c1,5.1586,6940.65
+875,CHEMBL388854,CHEMBL388854,Kumarin Yapıları,Cc1ccccc1Cc1c(NC2CCCCC2)c2ccccc2oc1=O,5.1585,6942.25
+876,CHEMBL425297,CHEMBL425297,Kumarin Yapıları,Cc1ccccc1Cc1c(NC2CCCC2)c2ccccc2oc1=O,5.1585,6942.25
+877,CHEMBL3601624,CHEMBL3601624,Kalkon Türevleri,CC(C)=CCC/C(C)=C/CC/C(C)=C/COc1cccc(/C=C/C(=O)c2ccccc2)c1,5.158,6950.24
+878,CHEMBL503892,IRYANTHERIN L,Kalkon Türevleri,COc1ccc(CCC(=O)c2c(OC)cc(O)c([C@H](c3ccc(O)cc3)[C@@H](C)[C@H](C)Cc3ccc(O)cc3)c2O)cc1,5.1579,6951.84
+879,CHEMBL450915,IRYANTHERIN K,Kalkon Türevleri,COc1ccc(CCC(=O)c2c(OC)cc(O)c([C@@H](c3ccc(O)cc3)[C@@H](C)[C@H](C)Cc3ccc(O)cc3)c2O)cc1,5.1579,6951.84
+880,CHEMBL1256584,PALEIC ACID,Doğal Ürünler (Natural Products),CC[C@@H](O)CCCCC/C=C\CCCCCCCC(=O)O,5.1576,6956.65
+881,CHEMBL513089,CHEMBL513089,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Ca+2],5.1569,6967.87
+882,CHEMBL2375852,CHEMBL2375852,Kumarin Yapıları,O=c1oc2ccccc2cc1-c1nc2cc3ccccc3cc2[nH]1,5.1558,6985.54
+883,CHEMBL3219157,CHEMBL3219157,Kumarin Yapıları,O=C(c1ccc(O)c(O)c1)c1cc2c(O)cc(O)cc2oc1=O,5.1558,6985.54
+884,CHEMBL83794,CHEMBL83794,Sülfonatlı & Sülfatlı Küçük Moleküller,CO[C@H]1O[C@]2(C)CC[C@H]3CCC[C@@H](CCOS(=O)(=O)c4cccc5c(N(C)C)cccc45)[C@]31OO2,5.1556,6988.76
+885,CHEMBL283264,CHEMBL283264,Stilbenoidler & Kurkuminoidler,C1=C(c2ccccc2)C(c2ccc(OCCN3CCCC3)cc2)Oc2ccccc21,5.1556,6988.76
+886,CHEMBL27283,CHEMBL27283,Stilbenoidler & Kurkuminoidler,C1=C(c2ccccc2)C(c2ccc(OCCN3CCCCC3)cc2)Oc2ccccc21,5.1556,6988.76
+887,CHEMBL84468,CHEMBL84468,Sülfonatlı & Sülfatlı Küçük Moleküller,COC(=O)c1ccccc1S(=O)(=O)OCC[C@@H]1CCC[C@@H]2CC[C@]3(C)OO[C@]21[C@@H](OC)O3,5.1528,7033.96
+888,CHEMBL269396,CHEMBL269396,Stilbenoidler & Kurkuminoidler,CC1CCN(C2=Cc3cc(Cl)ccc3Cc3ccccc32)CC1,5.1525,7038.82
+889,CHEMBL1761763,CHEMBL1761763,Kumarin Yapıları,COc1ccc2oc(=O)c(-c3cccs3)cc2c1,5.147,7128.53
+890,CHEMBL491803,CHEMBL491803,Kumarin Yapıları,Cc1ccc2c(CNc3ccc(F)cc3)cc(=O)oc2c1,5.1463,7140.03
+891,CHEMBL3989543,VINDESINE SULFATE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(N)=O)[C@H](O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1.O=S(=O)(O)O,5.1455,7153.19
+892,CHEMBL3601623,CHEMBL3601623,Kalkon Türevleri,CC(C)=CCC/C(C)=C/COc1cccc(/C=C/C(=O)c2ccccc2)c1,5.1448,7164.73
+893,CHEMBL1173641,CHEMBL1173641,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cccc(N)c2)c(OC)c1,5.1441,7176.29
+894,CHEMBL2103948,VINTRIPTOL,İzoşinolin Alkaloidleri,CCOC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@]1(O)[C@H](O)[C@]2(CC)C=CCN3CC[C@@]4(c5cc([C@@]6(C(=O)OC)C[C@H]7CN(CCc8c6[nH]c6ccccc86)C[C@](O)(CC)C7)c(OC)cc5N(C)[C@@H]14)[C@@H]32,5.144,7177.94
+895,CHEMBL91,MICONAZOLE,Doğal Ürünler (Natural Products),Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1,5.1435,7186.21
+896,CHEMBL3818635,CHEMBL3818635,Kumarin Yapıları,CC(=O)Oc1cccc2cc(-c3cc(Br)cs3)c(=O)oc12,5.143,7194.49
+897,CHEMBL4078659,CHEMBL4078659,Kalkon Türevleri,CCOc1cc(/C=C/C(=O)c2cc(CC=C(C)C)c(OC)c(CC=C(C)C)c2O)ccc1OC(=O)/C=C/c1ccncc1,5.1416,7217.72
+898,CHEMBL88652,CHEMBL88652,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)C=Cc2c(cc3c4c(nn3CCOS(C)(=O)=O)-c3ccccc3Sc24)O1,5.1395,7252.7
+899,CHEMBL595816,CHEMBL595816,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccc(OC)c(OC)c2)cc1OC,5.1388,7264.4
+900,CHEMBL1077595,ANEMARCOUMARIN A,Kumarin Yapıları,O=c1oc2cc(O)ccc2cc1Cc1ccc(O)cc1,5.1384,7271.1
+901,CHEMBL1187724,METHYLATROPINE,İzoşinolin Alkaloidleri,C[N+]1(C)[C@@H]2CC[C@H]1C[C@@H](OC(=O)C(CO)c1ccccc1)C2,5.1378,7281.15
+902,CHEMBL469,KETOROLAC,Doğal Ürünler (Natural Products),O=C(c1ccccc1)c1ccc2n1CCC2C(=O)O,5.1375,7286.18
+903,CHEMBL264372,CHEMBL264372,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)COc3ccccc3)[C@H]2SC1,5.1366,7301.3
+904,CHEMBL101,PHENYLBUTAZONE,Doğal Ürünler (Natural Products),CCCCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,5.1359,7313.07
+905,CHEMBL3990345,VINROSIDINE,İzoşinolin Alkaloidleri,CC[C@@H]1CN2CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C[C@@H](C2)C1O,5.1346,7335.0
+906,CHEMBL450088,CHEMBL450088,Doğal Ürünler (Natural Products),Cn1cc(Cc2ccc(O)cc2)nc1N,5.1342,7341.76
+907,CHEMBL3359865,CHEMBL3359865,Kumarin Yapıları,COc1cccc(-c2cc3cc(Cl)cc(Cl)c3oc2=O)c1,5.1329,7363.77
+908,CHEMBL455867,CHEMBL455867,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Li+].[Li+],5.1327,7367.16
+909,CHEMBL458041,CHEMBL458041,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[K+].[K+],5.1327,7367.16
+910,CHEMBL465618,CHEMBL465618,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Na+].[Na+],5.1327,7367.16
+911,CHEMBL15891,LINDANE,Doğal Ürünler (Natural Products),Cl[C@H]1[C@H](Cl)[C@@H](Cl)[C@@H](Cl)[C@H](Cl)[C@H]1Cl,5.131,7396.05
+912,CHEMBL575499,CHEMBL575499,Kalkon Türevleri,COc1ccccc1/C=C/C(=O)c1ccc(O)cc1O,5.1301,7411.4
+913,CHEMBL2376892,CHEMBL2376892,Kumarin Yapıları,COC(=O)Nc1cc2ccccc2oc1=O,5.13,7413.1
+914,CHEMBL3426672,CHEMBL3426672,Kumarin Yapıları,COc1cc(OC)c2ccc(=O)oc2c1C/C=C(\C)C=O,5.1285,7438.75
+915,CHEMBL4759139,CHEMBL4759139,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c(OC)c(OC)c2)c(C=O)c1,5.1248,7502.4
+916,CHEMBL416898,CHLOROPHENOTHANE,Doğal Ürünler (Natural Products),Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl)cc1,5.1215,7559.62
+917,CHEMBL4537198,CHEMBL4537198,Kalkon Türevleri,CCCOc1ccc(C(=O)/C=C/c2ccccc2)c(O)c1,5.1209,7570.07
+918,CHEMBL461031,CHEMBL461031,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)CNP(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,5.1197,7591.02
+919,CHEMBL122,ROFECOXIB,Doğal Ürünler (Natural Products),CS(=O)(=O)c1ccc(C2=C(c3ccccc3)C(=O)OC2)cc1,5.1192,7599.76
+920,CHEMBL4090016,CHEMBL4090016,Doğal Ürünler (Natural Products),CC(C)=CCOc1ccc(-c2cnc(-c3ccccc3)o2)cc1,5.1191,7601.51
+921,CHEMBL3989537,VINGLYCINATE SULFATE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(=O)CN(C)C)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1.CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(=O)CN(C)C)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1.O=S(=O)(O)O.O=S(=O)(O)O.O=S(=O)(O)O,5.119,7603.26
+922,CHEMBL3819198,CHEMBL3819198,Kumarin Yapıları,NS(=O)(=O)Oc1ccc2cc(-c3ccc(NP(=O)(OCc4ccccc4)OCc4ccccc4)cc3)c(=O)oc2c1,5.1187,7608.52
+923,CHEMBL280654,CHEMBL280654,Stilbenoidler & Kurkuminoidler,O=CC(Cc1ccccc1)NC(=O)c1ccccc1/C=C/c1ccc2ccccc2c1,5.1172,7634.84
+924,CHEMBL258497,CHEMBL258497,Kalkon Türevleri,COc1cc(O)c(C(=O)/C=C/c2ccccc2OC)c(OC)c1,5.1167,7643.64
+925,CHEMBL2234657,CHEMBL2234657,Kumarin Yapıları,O=c1cc(COc2cccc(O)c2)c2c(ccc3ccccc32)o1,5.1166,7645.4
+926,CHEMBL17012,CHEMBL17012,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OCCCl)c1cc(Cl)c(Cl)cc1Cl,5.1155,7664.79
+927,CHEMBL77487,CHEMBL77487,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)c(F)c1,5.115,7673.61
+928,CHEMBL551681,CHEMBL551681,Stilbenoidler & Kurkuminoidler,O=C(NCc1ccco1)c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,5.1149,7675.38
+929,CHEMBL15492,CHEMBL15492,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCS(=O)(=O)NC(CCCCCC)COS(=O)(=O)CCCOCc1ccccc1,5.1138,7694.85
+930,CHEMBL4744239,CHEMBL4744239,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccc(C(C)=O)cc2)cc(OC)c1OC,5.1098,7766.05
+931,CHEMBL3235999,CHEMBL3235999,Kumarin Yapıları,COc1cc(OC)c2ccc(=O)oc2c1CCC(C)C,5.1097,7767.84
+932,CHEMBL515514,CHEMBL515514,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(N[C@@H](Cc1ccccc1)C(=O)Nc1ccc(/C=C/c2ccccc2)cc1)OC(C)C,5.1066,7823.48
+933,CHEMBL5289505,CHEMBL5289505,Doğal Ürünler (Natural Products),CC(C)=CCC1=C(O)[C@@]2(C(=O)c3ccccc3)C(=O)[C@](CC=C(C)C)(C[C@H](CC=C(C)C)C2(C)C)C1=O,5.1054,7845.13
+934,CHEMBL558658,CHEMBL558658,Stilbenoidler & Kurkuminoidler,O=C(NCc1ccccc1F)c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,5.104,7870.46
+935,CHEMBL108330,CHEMBL108330,Sülfonatlı & Sülfatlı Küçük Moleküller,CCOC(=O)[C@@H]1[C@H](OS(=O)(=O)c2cccc3c(N(C)C)cccc23)C[C@H]2CC[C@@H]1N2C,5.1034,7881.34
+936,CHEMBL227560,4-CHLORO CHALCONE,Kalkon Türevleri,O=C(/C=C/c1ccc(Cl)cc1)c1ccccc1,5.103,7888.6
+937,CHEMBL1098239,CHEMBL1098239,Kalkon Türevleri,O=C(/C=C/c1ccc2ccccc2c1)c1ccccc1,5.103,7888.6
+938,CHEMBL52652,CHEMBL52652,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(=O)(=O)c1cc(C(C)C)c(O)c(C(C)C)c1,5.1015,7915.89
+939,CHEMBL553025,VINORELBINE,İzoşinolin Alkaloidleri,CCC1=C[C@@H]2CN(C1)Cc1c([nH]c3ccccc13)[C@@](C(=O)OC)(c1cc3c(cc1OC)N(C)[C@H]1[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]4(CC)C=CCN5CC[C@]31[C@@H]54)C2,5.1011,7923.19
+940,CHEMBL3359869,CHEMBL3359869,Kumarin Yapıları,O=c1oc2ccccc2cc1-c1ccc(F)cc1,5.1008,7928.66
+941,CHEMBL3991434,VINZOLIDINE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@]5(OC(=O)N(CCCl)C5=O)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,5.0999,7945.11
+942,CHEMBL595952,PESTALASIN B,Kumarin Yapıları,COc1cc(OC)c2oc(=O)c(C(O)C(C)O)cc2c1,5.0997,7948.77
+943,CHEMBL527,PIROXICAM,Doğal Ürünler (Natural Products),CN1C(C(=O)Nc2ccccn2)=C(O)c2ccccc2S1(=O)=O,5.0986,7968.93
+944,CHEMBL314714,CHEMBL314714,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1c(F)cc(OC(=O)N[C@@H](CCCC(=O)O)C(=O)O)cc1F,5.0965,8007.56
+945,CHEMBL459547,CHEMBL459547,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)CCCCNP(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,5.0964,8009.4
+946,CHEMBL15870,INDOPROFEN,Doğal Ürünler (Natural Products),CC(C(=O)O)c1ccc(N2Cc3ccccc3C2=O)cc1,5.0957,8022.32
+947,CHEMBL446219,CHEMBL446219,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Br)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Cs+].[Cs+],5.0944,8046.37
+948,CHEMBL3426662,CHEMBL3426662,Kumarin Yapıları,COc1cc(OC)c2ccc(=O)oc2c1CC(=O)C(C)C,5.0941,8051.93
+949,CHEMBL285674,ESTAZOLAM,Doğal Ürünler (Natural Products),Clc1ccc2c(c1)C(c1ccccc1)=NCc1nncn1-2,5.0937,8059.35
+950,CHEMBL2107237,VINDEBURNOL,İzoşinolin Alkaloidleri,OC1CC2CCCN3CCc4c(n1c1ccccc41)C23,5.0934,8064.92
+951,CHEMBL110,BENZNIDAZOLE,Doğal Ürünler (Natural Products),O=C(Cn1ccnc1[N+](=O)[O-])NCc1ccccc1,5.0925,8081.65
+952,CHEMBL1980854,GLAZIOVINE,İzoşinolin Alkaloidleri,COc1cc2c3c(c1O)C1(C=CC(=O)C=C1)CC3N(C)CC2,5.0912,8105.88
+953,CHEMBL163909,CHEMBL163909,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)CC(OS(C)(=O)=O)=NN1C(=O)Nc1ccccc1,5.0912,8105.88
+954,CHEMBL76375,CHEMBL76375,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccc(C(=O)O)cc1F,5.0857,8209.18
+955,CHEMBL956,SUPROFEN,Doğal Ürünler (Natural Products),CC(C(=O)O)c1ccc(C(=O)c2cccs2)cc1,5.0855,8212.97
+956,CHEMBL226003,CHEMBL226003,Kumarin Yapıları,CCCCCCCCCCCCNc1c(Cc2ccccc2C)c(=O)oc2ccccc12,5.0849,8224.32
+957,CHEMBL3991393,SERGOLEXOLE,İzoşinolin Alkaloidleri,CO[C@H]1CC[C@H](OC(=O)[C@@H]2C[C@@H]3c4cccc5c4c(cn5C(C)C)C[C@H]3N(C)C2)CC1,5.0816,8287.05
+958,CHEMBL1171628,CHEMBL1171628,Stilbenoidler & Kurkuminoidler,Nc1ccc(/C=C/c2cccc(N)c2)cc1,5.0769,8377.22
+959,CHEMBL7617,CHEMBL7617,Stilbenoidler & Kurkuminoidler,CN1CCN(C2=Cc3ccccc3Cc3ccc(Cl)cc32)CC1,5.0758,8398.47
+960,CHEMBL1276142,CHEMBL1276142,Doğal Ürünler (Natural Products),CC(C)(C)C(=O)NOc1cc2c(c3ccccc13)[C@H](CCl)CN2C(=O)c1cc2cc(NC(=O)c3cc4ccccc4[nH]3)ccc2[nH]1,5.0756,8402.34
+961,CHEMBL1173509,CHEMBL1173509,Stilbenoidler & Kurkuminoidler,Nc1ccc(/C=C/c2cccc([N+](=O)[O-])c2)cc1,5.0754,8406.21
+962,CHEMBL16949,CHEMBL16949,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OCCF)c1cc(Cl)c(Cl)cc1Cl,5.0736,8441.12
+963,CHEMBL5739716,CHEMBL5739716,Doğal Ürünler (Natural Products),CN[C@@H](C)C(=O)N[C@H]1CCO[C@H]2c3ccccc3C(C(=O)N[C@@H]3CCCc4ccccc43)N2C1=O,5.0728,8456.68
+964,CHEMBL2103757,VINFOSILTINE,İzoşinolin Alkaloidleri,CCOP(=O)(OCC)[C@H](NC(=O)[C@@]1(O)[C@H](O)[C@]2(CC)C=CCN3CC[C@@]4(c5cc([C@@]6(C(=O)OC)C[C@H]7CN(CCc8c6[nH]c6ccccc86)C[C@](O)(CC)C7)c(OC)cc5N(C)[C@@H]14)[C@@H]32)C(C)C,5.0727,8458.63
+965,CHEMBL2234233,4-FLUORO CHALCONE,Kalkon Türevleri,O=C(/C=C/c1ccc(F)cc1)c1ccccc1,5.0724,8464.47
+966,CHEMBL895,NALBUPHINE,Doğal Ürünler (Natural Products),Oc1ccc2c3c1O[C@H]1[C@@H](O)CC[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314,5.0717,8478.13
+967,CHEMBL7747,4-HYDROXYCHALCONE,Kalkon Türevleri,O=C(/C=C/c1ccc(O)cc1)c1ccccc1,5.0715,8482.03
+968,CHEMBL1173611,CHEMBL1173611,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(C#N)cc2)cc(OC)c1,5.0708,8495.72
+969,CHEMBL599,MELOXICAM,Doğal Ürünler (Natural Products),Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1,5.0707,8497.67
+970,CHEMBL1214186,SINEFUNGIN,Doğal Ürünler (Natural Products),Nc1ncnc2c1ncn2[C@@H]1O[C@H](C[C@@H](N)CC[C@H](N)C(=O)O)[C@@H](O)[C@H]1O,5.0702,8507.46
+971,CHEMBL402871,CHEMBL402871,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(C[C@H]2NC(=O)/C=C/C[C@@H](C(C#Cc3ccccc3)OS(C)(=O)=O)OC(=O)[C@H](CC(C)C)OC(=O)[C@H](C)CNC2=O)cc1,5.07,8511.38
+972,CHEMBL276838,CHEMBL276838,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(C[C@H]2NC(=O)/C=C/C[C@@H](C(C#Cc3ccccc3)OS(C)(=O)=O)OC(=O)[C@H](CC(C)C)OC(=O)[C@@H](C)CNC2=O)cc1,5.07,8511.38
+973,CHEMBL442,ERGOTAMINE,İzoşinolin Alkaloidleri,CN1C[C@H](C(=O)N[C@]2(C)O[C@@]3(O)[C@@H]4CCCN4C(=O)[C@H](Cc4ccccc4)N3C2=O)C=C2c3cccc4[nH]cc(c34)C[C@H]21,5.0696,8519.22
+974,CHEMBL267035,CHEMBL267035,Stilbenoidler & Kurkuminoidler,CC/C(=C(\c1ccc(I)cc1)c1ccc(OCCCCN2CCCC2)cc1)c1ccccc1,5.0692,8527.07
+975,CHEMBL3122162,CHEMBL3122162,Kumarin Yapıları,COc1c(CC(O)C(C)(C)O)cc2ccc(=O)oc2c1O,5.0688,8534.93
+976,CHEMBL2234679,CHEMBL2234679,Kumarin Yapıları,CCN(CC)c1cccc(OCc2cc(=O)oc3c2ccc2ccccc23)c1,5.0675,8560.52
+977,CHEMBL2234676,CHEMBL2234676,Kumarin Yapıları,CCN(CC)c1cccc(OCc2cc(=O)oc3ccc(C)cc23)c1,5.0672,8566.43
+978,CHEMBL426257,CHEMBL426257,İzoşinolin Alkaloidleri,CC[C@H]1C[C@@H]2CN3CCc4c([nH]c5ccccc45)C(C)(C2)[C@H]13,5.0669,8572.35
+979,CHEMBL2104731,TIOMERGINE,İzoşinolin Alkaloidleri,CN1C[C@H](CSc2ccccn2)C=C2c3cccc4[nH]cc(c34)C[C@H]21,5.0642,8625.81
+980,CHEMBL3426671,CHEMBL3426671,Kumarin Yapıları,C=C(C)Cc1c(OC)cc(OC)c2ccc(=O)oc12,5.0558,8794.27
+981,CHEMBL277522,FENBUFEN,Doğal Ürünler (Natural Products),O=C(O)CCC(=O)c1ccc(-c2ccccc2)cc1,5.0539,8832.83
+982,CHEMBL3235997,CHEMBL3235997,Kumarin Yapıları,COc1cc2oc(=O)ccc2c(OC)c1CCC(C)C,5.0539,8832.83
+983,CHEMBL457428,CHEMBL457428,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(OC(C)C)N1CCC[C@H]1C(=O)Nc1ccc(/C=C/c2ccccc2)cc1,5.0535,8840.97
+984,CHEMBL297564,CHEMBL297564,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccccc1NC(=O)OCc1ccc(OC(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,5.0497,8918.67
+985,CHEMBL2110725,VINFLUNINE,İzoşinolin Alkaloidleri,CC[C@]12C=CCN3CC[C@@]4(c5cc([C@@]6(C(=O)OC)C[C@@H]7C[C@@H](C(C)(F)F)CN(Cc8c6[nH]c6ccccc86)C7)c(OC)cc5N(C)[C@H]4[C@@](O)(C(=O)OC)[C@@H]1OC(C)=O)[C@@H]32,5.0497,8918.67
+986,CHEMBL4280452,CHEMBL4280452,Stilbenoidler & Kurkuminoidler,CC[N+](CC)(CC)CCCCOc1ccc(/C=C/c2cc(OC)cc(OC)c2)cc1.[I-],5.0479,8955.71
+987,CHEMBL150889,CHEMBL150889,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCNc1ccccc1CC(=O)C(CCCl)(CC(N)C(=O)O)C(=O)O,5.0455,9005.34
+988,CHEMBL3765218,CHEMBL3765218,Kumarin Yapıları,CCCCCCCCOc1ccc2c(C(F)(F)F)cc(=O)oc2c1,5.0453,9009.49
+989,CHEMBL3765702,CHEMBL3765702,Kumarin Yapıları,CCCCCCCCCCCCCCCCOc1ccc2c(C(F)(F)F)cc(=O)oc2c1,5.0453,9009.49
+990,CHEMBL4067763,CHEMBL4067763,Kalkon Türevleri,CCOc1cc(/C=C/C(=O)c2cc(CC=C(C)C)c(OC)c(CC=C(C)C)c2O)ccc1OC(=O)c1cccs1,5.0424,9069.85
+991,CHEMBL5208477,CHEMBL5208477,Kumarin Yapıları,COc1cc2oc(=O)ccc2cc1CC(=O)C(C)C,5.0414,9090.76
+992,CHEMBL5170445,CHEMBL5170445,Stilbenoidler & Kurkuminoidler,CC[N+](C)(C)CCOc1ccc(/C=C/c2ccccc2)cc1.[I-],5.0413,9092.85
+993,CHEMBL378382,CHEMBL378382,Kumarin Yapıları,COc1cc(OC)cc(-c2cc3cc(OC)cc(OC)c3oc2=O)c1,5.0389,9143.24
+994,CHEMBL6466,COUMARIN,Kumarin Yapıları,O=c1ccc2ccccc2o1,5.0382,9157.99
+995,CHEMBL13883,VANILLIN,Doğal Ürünler (Natural Products),COc1cc(C=O)ccc1O,5.0333,9261.9
+996,CHEMBL56367,NIMESULIDE,Doğal Ürünler (Natural Products),CS(=O)(=O)Nc1ccc([N+](=O)[O-])cc1Oc1ccccc1,5.0312,9306.79
+997,CHEMBL11733,CHEMBL11733,Stilbenoidler & Kurkuminoidler,COc1ccc2c(c1OC)C(C#N)N1CCc3cc4c(cc3C1=C2)OCO4,5.0309,9313.22
+998,CHEMBL296980,CHEMBL296980,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC1=C(C(=O)[O-])N2C(=O)C(NC(=O)Cc3ccccc3)C2SC1.[Na+],5.0298,9336.84
+999,CHEMBL1170662,CHEMBL1170662,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(N)cc2)c(OC)c1,5.0294,9345.45
+1000,CHEMBL459269,CHEMBL459269,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(OC)c(OC)c(O[Si](C)(C)C(C)(C)C)c2)cc1[N+](=O)[O-],5.0293,9347.6
+1001,CHEMBL458270,CHEMBL458270,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c(OC)c(O[Si](C)(C)C(C)(C)C)c2)cc1[N+](=O)[O-],5.0293,9347.6
+1002,CHEMBL2234677,CHEMBL2234677,Kumarin Yapıları,CCN(CC)c1cccc(OCc2cc(=O)oc3cc(C)ccc23)c1,5.0292,9349.75
+1003,CHEMBL459765,CHEMBL459765,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)[C@H](C)NP(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,5.0279,9377.78
+1004,CHEMBL685,MEBENDAZOLE,Doğal Ürünler (Natural Products),COC(=O)Nc1nc2cc(C(=O)c3ccccc3)ccc2[nH]1,5.0257,9425.4
+1005,CHEMBL4754018,CHEMBL4754018,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccc(C#N)cc2)cc(OC)c1OC,5.0235,9473.27
+1006,CHEMBL3818884,CHEMBL3818884,Kumarin Yapıları,O=c1oc2c(O)cccc2cc1-c1cccs1,5.0232,9479.82
+1007,CHEMBL87205,CHEMBL87205,Sülfonatlı & Sülfatlı Küçük Moleküller,CC1(C)C=Cc2c(cc3c4c(nn3CCOS(C)(=O)=O)-c3ccccc3Oc24)O1,5.023,9484.18
+1008,CHEMBL457224,CHEMBL457224,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)CCCCCNP(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,5.0213,9521.38
+1009,CHEMBL561200,CHEMBL561200,Stilbenoidler & Kurkuminoidler,O=C(c1ccc(/C=C/c2ccc(O)c(O)c2)cc1)N1CCC(Cc2ccccc2)CC1,5.0199,9552.13
+1010,CHEMBL16924,CHEMBL16924,Sülfonatlı & Sülfatlı Küçük Moleküller,O=[N+]([O-])c1ccc(CS(=O)(=O)OCCCl)cc1,5.0188,9576.35
+1011,CHEMBL226004,CHEMBL226004,Kumarin Yapıları,Cc1ccccc1Cc1c(NCCc2ccccc2)c2ccccc2oc1=O,5.0184,9585.17
+1012,CHEMBL2104946,VINCANOL,İzoşinolin Alkaloidleri,CC[C@]12CCCN3CCc4c(n(c5ccccc45)[C@@H](O)C1)[C@@H]32,5.0176,9602.85
+1013,CHEMBL1276143,CHEMBL1276143,Doğal Ürünler (Natural Products),CC(C)(C)OC(=O)NOc1cc2c(c3ccccc13)[C@H](CCl)CN2C(=O)c1cc2cc(NC(=O)c3cc4ccccc4[nH]3)ccc2[nH]1,5.0164,9629.42
+1014,CHEMBL3359856,CHEMBL3359856,Kumarin Yapıları,COc1cccc(-c2cc3cccc(OC)c3oc2=O)c1,5.0157,9644.95
+1015,CHEMBL2408766,CHEMBL2408766,Kumarin Yapıları,O=C(c1ccc(O)cc1)c1cc2ccccc2oc1=O,5.0144,9673.86
+1016,CHEMBL7111,CHEMBL7111,Stilbenoidler & Kurkuminoidler,NS(=O)(=O)c1ccc(/C=C/c2cccc(O)c2)cc1,5.0121,9725.23
+1017,CHEMBL1173574,CHEMBL1173574,Stilbenoidler & Kurkuminoidler,O=[N+]([O-])c1ccc(/C=C/c2cc([N+](=O)[O-])cc([N+](=O)[O-])c2)cc1,5.0113,9743.16
+1018,CHEMBL372536,CHEMBL372536,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)OC1CC2CC(OS(=O)(=O)c3ccccc3)CC1N2C,5.0098,9776.87
+1019,CHEMBL565147,CHEMBL565147,Stilbenoidler & Kurkuminoidler,O=C(c1ccccc1)N1CCN(C(=O)c2ccc(/C=C/c3ccc(O)c(O)c3)cc2)CC1,5.0094,9785.88
+1020,CHEMBL622,ETODOLAC,Doğal Ürünler (Natural Products),CCc1cccc2c3c([nH]c12)C(CC)(CC(=O)O)OCC3,5.0094,9785.88
+1021,CHEMBL168183,CHEMBL168183,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1=C(COS(C)(=O)=O)C(=O)c2ccccc2C1=O,5.0088,9799.41
+1022,CHEMBL1169729,CHEMBL1169729,Kalkon Türevleri,Cc1ccc(S(=O)(=O)Nc2ccc(C(=O)/C=C/c3ccccc3)cc2)cc1,5.0088,9799.41
+1023,CHEMBL2234678,CHEMBL2234678,Kumarin Yapıları,CCN(CC)c1cccc(OCc2cc(=O)oc3ccc4ccccc4c23)c1,5.0087,9801.67
+1024,CHEMBL538203,CHEMBL538203,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccc(OC)c(O[Si](C)(C)C(C)(C)C)c2O[Si](C)(C)C(C)(C)C)cc(O[Si](C)(C)C(C)(C)C)c1OC,5.004,9908.32
+1025,CHEMBL3818444,CHEMBL3818444,Kumarin Yapıları,CC(=O)Oc1cccc2cc(-c3cccs3)c(=O)oc12,5.0036,9917.45
+1026,CHEMBL3818036,CHEMBL3818036,Kumarin Yapıları,CC(=O)Oc1ccc2cc(-c3cccs3)c(=O)oc2c1OC(C)=O,5.0024,9944.89
+1027,CHEMBL458720,CHEMBL458720,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(NCCC(=O)Nc1ccc(/C=C/c2ccccc2)cc1)OC(C)C,5.0005,9988.49
+1028,CHEMBL463598,CHEMBL463598,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2cc(OC)c3c(c2)OC(C)(C)C=C3)ccc1O,5.0005,9988.49
+1029,CHEMBL5403819,CHEMBL5403819,Kumarin Yapıları,O=c1oc2ccccc2c(O)c1Cc1ccc2c(c1)OCO2,4.9989,10025.36
+1030,CHEMBL339666,CHEMBL339666,Sülfonatlı & Sülfatlı Küçük Moleküller,CC[C@H]1OC(=O)[C@H](C)[C@@H](OS(=O)(=O)Cc2ccccc2)[C@H](C)[C@@H](OC2O[C@H](C)C[C@H](N(C)C)C2O)[C@@](C)(OC)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O,4.9975,10057.73
+1031,CHEMBL59,DOPAMINE,Doğal Ürünler (Natural Products),NCCc1ccc(O)c(O)c1,4.9951,10113.47
+1032,CHEMBL2105559,VINTOPEROL,İzoşinolin Alkaloidleri,CC[C@]1(CO)CCCN2CCc3c([nH]c4ccccc34)[C@@H]21,4.9949,10118.12
+1033,CHEMBL1698547,CHEMBL1698547,Kalkon Türevleri,COc1ccc(C(=O)CCc2ccccc2)c(O)c1,4.9928,10167.17
+1034,CHEMBL492035,CHEMBL492035,Kumarin Yapıları,COc1ccc(-c2cc(=O)oc3cc(OC)c(OC)cc23)cn1,4.9924,10176.54
+1035,CHEMBL105310,"2',4'-DIHYDROXYCHALCONE",Kalkon Türevleri,O=C(/C=C/c1ccccc1)c1ccc(O)cc1O,4.9919,10188.26
+1036,CHEMBL1172907,CHEMBL1172907,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2cccc(N)c2)cc(OC)c1,4.9908,10214.1
+1037,CHEMBL428647,PACLITAXEL,İzoşinolin Alkaloidleri,CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O,4.9905,10221.16
+1038,CHEMBL17185,CHEMBL17185,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(/C=C/c1ccccc1)OCCCl,4.99,10232.93
+1039,CHEMBL538426,CHEMBL538426,Kumarin Yapıları,CCOC(=O)c1c(O)c2cc(C)ccc2oc1=O,4.9892,10251.8
+1040,CHEMBL2348481,CHEMBL2348481,Doğal Ürünler (Natural Products),CN1Oc2cc3c(c4cccc(c24)C1=O)[C@H](CCl)CN3C(=O)c1cc2cc(NC(=O)c3cc4ccccc4[nH]3)ccc2[nH]1,4.9889,10258.88
+1041,CHEMBL2023871,CHEMBL2023871,Stilbenoidler & Kurkuminoidler,C1COCCN1.C1COCCN1.COc1ccc(/C=C\c2cc(I)c(OC)c(OC)c2)cc1OP(=O)(O)O,4.9882,10275.43
+1042,CHEMBL5181363,CHEMBL5181363,Stilbenoidler & Kurkuminoidler,CC[N+]1(CC)CC[C@@H](Oc2ccc(/C=C/c3ccccc3)cc2)C1.[I-],4.9855,10339.51
+1043,CHEMBL2348482,CHEMBL2348482,Doğal Ürünler (Natural Products),O=C(Nc1ccc2[nH]c(C(=O)N3C[C@@H](CCl)c4c3cc3c5c(cccc45)C(=O)NO3)cc2c1)c1cc2ccccc2[nH]1,4.9853,10344.27
+1044,CHEMBL358333,CHEMBL358333,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)Cc3ccccc3)[C@H]2CN1,4.9852,10346.66
+1045,CHEMBL1046,AMINOCAPROIC ACID,Doğal Ürünler (Natural Products),NCCCCCC(=O)O,4.9849,10353.81
+1046,CHEMBL4218045,CHEMBL4218045,Kumarin Yapıları,COc1ccc2oc(=O)c(-c3ccc(OC)nn3)cc2c1,4.9839,10377.67
+1047,CHEMBL430930,CHEMBL430930,Stilbenoidler & Kurkuminoidler,N=C(N)NCCC[C@H](NC(=O)[C@H](CC1CCCCC1)NC(=O)c1n[nH]c(NC(=O)/C(=C/c2ccccc2)c2ccccc2)n1)C(=O)N[C@@H](Cc1ccccc1)C(N)=O,4.9831,10396.81
+1048,CHEMBL77766,CHEMBL77766,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1F,4.9827,10406.39
+1049,CHEMBL2023872,CHEMBL2023872,Stilbenoidler & Kurkuminoidler,C1CCNCC1.C1CCNCC1.COc1ccc(/C=C\c2cc(I)c(OC)c(OC)c2)cc1OP(=O)(O)O,4.982,10423.17
+1050,CHEMBL4514458,CHEMBL4514458,Kalkon Türevleri,CCOc1ccc(C(=O)/C=C/c2ccccc2)c(O)c1,4.9804,10461.65
+1051,CHEMBL1200761,CHLOROTRIANISENE,Doğal Ürünler (Natural Products),COc1ccc(C(Cl)=C(c2ccc(OC)cc2)c2ccc(OC)cc2)cc1,4.9803,10464.05
+1052,CHEMBL457211,CHEMBL457211,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(N[C@H](C(=O)Nc1ccc(/C=C/c2ccccc2)cc1)C(C)C)OC(C)C,4.9803,10464.05
+1053,CHEMBL3359864,CHEMBL3359864,Kumarin Yapıları,COc1ccc(-c2cc3cc(Cl)cc(Cl)c3oc2=O)cc1,4.9793,10488.18
+1054,CHEMBL1761758,CHEMBL1761758,Kumarin Yapıları,O=c1oc2ccccc2cc1-c1ccsc1,4.9791,10493.01
+1055,CHEMBL317221,CHEMBL317221,Kalkon Türevleri,COc1cc(O)c(C(=O)/C=C/c2ccccc2)c(O)c1,4.9787,10502.68
+1056,CHEMBL2391148,(+)-SECOISOLARICIRESINOLDIGLUCOSIDE,Doğal Ürünler (Natural Products),COc1cc(C[C@H](CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)Cc2ccc(O)c(OC)c2)ccc1O,4.9762,10563.31
+1057,CHEMBL538943,VINORELBINE TARTRATE,İzoşinolin Alkaloidleri,CCC1=C[C@@H]2CN(C1)Cc1c([nH]c3ccccc13)[C@@](C(=O)OC)(c1cc3c(cc1OC)N(C)[C@H]1[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]4(CC)C=CCN5CC[C@]31[C@@H]54)C2.O=C(O)C(O)C(O)C(=O)O.O=C(O)C(O)C(O)C(=O)O,4.9748,10597.42
+1058,CHEMBL462110,CHEMBL462110,Doğal Ürünler (Natural Products),C#C[C@@H](O)/C=C/CCCCCCCCCC/C=C/[C@H](O)C#C,4.9725,10653.69
+1059,CHEMBL2408390,CHEMBL2408390,Doğal Ürünler (Natural Products),C#C[C@H](O)/C=C/CCCCCCCCCC/C=C/[C@@H](O)C#C,4.9725,10653.69
+1060,CHEMBL3109303,CHEMBL3109303,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(O)c(O)c2)c(C/C=C(\C)CCC=C(C)C)c(OC)c1,4.9713,10683.17
+1061,CHEMBL5192210,CHEMBL5192210,Stilbenoidler & Kurkuminoidler,CC[N+](C)(CC)CCOc1ccc(/C=C/c2ccccc2)cc1.[I-],4.9678,10769.61
+1062,CHEMBL443526,CHEMBL443526,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(OCCOS(=O)(=O)c2ccc(C)cc2)c(CN(C(C)=O)c2cc(F)ccc2Oc2ccccc2)c1,4.9677,10772.09
+1063,CHEMBL1096285,CHEMBL1096285,Kalkon Türevleri,O=C(/C=C/c1ccc2ccccc2c1)c1ccccc1[N+](=O)[O-],4.967,10789.47
+1064,CHEMBL352910,CHEMBL352910,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)NC(=O)N1N=C(OS(C)(=O)=O)CC1c1ccccc1,4.9653,10831.78
+1065,CHEMBL2219420,BRILACIDIN TETRAHYDROCHLORIDE,Doğal Ürünler (Natural Products),Cl.Cl.Cl.Cl.N=C(N)NCCCCC(=O)Nc1cc(C(F)(F)F)cc(NC(=O)c2cc(C(=O)Nc3cc(C(F)(F)F)cc(NC(=O)CCCCNC(=N)N)c3O[C@@H]3CCNC3)ncn2)c1O[C@@H]1CCNC1,4.9636,10874.27
+1066,CHEMBL2219413,BRILACIDIN,Doğal Ürünler (Natural Products),N=C(N)NCCCCC(=O)Nc1cc(C(F)(F)F)cc(NC(=O)c2cc(C(=O)Nc3cc(C(F)(F)F)cc(NC(=O)CCCCNC(=N)N)c3O[C@@H]3CCNC3)ncn2)c1O[C@@H]1CCNC1,4.9636,10874.27
+1067,CHEMBL1085923,CHEMBL1085923,Kumarin Yapıları,Cc1cc2oc(=O)cc(CN=[N+]=[N-])c2cc1S(=O)(=O)Cl,4.9628,10894.32
+1068,CHEMBL241861,CHEMBL241861,Kalkon Türevleri,O=C(/C=C/c1ccc(Cl)cc1)c1ccccc1O,4.9612,10934.53
+1069,CHEMBL276614,CHEMBL276614,Stilbenoidler & Kurkuminoidler,CCCCC1=C(c2ccc(CCc3ccccc3)cc2)N2CCCN=C2c2ccccc21,4.9597,10972.36
+1070,CHEMBL597,PHENTOLAMINE,Doğal Ürünler (Natural Products),Cc1ccc(N(CC2=NCCN2)c2cccc(O)c2)cc1,4.9578,11020.47
+1071,CHEMBL500553,CHEMBL500553,Kumarin Yapıları,COc1cc2ccc(=O)oc2cc1O/C=C(\C)CCC=C(C)C,4.9578,11020.47
+1072,CHEMBL11702,CHEMBL11702,Stilbenoidler & Kurkuminoidler,CC/C(=C(/Cc1ccc(OCN2CCOCC2)cc1)c1ccccc1)c1ccccc1,4.9578,11020.47
+1073,CHEMBL5404461,CHEMBL5404461,Kumarin Yapıları,CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,4.9511,11191.8
+1074,CHEMBL463404,CHEMBL463404,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(O)cc2)cc2c1C=CC(C)(C)O2,4.951,11194.38
+1075,CHEMBL476,DACARBAZINE,Doğal Ürünler (Natural Products),CN(C)/N=N/c1[nH]cnc1C(N)=O,4.9503,11212.44
+1076,CHEMBL3914959,CHEMBL3914959,Kumarin Yapıları,[N-]=[N+]=Nc1cc2ccccc2oc1=O,4.9494,11235.7
+1077,CHEMBL463011,CHEMBL463011,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc3c(c2)OC(C)(C)C=C3)cc(OC)c1OC,4.9438,11381.51
+1078,CHEMBL1173065,CHEMBL1173065,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2cccc(N)c2)cc(OC)c1OC,4.9436,11386.76
+1079,CHEMBL1761760,CHEMBL1761760,Kumarin Yapıları,COc1ccc2cc(-c3cccs3)c(=O)oc2c1,4.9431,11399.87
+1080,CHEMBL509670,CHEMBL509670,Kumarin Yapıları,Cc1ccc2oc(=O)cc(N3CCN(c4ccccc4C)CC3)c2c1,4.9424,11418.26
+1081,CHEMBL4083985,CHEMBL4083985,Kalkon Türevleri,COc1ccccc1/C=C/C(=O)c1cccc(O)c1O,4.9423,11420.89
+1082,CHEMBL18930,CHEMBL18930,Stilbenoidler & Kurkuminoidler,CN1CCC(/C(=C/c2ccccc2)c2ccccc2)CC1,4.9412,11449.86
+1083,CHEMBL2023879,CHEMBL2023879,Stilbenoidler & Kurkuminoidler,C1COCCN1.C1COCCN1.COc1ccc(/C=C\c2cc(I)c(OC)c(I)c2)cc1OP(=O)(O)O,4.9393,11500.06
+1084,CHEMBL6823,CHEMBL6823,Stilbenoidler & Kurkuminoidler,Nc1nc(N)c2c(/C=C/c3ccc4ccccc4c3)cccc2n1,4.939,11508.0
+1085,CHEMBL2104915,VINCOFOS,İzoşinolin Alkaloidleri,CCCCCCCCOP(=O)(OC)OC=C(Cl)Cl,4.9389,11510.65
+1086,CHEMBL461243,CHEMBL461243,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)CCCNP(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,4.9387,11515.96
+1087,CHEMBL563,FLURBIPROFEN,Doğal Ürünler (Natural Products),CC(C(=O)O)c1ccc(-c2ccccc2)c(F)c1,4.9362,11582.44
+1088,CHEMBL3426668,CHEMBL3426668,Kumarin Yapıları,COc1cc(OC)c2ccc(=O)oc2c1C(=O)C(=O)C(C)C,4.9347,11622.51
+1089,CHEMBL2023880,CHEMBL2023880,Stilbenoidler & Kurkuminoidler,C1CCNCC1.C1CCNCC1.COc1ccc(/C=C\c2cc(I)c(OC)c(I)c2)cc1OP(=O)(O)O,4.9331,11665.41
+1090,CHEMBL90273,CHEMBL90273,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1cccc2c1Oc1c3c(cc4c1c-2nn4CCOS(C)(=O)=O)OC(C)(C)C=C3,4.9314,11711.16
+1091,CHEMBL3249680,CHEMBL3249680,Doğal Ürünler (Natural Products),CSCC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1CCCN1C(=O)CNC(=O)[C@H](CO)NC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@@H](CO)C(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(=O)O)C(=O)O,4.9298,11754.39
+1092,CHEMBL476598,CHEMBL476598,Kalkon Türevleri,Cc1ccc(/C=C/C(=O)c2ccccc2O)cc1,4.9288,11781.48
+1093,CHEMBL2106428,METERGOTAMINE,İzoşinolin Alkaloidleri,CN1C[C@H](C(=O)N[C@]2(C)O[C@@]3(O)[C@@H]4CCCN4C(=O)[C@H](Cc4ccccc4)N3C2=O)C=C2c3cccc4c3c(cn4C)C[C@H]21,4.9287,11784.2
+1094,CHEMBL2071347,CHEMBL2071347,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(SC)cc2)c(OC)c1,4.9271,11827.69
+1095,CHEMBL212379,CHEMBL212379,Kumarin Yapıları,Cc1cc(=O)oc2cc(O)c3c4ccccc4oc3c12,4.9261,11854.96
+1096,CHEMBL2402607,CHEMBL2402607,Kalkon Türevleri,COc1cc(C)c(Cl)c(C)c1C(=O)/C=C/c1ccc(N(C)C)cc1,4.9244,11901.45
+1097,CHEMBL4447825,CHEMBL4447825,Kalkon Türevleri,CC(=O)Oc1ccc(C(=O)/C=C/c2ccccc2)c(O)c1,4.9236,11923.4
+1098,CHEMBL2105629,VINFLUNINE DITARTRATE,İzoşinolin Alkaloidleri,CC[C@]12C=CCN3CC[C@@]4(c5cc([C@@]6(C(=O)OC)C[C@@H]7C[C@@H](C(C)(F)F)CN(Cc8c6[nH]c6ccccc86)C7)c(OC)cc5N(C)[C@H]4[C@@](O)(C(=O)OC)[C@@H]1OC(C)=O)[C@@H]32.O=C(O)C(O)C(O)C(=O)O.O=C(O)C(O)C(O)C(=O)O,4.9234,11928.89
+1099,CHEMBL105496,4-METHOXY CHALCONE,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccccc2)cc1,4.9231,11937.13
+1100,CHEMBL374632,CHEMBL374632,Kumarin Yapıları,CCN(CC)c1ccc2cc(-c3nc4ccccc4[nH]3)c(=O)oc2c1,4.9226,11950.88
+1101,CHEMBL514734,CHEMBL514734,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(F)c(OC)c(OC)c2)cc1OP(=O)(O)O.OCN(CO)CO.OCN(CO)CO,4.9225,11953.64
+1102,CHEMBL3957454,CHEMBL3957454,Kumarin Yapıları,O=c1oc2c(O)c(O)ccc2cc1-c1ccccc1O,4.921,11994.99
+1103,CHEMBL491802,CHEMBL491802,Kumarin Yapıları,O=c1cc(COc2ccc(F)cc2)c2ccc3ccccc3c2o1,4.9188,12055.91
+1104,CHEMBL447124,CHEMBL447124,Kumarin Yapıları,O=c1cc(COc2ccc(F)cc2)c2ccccc2[nH]1,4.9187,12058.69
+1105,CHEMBL857,BIOTIN,Doğal Ürünler (Natural Products),O=C(O)CCCC[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21,4.9154,12150.66
+1106,CHEMBL3109307,CHEMBL3109307,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(OC)c(O)c2CC=C(C)C)c(C/C=C(\C)CCC=C(C)C)c(OC)c1,4.915,12161.86
+1107,CHEMBL593869,PESTALASIN E,Kumarin Yapıları,COc1cc(O)cc2cc(CO)c(=O)oc12,4.9145,12175.87
+1108,CHEMBL450879,CHEMBL450879,Sülfonatlı & Sülfatlı Küçük Moleküller,CCC(=C(c1ccccc1)c1ccccc1)c1ccc(S(=O)(=O)OC)cc1,4.9108,12280.05
+1109,CHEMBL329237,CHEMBL329237,Sülfonatlı & Sülfatlı Küçük Moleküller,CN1c2ccccc2-c2nn(CCOS(C)(=O)=O)c3cc4c(c1c23)C=CC(C)(C)O4,4.9107,12282.87
+1110,CHEMBL1173573,CHEMBL1173573,Stilbenoidler & Kurkuminoidler,COc1cccc(/C=C/c2ccc(N)cc2)c1,4.9095,12316.86
+1111,CHEMBL154,NAPROXEN,Doğal Ürünler (Natural Products),COc1ccc2cc([C@H](C)C(=O)O)ccc2c1,4.9082,12353.78
+1112,CHEMBL3763357,CHEMBL3763357,Kumarin Yapıları,CCCCCCCCCCCCCCOc1ccc2c(C)cc(=O)oc2c1,4.9069,12390.82
+1113,CHEMBL3765274,CHEMBL3765274,Kumarin Yapıları,CCCCCCCCOc1ccc2c(C)cc(=O)oc2c1,4.9069,12390.82
+1114,CHEMBL4291079,CHEMBL4291079,Stilbenoidler & Kurkuminoidler,CC[N+](CC)(CC)CCCCOc1ccc(/C=C/c2ccccc2)cc1.[I-],4.9048,12450.88
+1115,CHEMBL19773,CHEMBL19773,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccc([N+](=O)[O-])cc1,4.9028,12508.35
+1116,CHEMBL275696,CHEMBL275696,Stilbenoidler & Kurkuminoidler,CN1CCN(C2=Cc3cc(Cl)ccc3Cc3ccccc32)CC1,4.9012,12554.52
+1117,CHEMBL458719,CHEMBL458719,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(NCC(=O)Nc1ccc(/C=C/c2ccccc2)cc1)OC(C)C,4.9008,12566.09
+1118,CHEMBL80937,LERGOTRILE,İzoşinolin Alkaloidleri,CN1C[C@H](CC#N)C[C@@H]2c3cccc4[nH]c(Cl)c(c34)C[C@H]21,4.9004,12577.66
+1119,CHEMBL283246,CHEMBL283246,Stilbenoidler & Kurkuminoidler,CC/C(=C(\c1ccccc1)c1ccc(OC(C)=O)c(OC(C)=O)c1)c1cccc(OC(C)=O)c1,4.8996,12600.85
+1120,CHEMBL282836,CHEMBL282836,Stilbenoidler & Kurkuminoidler,CC/C(=C(/c1ccccc1)c1ccc(OC(C)=O)c(OC(C)=O)c1)c1cccc(OC(C)=O)c1,4.8996,12600.85
+1121,CHEMBL385699,CHEMBL385699,Stilbenoidler & Kurkuminoidler,COc1ccc(N)c(/C=C\c2cc(OC)c(OC)c(OC)c2)c1,4.8977,12656.1
+1122,CHEMBL12644,CHEMBL12644,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccc(C(=O)O)cc1,4.8973,12667.77
+1123,CHEMBL217824,CHEMBL217824,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c(OC)c(OC)c2[N+](=O)[O-])cc1,4.896,12705.74
+1124,CHEMBL3109302,CHEMBL3109302,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(OC)c(OC)c2CC=C(C)C)c(C/C=C(\C)CCC=C(C)C)c(OC)c1,4.8951,12732.1
+1125,CHEMBL1714497,CHEMBL1714497,Kumarin Yapıları,COc1ccc(-c2cc3ccccc3oc2=O)cc1,4.8944,12752.64
+1126,CHEMBL571,KETOPROFEN,Doğal Ürünler (Natural Products),CC(C(=O)O)c1cccc(C(=O)c2ccccc2)c1,4.8943,12755.57
+1127,CHEMBL75435,DEXKETOPROFEN,Doğal Ürünler (Natural Products),C[C@H](C(=O)O)c1cccc(C(=O)c2ccccc2)c1,4.8943,12755.57
+1128,CHEMBL307738,CHEMBL307738,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,4.8932,12787.92
+1129,CHEMBL161622,CHEMBL161622,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc1,4.8932,12787.92
+1130,CHEMBL302086,CHEMBL302086,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1cc(C(N)=O)c([N+](=O)[O-])cc1[N+](=O)[O-],4.8879,12944.94
+1131,CHEMBL2071353,CHEMBL2071353,Stilbenoidler & Kurkuminoidler,CSc1ccc(/C=C/c2ccccc2Cl)cc1,4.886,13001.7
+1132,CHEMBL2268542,7-(3-PHENYLPROPOXY)COUMARIN,Kumarin Yapıları,O=c1ccc2ccc(OCCCc3ccccc3)cc2o1,4.8849,13034.67
+1133,CHEMBL295829,OXAMETACIN,Doğal Ürünler (Natural Products),COc1ccc2c(c1)c(CC(=O)NO)c(C)n2C(=O)c1ccc(Cl)cc1,4.8844,13049.68
+1134,CHEMBL14566,CHEMBL14566,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)C(Cc1ccccc1)OS(=O)(=O)c1ccc(C)cc1,4.8838,13067.73
+1135,CHEMBL2408928,CHEMBL2408928,Kumarin Yapıları,O=C(c1ccc(O)c(O)c1)c1cc2cccc(O)c2oc1=O,4.8826,13103.88
+1136,CHEMBL4750961,CHEMBL4750961,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2cc(OC)c(OC)c(OC)c2)cc(OC)c1OC,4.8826,13103.88
+1137,CHEMBL865,VALDECOXIB,Doğal Ürünler (Natural Products),Cc1onc(-c2ccccc2)c1-c1ccc(S(N)(=O)=O)cc1,4.8821,13118.98
+1138,CHEMBL464969,CHEMBL464969,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(N)c(OC)c(OC)c2)cc1N,4.8817,13131.07
+1139,CHEMBL458300,CHEMBL458300,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(NCCCCC(=O)Nc1ccc(/C=C/c2ccccc2)cc1)OC(C)C,4.8774,13261.72
+1140,CHEMBL36255,COMBRETASTATIN A-1,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c(OC)c(OC)c2)c(O)c1O,4.876,13304.54
+1141,CHEMBL33845,DICHLOROPHEN,Doğal Ürünler (Natural Products),Oc1ccc(Cl)cc1Cc1cc(Cl)ccc1O,4.8756,13316.8
+1142,CHEMBL1173067,CHEMBL1173067,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(N)cc2)c(OC)c1OC,4.8719,13430.74
+1143,CHEMBL3132932,CHEMBL3132932,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2c(OC)cccc2OC)c(OC)c1,4.8716,13440.02
+1144,CHEMBL1173131,CHEMBL1173131,Stilbenoidler & Kurkuminoidler,O=[N+]([O-])c1ccc(/C=C/c2cccc([N+](=O)[O-])c2)cc1,4.8692,13514.5
+1145,CHEMBL2237539,CHEMBL2237539,Kumarin Yapıları,COc1cccc(-c2cc(-c3cc4ccccc4oc3=O)nc(N)n2)c1,4.8688,13526.95
+1146,CHEMBL5202770,CHEMBL5202770,Stilbenoidler & Kurkuminoidler,C[N+]1(C)CCC(Oc2ccc(/C=C/c3ccccc3)cc2)C1.[I-],4.8683,13542.54
+1147,CHEMBL5201239,CHEMBL5201239,Stilbenoidler & Kurkuminoidler,C[N+]1(C)CC[C@H](Oc2ccc(/C=C/c3ccccc3)cc2)C1.[I-],4.8683,13542.54
+1148,CHEMBL747,CYCLOGUANIL,Doğal Ürünler (Natural Products),CC1(C)N=C(N)N=C(N)N1c1ccc(Cl)cc1,4.8679,13555.01
+1149,CHEMBL238071,VINDESINE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(N)=O)[C@H](O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,4.8676,13564.38
+1150,CHEMBL4764614,CHEMBL4764614,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccc(C=O)cc2)cc(OC)c1OC,4.8663,13605.05
+1151,CHEMBL21442,CHEMBL21442,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCc1ccc2c(c1)C(=O)c1ccccc1C2=O,4.8645,13661.55
+1152,CHEMBL26631,CHEMBL26631,Stilbenoidler & Kurkuminoidler,O=CC(Cc1ccccc1)NC(=O)c1ccccc1/C=C/c1ccccc1,4.8609,13775.27
+1153,CHEMBL781,MAZINDOL,Doğal Ürünler (Natural Products),OC1(c2ccc(Cl)cc2)c2ccccc2C2=NCCN21,4.8594,13822.93
+1154,CHEMBL499806,CHEMBL499806,Kumarin Yapıları,O=c1cc(CNc2ccc(F)cc2)c2ccc3ccccc3c2o1,4.8589,13838.85
+1155,CHEMBL484870,CHEMBL484870,Kumarin Yapıları,O=c1cc(CNc2ccc(F)cc2)c2ccccc2[nH]1,4.8587,13845.22
+1156,CHEMBL488917,CHEMBL488917,Kumarin Yapıları,Cc1cc(=O)oc2c(C)c(OC3CCCCC3=O)ccc12,4.8586,13848.41
+1157,CHEMBL502509,CHEMBL502509,Kumarin Yapıları,O=C(OCc1ccccc1)c1cccc2oc(=O)ccc12,4.8553,13954.04
+1158,CHEMBL2376889,CHEMBL2376889,Kumarin Yapıları,O=C(Nc1cc2ccccc2oc1=O)OCCl,4.8545,13979.77
+1159,CHEMBL3763703,CHEMBL3763703,Kumarin Yapıları,CCCCCCCCOc1ccc2c(CC)cc(=O)oc2c1,4.8528,14034.6
+1160,CHEMBL167540,CHEMBL167540,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCS(=O)(=O)N1N=C(OS(C)(=O)=O)CC1c1ccccc1,4.8494,14144.9
+1161,CHEMBL4557886,CHEMBL4557886,Doğal Ürünler (Natural Products),O=C(N[C@@H](Cc1ccccc1)C(=O)O)c1cnccn1,4.8492,14151.42
+1162,CHEMBL506,PRIMAQUINE,Doğal Ürünler (Natural Products),COc1cc(NC(C)CCCN)c2ncccc2c1,4.8488,14164.46
+1163,CHEMBL83294,COUMARIN-3-CARBOXYLIC ACID,Kumarin Yapıları,O=C(O)c1cc2ccccc2oc1=O,4.8488,14164.46
+1164,CHEMBL7976,CHALCONE,Kalkon Türevleri,O=C(/C=C/c1ccccc1)c1ccccc1,4.8467,14233.12
+1165,CHEMBL4777263,CHEMBL4777263,Kalkon Türevleri,O=C(C=Cc1ccccc1)c1ccccc1,4.8467,14233.12
+1166,CHEMBL459271,CHEMBL459271,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(O)c(OC)c(OC)c2)cc1[N+](=O)[O-],4.8448,14295.52
+1167,CHEMBL459270,CHEMBL459270,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(O)c(OC)c(OC)c2)cc1[N+](=O)[O-],4.8448,14295.52
+1168,CHEMBL559948,CHEMBL559948,Stilbenoidler & Kurkuminoidler,OC/C=C/c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,4.8446,14302.11
+1169,CHEMBL2237544,CHEMBL2237544,Kumarin Yapıları,Nc1nc(-c2ccc(Cl)cc2)cc(-c2cc3ccccc3oc2=O)n1,4.8438,14328.48
+1170,CHEMBL55400,PROFLAVINE,İzoşinolin Alkaloidleri,Nc1ccc2cc3ccc(N)cc3nc2c1,4.8425,14371.43
+1171,CHEMBL2105299,PROFLAVINE DIHYDROCHLORIDE,İzoşinolin Alkaloidleri,Cl.Cl.Nc1ccc2cc3ccc(N)cc3nc2c1,4.8425,14371.43
+1172,CHEMBL145853,CHEMBL145853,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(=O)(=O)CCN(CCCl)c1ccc(OC(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,4.8417,14397.93
+1173,CHEMBL5176690,CHEMBL5176690,Stilbenoidler & Kurkuminoidler,C[N+]1(C)CC(Oc2ccc(/C=C/c3ccccc3)cc2)C1.[I-],4.8417,14397.93
+1174,CHEMBL3990612,VINGLYCINATE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(=O)CN(C)C)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,4.8411,14417.83
+1175,CHEMBL1276856,SECO-CBI-INDOLE,Doğal Ürünler (Natural Products),O=C(Nc1ccc2[nH]c(C(=O)N3C[C@@H](CCl)c4c3cc(O)c3ccccc43)cc2c1)c1cc2ccccc2[nH]1,4.8406,14434.44
+1176,CHEMBL1173002,CHEMBL1173002,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(OC(C)=O)cc2)cc1OC,4.8387,14497.73
+1177,CHEMBL108,CARBAMAZEPINE,Stilbenoidler & Kurkuminoidler,NC(=O)N1c2ccccc2C=Cc2ccccc21,4.8383,14511.09
+1178,CHEMBL610182,PESTALASIN C,Kumarin Yapıları,COc1cc(OC)c2oc(=O)c(CC(O)CO)cc2c1,4.8382,14514.43
+1179,CHEMBL357258,CHEMBL357258,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(=O)(=O)CCN(CCCl)c1ccc(O)cc1,4.8359,14591.5
+1180,CHEMBL4537667,CHEMBL4537667,Kumarin Yapıları,CCOc1cccc2cc(-c3cc(OC)c(OC)c(OC)c3)c(=O)oc12,4.834,14655.48
+1181,CHEMBL354232,CHEMBL354232,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCC1=CC(=O)c2ccccc2C1=O,4.8318,14729.91
+1182,CHEMBL388322,3-HYDROXY CHALCONE,Kalkon Türevleri,O=C(/C=C/c1cccc(O)c1)c1ccccc1,4.8301,14787.68
+1183,CHEMBL4293646,CHEMBL4293646,Stilbenoidler & Kurkuminoidler,CC[N+](CC)(CC)CCCCCCOc1ccc(/C=C/c2ccccc2)cc1.[I-],4.8297,14801.3
+1184,CHEMBL4285772,CHEMBL4285772,Stilbenoidler & Kurkuminoidler,CC[N+](CC)(CC)CCCCCCCCOc1ccc(/C=C/c2ccccc2)cc1.[I-],4.8297,14801.3
+1185,CHEMBL279866,CHEMBL279866,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)C(Cc1ccccc1)OS(C)(=O)=O,4.8287,14835.43
+1186,CHEMBL2023866,DIIODOCOMBSTATIN,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(I)c(OC)c(OC)c2)cc1O,4.8274,14879.9
+1187,CHEMBL2023865,IODOCOMBSTATIN,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(I)c(OC)c(OC)c2)cc1O,4.8274,14879.9
+1188,CHEMBL595723,PESTALASIN A,Kumarin Yapıları,COc1cc(OC)c2oc(=O)c(CC(C)O)cc2c1,4.827,14893.61
+1189,CHEMBL458915,CHEMBL458915,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(Cl)c(OC)c(OC)c2)cc1O,4.8265,14910.77
+1190,CHEMBL459122,CHEMBL459122,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(Cl)c(OC)c(OC)c2)cc1O,4.8265,14910.77
+1191,CHEMBL75087,CHEMBL75087,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccc(C(=O)O)c(F)c1,4.8265,14910.77
+1192,CHEMBL5176544,CHEMBL5176544,Stilbenoidler & Kurkuminoidler,CC[N+]1(C)CC[C@@H](Oc2ccc(/C=C/c3ccccc3)cc2)C1.[I-],4.8252,14955.47
+1193,CHEMBL21362,CHEMBL21362,Stilbenoidler & Kurkuminoidler,CN1C2CCC1C(c1ccccc1)=C(c1ccccc1)C2,4.8243,14986.49
+1194,CHEMBL551164,STILSTATIN 2,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(O)c(OC)c(OC)c2)c(O)c1O,4.824,14996.85
+1195,CHEMBL4079364,CHEMBL4079364,Kumarin Yapıları,NS(=O)(=O)Oc1ccc2cc(-c3ccc(NC(=O)c4ccccc4)cc3)c(=O)oc2c1,4.819,15170.5
+1196,CHEMBL4094099,CHEMBL4094099,Kalkon Türevleri,O=C(/C=C(\CO)c1ccccc1)c1ccccc1,4.8188,15177.49
+1197,CHEMBL1761757,CHEMBL1761757,Kumarin Yapıları,O=c1oc2ccccc2cc1-c1cccs1,4.8165,15258.08
+1198,CHEMBL1087873,CHEMBL1087873,Kumarin Yapıları,COc1cc2c(=O)c(Cc3c(O)oc4cc(O)c(OC)cc4c3=O)c(O)oc2cc1O,4.8118,15424.11
+1199,CHEMBL457028,CHEMBL457028,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(N[C@@H](C)C(=O)Nc1ccc(/C=C/c2ccccc2)cc1)OC(C)C,4.809,15523.87
+1200,CHEMBL2071344,CHEMBL2071344,Stilbenoidler & Kurkuminoidler,COc1cccc(/C=C/c2ccc(SC)cc2)c1,4.8072,15588.34
+1201,CHEMBL4470662,CHEMBL4470662,Kumarin Yapıları,CSCc1cc2ccccc2oc1=O,4.8044,15689.17
+1202,CHEMBL519426,CHEMBL519426,Kumarin Yapıları,COc1c(OC2CCCC2=O)ccc2ccc(=O)oc12,4.8039,15707.24
+1203,CHEMBL456828,CHEMBL456828,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(NCCCCCC(=O)Nc1ccc(/C=C/c2ccccc2)cc1)OC(C)C,4.8024,15761.59
+1204,CHEMBL37161,FENBENDAZOLE,Doğal Ürünler (Natural Products),COC(=O)Nc1nc2cc(Sc3ccccc3)ccc2[nH]1,4.8011,15808.84
+1205,CHEMBL461305,CHEMBL461305,Kumarin Yapıları,Cc1ccc2oc(=O)cc(N3CCN(c4ccccc4)CC3)c2c1,4.801,15812.48
+1206,CHEMBL490831,CHEMBL490831,Kumarin Yapıları,O=c1cc(CNc2ccc(F)cc2)c2c(ccc3ccccc32)o1,4.8,15848.93
+1207,CHEMBL2023867,CHEMBL2023867,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cc(I)c(OC)c(I)c2)cc1O,4.7981,15918.42
+1208,CHEMBL4568143,CHEMBL4568143,Kumarin Yapıları,CCOc1cccc2cc(-c3ccc(OC)cc3OC)c(=O)oc12,4.7969,15962.47
+1209,CHEMBL465003,CHEMBL465003,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c(OC)c([N+](=O)[O-])c2)cc1[N+](=O)[O-],4.7942,16062.01
+1210,CHEMBL3128266,CHEMBL3128266,Kumarin Yapıları,Cc1ccc(OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)c(C(=O)c2ccc(Br)cc2)c1,4.794,16069.41
+1211,CHEMBL364713,NOSCAPINE,İzoşinolin Alkaloidleri,COc1ccc2c(c1OC)C(=O)O[C@@H]2[C@H]1c2c(cc3c(c2OC)OCO3)CCN1C,4.7939,16073.11
+1212,CHEMBL5432023,CHEMBL5432023,Kumarin Yapıları,O=c1oc2ccccc2c(O)c1Cc1ccc(Br)cc1,4.7932,16099.04
+1213,CHEMBL490991,CHEMBL490991,Kumarin Yapıları,O=c1cc(-c2cnc3ccccc3c2)c2ccccc2o1,4.7927,16117.59
+1214,CHEMBL4532899,CHEMBL4532899,Doğal Ürünler (Natural Products),COC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1,4.7911,16177.08
+1215,CHEMBL3219154,CHEMBL3219154,Kumarin Yapıları,O=C(c1ccc(O)c(O)c1)c1cc2ccccc2oc1=O,4.7895,16236.78
+1216,CHEMBL1765508,SPERGUALIN,İzoşinolin Alkaloidleri,O=C(N[C@H]1CCN(C(=O)c2cc(C(F)(F)F)cc(C(F)(F)F)c2)[C@H](Cc2ccc(Cl)cc2)C1)c1ccnc2ccccc12,4.7877,16304.22
+1217,CHEMBL3275378,CHEMBL3275378,Doğal Ürünler (Natural Products),CSCC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1CCCN1C(=O)CNC(=O)CNC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@@H](CO)C(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(=O)O)C(=O)O,4.7863,16356.86
+1218,CHEMBL298470,TAFENOQUINE,Doğal Ürünler (Natural Products),COc1cc(C)c2c(Oc3cccc(C(F)(F)F)c3)c(OC)cc(NC(C)CCCN)c2n1,4.7862,16360.63
+1219,CHEMBL3132926,CHEMBL3132926,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(OC)c(OC)c2)c(OC)c1,4.7861,16364.4
+1220,CHEMBL211456,EPHEDRINE,Doğal Ürünler (Natural Products),CN[C@@H](C)[C@H](O)c1ccccc1,4.7846,16421.02
+1221,CHEMBL241862,CHEMBL241862,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccccc2O)cc1,4.7813,16546.27
+1222,CHEMBL4202920,CHEMBL4202920,Kumarin Yapıları,COc1ccc2cc(-c3ccc(OC)nn3)c(=O)oc2c1,4.78,16595.87
+1223,CHEMBL280444,CHEMBL280444,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(=O)C(C)OS(=O)(=O)c1ccccc1,4.7798,16603.51
+1224,CHEMBL594853,CHEMBL594853,Kalkon Türevleri,COc1cccc(/C=C/C(=O)c2ccccc2O)c1,4.778,16672.47
+1225,CHEMBL5171118,CHEMBL5171118,Stilbenoidler & Kurkuminoidler,C[N+]1(C)CCC(Oc2ccc(/C=C/c3ccccc3)cc2)CC1.[I-],4.7775,16691.68
+1226,CHEMBL3335257,CHEMBL3335257,Kalkon Türevleri,CCCN(CCC)Cc1c(OC)cc(OC)c(C(=O)/C=C/c2ccccc2)c1O,4.777,16710.91
+1227,CHEMBL1276145,CHEMBL1276145,Doğal Ürünler (Natural Products),CN(Oc1cc2c(c3ccccc13)[C@H](CCl)CN2C(=O)c1cc2cc(NC(=O)c3cc4ccccc4[nH]3)ccc2[nH]1)C(=O)OC(C)(C)C,4.7753,16776.45
+1228,CHEMBL4590154,CHEMBL4590154,Kalkon Türevleri,COc1ccc(C(=O)/C=C/c2ccccc2)c(O)c1Br,4.7743,16815.12
+1229,CHEMBL2071349,CHEMBL2071349,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(SC)cc2)cc(OC)c1,4.7738,16834.49
+1230,CHEMBL1080242,CHEMBL1080242,Kumarin Yapıları,COc1cc2cc(Cc3ccc(O)cc3)c(=O)oc2cc1O,4.7715,16923.88
+1231,CHEMBL5176875,CHEMBL5176875,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCC[n+]2ccccc2)cc1)\c1ccccc1.[I-],4.7713,16931.68
+1232,CHEMBL2071350,CHEMBL2071350,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(SC)cc2)c(OC)c1OC,4.7696,16998.09
+1233,CHEMBL456609,CHEMBL456609,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(NC(=O)[C@H](Cc3ccccc3)NP(=O)(OC(C)C)OC(C)C)cc2)cc(OC)c1,4.7693,17009.83
+1234,CHEMBL5424000,CHEMBL5424000,Kumarin Yapıları,O=c1oc2ccccc2c(O)c1Cc1cccnc1,4.7682,17052.97
+1235,CHEMBL317469,CHEMBL317469,Kalkon Türevleri,COc1ccc(C(=O)/C=C/c2ccccc2)c(O)c1,4.7615,17318.09
+1236,CHEMBL369609,CHEMBL369609,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCC(=C(c1ccccc1)c1ccccc1)c1ccc(S(=O)(=O)OC)cc1,4.7603,17366.01
+1237,CHEMBL1173699,CHEMBL1173699,Stilbenoidler & Kurkuminoidler,COc1ccc(OC)c(/C=C/c2ccc(N)cc2)c1,4.7561,17534.77
+1238,CHEMBL594854,CHEMBL594854,Kalkon Türevleri,COc1ccccc1/C=C/C(=O)c1ccccc1O,4.7559,17542.84
+1239,CHEMBL1173700,CHEMBL1173700,Stilbenoidler & Kurkuminoidler,COc1cccc(/C=C/c2ccc(N)cc2)c1OC,4.7538,17627.88
+1240,CHEMBL461382,CHEMBL461382,Kumarin Yapıları,Cc1ccc2oc(=O)cc(N3CCN(C(=O)c4ccccc4)CC3)c2c1,4.7532,17652.25
+1241,CHEMBL3617590,CHEMBL3617590,Doğal Ürünler (Natural Products),CC[C@H](C)[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@@H]1C[C@]2(C/C=C(\C)CC/C=C(\C)CCC=C(C)C)c3ccccc3N[C@H]2N1C(=O)[C@@H](N)CCCCN)C(=O)N[C@@H](CCC(=O)O)C(=O)O,4.7522,17692.94
+1242,CHEMBL4099909,CHEMBL4099909,Kumarin Yapıları,O=c1ccc2ccc(-c3ccccn3)cc2o1,4.751,17741.89
+1243,CHEMBL3765316,CHEMBL3765316,Kumarin Yapıları,CCCCCCCCCCCCOc1ccc2c(C(F)(F)F)cc(=O)oc2c1C,4.7504,17766.42
+1244,CHEMBL3763409,CHEMBL3763409,Kumarin Yapıları,CCCCCCCCCCCCCCCCOc1ccc2c(C(F)(F)F)cc(=O)oc2c1C,4.7504,17766.42
+1245,CHEMBL265533,CHEMBL265533,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)c(F)c1,4.749,17823.79
+1246,CHEMBL23063,CHEMBL23063,Stilbenoidler & Kurkuminoidler,CN(C)CCOc1ccc(C2=C(c3ccccc3)CCCc3ccccc32)cc1,4.7485,17844.32
+1247,CHEMBL4782189,CHEMBL4782189,Kalkon Türevleri,COc1c(/C=C/C(=O)c2ccccc2)cc(OC)c2occc12,4.747,17906.06
+1248,CHEMBL4460808,CHEMBL4460808,Kalkon Türevleri,COc1cc(O)c(C(=O)/C=C/c2ccccc2)cc1Br,4.7449,17992.85
+1249,CHEMBL486809,PIPERADUNCIN C,Kalkon Türevleri,COc1cc(O)c(C(=O)CCc2ccccc2)c(O)c1Cc1c(OC)cc(O)c(C(=O)CCc2ccccc2)c1O,4.7429,18075.9
+1250,CHEMBL2023870,CHEMBL2023870,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(I)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Li+].[Li+],4.7423,18100.89
+1251,CHEMBL2023869,CHEMBL2023869,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(I)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[Na+].[Na+],4.7423,18100.89
+1252,CHEMBL2023868,CHEMBL2023868,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(I)c(OC)c(OC)c2)cc1OP(=O)([O-])[O-].[K+].[K+],4.7423,18100.89
+1253,CHEMBL464942,CHEMBL464942,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(O)c(OC)c(OC)c2)cc1N,4.7415,18134.27
+1254,CHEMBL465002,CHEMBL465002,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(O)c(OC)c(OC)c2)cc1N.Cl,4.7415,18134.27
+1255,CHEMBL195691,CHEMBL195691,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(/C=C\c2cc(OC)c(OC)c(OC)c2)cc1OCCOS(C)(=O)=O,4.7381,18276.79
+1256,CHEMBL274381,CHEMBL274381,Stilbenoidler & Kurkuminoidler,Cc1ccc2c(c1)C=Cc1cc(C(C)C(=O)O)ccc1O2,4.7373,18310.49
+1257,CHEMBL1761767,CHEMBL1761767,Kumarin Yapıları,COc1cc(OC)c2cc(-c3ccsc3)c(=O)oc2c1,4.7351,18403.48
+1258,CHEMBL1170663,CHEMBL1170663,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(N)cc2)c(OC)c(OC)c1,4.7337,18462.9
+1259,CHEMBL39437,CHEMBL39437,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCC[Se](=O)(=O)c1ccccc1,4.7329,18496.94
+1260,CHEMBL437355,CHEMBL437355,Kumarin Yapıları,CCCCCNc1c(Cc2ccccc2C)c(=O)oc2cc(OC)ccc12,4.7328,18501.2
+1261,CHEMBL142580,CHEMBL142580,Sülfonatlı & Sülfatlı Küçük Moleküller,O=S(=O)(OC(=C(c1ccccc1)c1ccccc1)c1ccccc1)C(F)(F)F,4.7304,18603.73
+1262,CHEMBL3426677,CHEMBL3426677,Kumarin Yapıları,COc1cc2cc(C)ccc2c2oc(=O)ccc12,4.7267,18762.9
+1263,CHEMBL74189,CHEMBL74189,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(SC)cc2)cc(OC)c1OC,4.7265,18771.54
+1264,CHEMBL32530,CHEMBL32530,Stilbenoidler & Kurkuminoidler,C[N+](C)(CCCCCC[N+](C)(C)CCCN1C(=O)c2ccccc2/C1=C\c1ccccc1)CCCN1C(=O)c2ccccc2/C1=C\c1ccccc1,4.724,18879.91
+1265,CHEMBL1172973,CHEMBL1172973,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(CN)cc2)cc(OC)c1,4.7216,18984.54
+1266,CHEMBL418153,CHEMBL418153,Stilbenoidler & Kurkuminoidler,CCC(=C(c1ccccc1)c1ccccc1)c1ccccc1,4.7211,19006.41
+1267,CHEMBL515074,CHEMBL515074,Stilbenoidler & Kurkuminoidler,CC(C)OP(=O)(NCCCC(=O)Nc1ccc(/C=C/c2ccccc2)cc1)OC(C)C,4.7197,19067.77
+1268,CHEMBL75796,CHEMBL75796,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccc(C(=O)O)cc1F,4.7197,19067.77
+1269,CHEMBL3335256,CHEMBL3335256,Kalkon Türevleri,CCN(CC)Cc1c(OC)cc(OC)c(C(=O)/C=C/c2ccccc2)c1O,4.7168,19195.53
+1270,CHEMBL440841,CHEMBL440841,Stilbenoidler & Kurkuminoidler,CC/C(=C(/c1ccccc1)c1ccc(OC(C)=O)c(OC(C)=O)c1)c1ccccc1,4.7125,19386.53
+1271,CHEMBL1259,METOCURINE,İzoşinolin Alkaloidleri,COc1ccc2cc1Oc1cc3c(cc1OC)CC[N+](C)(C)[C@H]3Cc1ccc(cc1)Oc1c(OC)c(OC)cc3c1[C@@H](C2)[N+](C)(C)CC3,4.711,19453.6
+1272,CHEMBL5182114,CHEMBL5182114,Stilbenoidler & Kurkuminoidler,C[N+]12CCC(CC1)C(Oc1ccc(/C=C/c3ccccc3)cc1)C2.[I-],4.7102,19489.47
+1273,CHEMBL472637,CHEMBL472637,Stilbenoidler & Kurkuminoidler,Oc1ccc(/C=C/c2ccccc2)c(O)c1,4.7089,19547.9
+1274,CHEMBL3128265,CHEMBL3128265,Kumarin Yapıları,Cc1ccc(OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)c(C(=O)c2cccc(Br)c2)c1,4.7018,19870.1
+1275,CHEMBL174756,CHEMBL174756,Sülfonatlı & Sülfatlı Küçük Moleküller,COS(=O)(=O)c1ccc(C(C)=C(c2ccccc2)c2ccccc2)cc1,4.7003,19938.85
+1276,CHEMBL2071352,CHEMBL2071352,Stilbenoidler & Kurkuminoidler,COc1cc(OC)c(/C=C/c2ccc(SC)cc2)c(OC)c1,4.6988,20007.83
+1277,CHEMBL486682,CHEMBL486682,Kumarin Yapıları,COc1cc2oc(=O)cc(-c3cnc(OCc4ccccc4)nc3OCc3ccccc3)c2c(OC)c1OC,4.6979,20049.34
+1278,CHEMBL279364,CHEMBL279364,Sülfonatlı & Sülfatlı Küçük Moleküller,C=CC(C)(C)c1[nH]c2ccccc2c1C1=C(OS(=O)(=O)C(F)(F)F)C(=O)C(c2c[nH]c3c(CC=C(C)C)cccc23)=C(OS(=O)(=O)C(F)(F)F)C1=O,4.6957,20151.16
+1279,CHEMBL4789663,CHEMBL4789663,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccc(C#N)c(O)c2)cc(OC)c1OC,4.6956,20155.8
+1280,CHEMBL177719,CHEMBL177719,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCC(=C(c1ccccc1)c1ccccc1)c1ccc(S(=O)(=O)OC)cc1,4.6935,20253.5
+1281,CHEMBL2023878,CHEMBL2023878,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(I)c(OC)c(I)c2)cc1OP(=O)([O-])[O-].[Li+].[Li+],4.6934,20258.16
+1282,CHEMBL2023877,CHEMBL2023877,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(I)c(OC)c(I)c2)cc1OP(=O)([O-])[O-].[Na+].[Na+],4.6934,20258.16
+1283,CHEMBL2023876,CHEMBL2023876,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(I)c(OC)c(I)c2)cc1OP(=O)([O-])[O-].[K+].[K+],4.6934,20258.16
+1284,CHEMBL5182514,CHEMBL5182514,Stilbenoidler & Kurkuminoidler,C[N+]1(C)CCCC(Oc2ccc(/C=C/c3ccccc3)cc2)C1.[I-],4.6933,20262.83
+1285,CHEMBL5396437,CHEMBL5396437,Kumarin Yapıları,COc1cccc(Cc2c(O)c3ccccc3oc2=O)c1,4.6911,20365.73
+1286,CHEMBL3039521,VINTAFOLIDE,İzoşinolin Alkaloidleri,CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)NNC(=O)OCCSSC[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(=O)O)NC(=O)CC[C@H](NC(=O)c5ccc(NCc6cnc7[nH]c(N)nc(=O)c7n6)cc5)C(=O)O)C(=O)O)[C@H](O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,4.6888,20473.87
+1287,CHEMBL283290,CHEMBL283290,Stilbenoidler & Kurkuminoidler,O=C1C(c2ccccc2)=C(c2ccccc2)C(=O)C1c1ccccc1,4.685,20653.8
+1288,CHEMBL47735,CHEMBL47735,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccccc1NC(=O)OCc1ccc(OC(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,4.6837,20715.72
+1289,CHEMBL3109304,CHEMBL3109304,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(OC)c(OC)c2)c(C/C=C(\C)CCC=C(C)C)c(OC)c1,4.6808,20854.51
+1290,CHEMBL217336,CHEMBL217336,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C\c2cc(OC)c(OC)cc2N)cc1,4.6796,20912.21
+1291,CHEMBL268501,PROQUAZONE,Doğal Ürünler (Natural Products),Cc1ccc2c(-c3ccccc3)nc(=O)n(C(C)C)c2c1,4.6792,20931.48
+1292,CHEMBL1276144,CHEMBL1276144,Doğal Ürünler (Natural Products),COC(=O)NOc1cc2c(c3ccccc13)[C@H](CCl)CN2C(=O)c1cc2cc(NC(=O)c3cc4ccccc4[nH]3)ccc2[nH]1,4.6769,21042.63
+1293,CHEMBL1173066,CHEMBL1173066,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C/c2ccc(CN)cc2)cc(OC)c1OC,4.6744,21164.11
+1294,CHEMBL3359857,CHEMBL3359857,Kumarin Yapıları,COc1cc(-c2cc3cccc(OC)c3oc2=O)cc(OC)c1OC,4.6741,21178.73
+1295,CHEMBL10035,CHEMBL10035,Stilbenoidler & Kurkuminoidler,CC(C)(C)c1ccc(C2=Cc3ccccc3C3=NCCCN23)cc1,4.6684,21458.53
+1296,CHEMBL174820,CHEMBL174820,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCCN(CCCOS(C)(=O)=O)c1ccccc1,4.6598,21887.69
+1297,CHEMBL3220511,CHEMBL3220511,Kumarin Yapıları,COc1ccc(C(=O)Nc2cc3ccccc3oc2=O)cc1OC,4.6567,22044.49
+1298,CHEMBL1744474,CHEMBL1744474,Stilbenoidler & Kurkuminoidler,COC(=O)[C@H](Cc1c[nH]c2ccccc12)NOP(=O)(ON[C@@H](Cc1c[nH]c2ccccc12)C(=O)OC)Oc1cc(/C=C\c2cc(F)c(OC)c(OC)c2)ccc1OC,4.6547,22146.24
+1299,CHEMBL2071348,CHEMBL2071348,Stilbenoidler & Kurkuminoidler,COc1ccc(OC)c(/C=C/c2ccc(SC)cc2)c1,4.6538,22192.18
+1300,CHEMBL349933,CHEMBL349933,Sülfonatlı & Sülfatlı Küçük Moleküller,CN(C)S(=O)(=O)N1N=C(OS(C)(=O)=O)CC1c1ccccc1,4.6522,22274.09
+1301,CHEMBL1173001,CHEMBL1173001,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(C#N)cc2)cc1OC,4.6405,22882.32
+1302,CHEMBL164605,CHEMBL164605,Sülfonatlı & Sülfatlı Küçük Moleküller,CC(C)NS(=O)(=O)N1N=C(OS(C)(=O)=O)CC1c1ccccc1,4.6348,23184.62
+1303,CHEMBL5191958,CHEMBL5191958,Stilbenoidler & Kurkuminoidler,C[N+](C)(C)CCOc1ccc(/C=C/c2ccccc2)cc1.[I-],4.6345,23200.64
+1304,CHEMBL1971302,CHEMBL1971302,Kumarin Yapıları,COc1ccc(-c2cc3cc(Cl)cc(Cl)c3oc2=O)cc1OC,4.629,23496.33
+1305,CHEMBL4754699,CHEMBL4754699,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccccc2C=O)cc(OC)c1OC,4.6245,23741.05
+1306,CHEMBL686,MEFENAMIC ACID,Doğal Ürünler (Natural Products),Cc1cccc(Nc2ccccc2C(=O)O)c1C,4.6233,23806.74
+1307,CHEMBL418151,CHEMBL418151,Stilbenoidler & Kurkuminoidler,c1ccc(CCc2ccc(C3=C(Cc4ccccc4)c4ccccc4C4=NCCCN43)cc2)cc1,4.6205,23960.73
+1308,CHEMBL175028,CHEMBL175028,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCCCCCCCC(=C(c1ccccc1)c1ccccc1)c1ccc(S(=O)(=O)OC)cc1,4.6185,24071.33
+1309,CHEMBL175686,CHEMBL175686,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCC(=C(c1ccccc1)c1ccccc1)c1ccc(S(=O)(=O)OC)cc1,4.6185,24071.33
+1310,CHEMBL176382,CHEMBL176382,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCCCCCCC(=C(c1ccccc1)c1ccccc1)c1ccc(S(=O)(=O)OC)cc1,4.6185,24071.33
+1311,CHEMBL32147,2'-HYDROXYCHALCONE,Kalkon Türevleri,O=C(/C=C/c1ccccc1)c1ccccc1O,4.6177,24115.71
+1312,CHEMBL308171,CHEMBL308171,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1F,4.6167,24171.3
+1313,CHEMBL4552685,CHEMBL4552685,Kumarin Yapıları,CCOc1cccc2cc(-c3ccc(OC)c(OC)c3)c(=O)oc12,4.6151,24260.51
+1314,CHEMBL3577211,CHEMBL3577211,Doğal Ürünler (Natural Products),CC(C)[C@H]1NC(=O)[C@@H]2CCCN2C(=O)[C@H]([C@H](C)Cc2ccccc2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](C(C)C)N(C)C(=O)[C@@H](C(C)C)OC(=O)[C@@H]2CCCN2C(=O)[C@H](C)OC(=O)[C@@H]1C,4.6099,24552.74
+1315,CHEMBL6,INDOMETHACIN,Doğal Ürünler (Natural Products),COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1,4.6097,24564.05
+1316,CHEMBL273019,BERGENIN,İzoşinolin Alkaloidleri,COc1c(O)cc2c(c1O)[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1OC2=O,4.6089,24609.34
+1317,CHEMBL1761759,CHEMBL1761759,Kumarin Yapıları,O=c1oc2ccccc2cc1-c1c[nH]c2ccccc12,4.6072,24705.86
+1318,CHEMBL3132927,CHEMBL3132927,Stilbenoidler & Kurkuminoidler,COc1ccc(OC)c(/C=C/c2ccc(OC)c(OC)c2)c1,4.6059,24779.93
+1319,CHEMBL24171,BERGAPTEN,İzoşinolin Alkaloidleri,COc1c2ccoc2cc2oc(=O)ccc12,4.6033,24928.72
+1320,CHEMBL268462,CHEMBL268462,Stilbenoidler & Kurkuminoidler,C1=C(c2ccc(CCc3ccccc3)cc2)N2CCCN=C2c2ccccc21,4.6024,24980.44
+1321,CHEMBL2071351,CHEMBL2071351,Stilbenoidler & Kurkuminoidler,COc1cc(OC)c(OC)cc1/C=C/c1ccc(SC)cc1,4.6011,25055.32
+1322,CHEMBL3989418,VINLEUCINOL,İzoşinolin Alkaloidleri,CCOC(=O)[C@@H](NC(=O)[C@@]1(O)[C@H](O)[C@]2(CC)C=CCN3CC[C@@]4(c5cc([C@@]6(C(=O)OC)C[C@H]7CN(CCc8c6[nH]c6ccccc86)C[C@](O)(CC)C7)c(OC)cc5N(C)[C@@H]14)[C@@H]32)[C@@H](C)CC,4.5991,25170.97
+1323,CHEMBL9781,CHEMBL9781,Stilbenoidler & Kurkuminoidler,C1=C(c2ccc(-c3ccccc3)cc2)N2CCCN=C2c2ccccc21,4.5923,25568.19
+1324,CHEMBL4288118,CHEMBL4288118,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCCC[P+](c2ccccc2)(c2ccccc2)c2ccccc2)cc1)\c1ccccc1.[I-],4.59,25703.96
+1325,CHEMBL278975,CHEMBL278975,Sülfonatlı & Sülfatlı Küçük Moleküller,C=CC(C)(C)c1[nH]c2ccccc2c1C1=C(OS(=O)(=O)C(F)(F)F)C(=O)C(c2c[nH]c3c(CC=C(C)C)cccc23)=C(N)C1=O,4.5892,25751.35
+1326,CHEMBL3220512,CHEMBL3220512,Kumarin Yapıları,COc1cc(C(=O)Nc2cc3ccccc3oc2=O)cc(OC)c1OC,4.587,25882.13
+1327,CHEMBL139,DICLOFENAC,Doğal Ürünler (Natural Products),O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl,4.583,26121.61
+1328,CHEMBL551213,CHEMBL551213,Stilbenoidler & Kurkuminoidler,O=C(CNC(=O)c1ccccc1)OCc1ccc(/C=C/c2ccc(O)c(O)c2)cc1,4.5768,26497.2
+1329,CHEMBL3765632,CHEMBL3765632,Kumarin Yapıları,CCCCCCCCOc1ccc2c(C)cc(=O)oc2c1C,4.5756,26570.52
+1330,CHEMBL96818,CHEMBL96818,Sülfonatlı & Sülfatlı Küçük Moleküller,CCCCOP(=O)(CC(CCc1ccccc1)OS(C)(=O)=O)OCCCC,4.5751,26601.12
+1331,CHEMBL339427,TUBOCURARINE,İzoşinolin Alkaloidleri,COc1cc2c3cc1Oc1cc(ccc1O)C[C@@H]1c4c(cc(OC)c(O)c4Oc4ccc(cc4)C[C@@H]3N(C)CC2)CC[N+]1(C)C,4.5737,26687.02
+1332,CHEMBL1743221,CHEMBL1743221,Stilbenoidler & Kurkuminoidler,c1ccc([C@H]2O[C@@H]2c2ccccc2)cc1,4.5673,27083.2
+1333,CHEMBL63323,NIFLUMIC ACID,Doğal Ürünler (Natural Products),O=C(O)c1cccnc1Nc1cccc(C(F)(F)F)c1,4.5661,27158.14
+1334,CHEMBL3132929,CHEMBL3132929,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(OC)c(OC)c2OC)cc1OC,4.5647,27245.83
+1335,CHEMBL119632,CHEMBL119632,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1cc2c(cc1OCCCOS(C)(=O)=O)N=C[C@@H]1CCCN1C2=O,4.56,27542.29
+1336,CHEMBL490990,CHEMBL490990,Kumarin Yapıları,COc1cc2oc(=O)cc(-c3cnc4ccccc4c3)c2c(OC)c1OC,4.5597,27561.32
+1337,CHEMBL3132931,CHEMBL3132931,Stilbenoidler & Kurkuminoidler,COc1cc(OC)c(/C=C/c2ccc(OC)c(OC)c2)c(OC)c1,4.5578,27682.16
+1338,CHEMBL3360730,CHEMBL3360730,Kumarin Yapıları,Cc1ccc2oc(=O)c(-c3ccccc3[N+](=O)[O-])cc2c1,4.5541,27919.01
+1339,CHEMBL346331,NORMETHADONE,İzoşinolin Alkaloidleri,CCC(=O)C(CCN(C)C)(c1ccccc1)c1ccccc1,4.5535,27957.61
+1340,CHEMBL488687,CHEMBL488687,Kumarin Yapıları,COc1cc(=O)oc2ccc(CN3CCN(C(=O)c4ccccc4)CC3)cc12,4.5503,28164.37
+1341,CHEMBL276026,CHEMBL276026,Stilbenoidler & Kurkuminoidler,C[Si](C)(C)c1ccc(C2=C(Cc3ccccc3)c3ccccc3C3=NCCCN32)cc1,4.5422,28694.59
+1342,CHEMBL486838,CHEMBL486838,Kumarin Yapıları,COc1cc(=O)oc2ccc(CN3CCN(c4ccccc4)CC3)cc12,4.5408,28787.24
+1343,CHEMBL1766828,CHEMBL1766828,Kumarin Yapıları,Nc1ncnc2c1nc(SCc1cc3ccccc3oc1=O)n2[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O,4.5388,28920.11
+1344,CHEMBL34648,CHEMBL34648,Stilbenoidler & Kurkuminoidler,Oc1ccc(C(=C(Cl)c2ccccc2)c2ccc(O)cc2)cc1,4.5353,29154.12
+1345,CHEMBL349531,CHEMBL349531,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc1,4.5272,29702.98
+1346,CHEMBL12842,CHEMBL12842,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,4.5272,29702.98
+1347,CHEMBL3132930,CHEMBL3132930,Stilbenoidler & Kurkuminoidler,COc1cc(OC)c(OC)cc1/C=C/c1ccc(OC)c(OC)c1,4.5261,29778.31
+1348,CHEMBL4284717,CHEMBL4284717,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCCCC[P+](c2ccccc2)(c2ccccc2)c2ccccc2)cc1)\c1ccccc1.[I-],4.5257,29805.75
+1349,CHEMBL4583546,CHEMBL4583546,Kalkon Türevleri,COc1cc(O)c(C(=O)/C=C/c2ccccc2)cc1I,4.5239,29929.54
+1350,CHEMBL4779434,CHEMBL4779434,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccccc2C(C)=O)cc(OC)c1OC,4.5236,29950.22
+1351,CHEMBL5433796,CHEMBL5433796,Kumarin Yapıları,CSc1ccc(Cc2c(O)c3ccccc3oc2=O)cc1,4.5234,29964.01
+1352,CHEMBL306447,CHEMBL306447,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1cc(C(N)=O)c([N+](=O)[O-])cc1[N+](=O)[O-],4.5219,30067.69
+1353,CHEMBL294199,CAPSAICIN,Doğal Ürünler (Natural Products),COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,4.5201,30192.56
+1354,CHEMBL231694,CHEMBL231694,Stilbenoidler & Kurkuminoidler,O=C(Nc1ccccc1)c1ccc(/C=C/c2ccc(O)c(O)c2)cc1,4.517,30408.85
+1355,CHEMBL3360733,CHEMBL3360733,Kumarin Yapıları,Cc1ccc2oc(=O)c(-c3ccccc3N)cc2c1,4.5133,30669.03
+1356,CHEMBL3359861,CHEMBL3359861,Kumarin Yapıları,COc1ccccc1-c1cc2cc(Cl)ccc2oc1=O,4.5115,30796.4
+1357,CHEMBL284384,CHEMBL284384,Stilbenoidler & Kurkuminoidler,O=c1c(C(c2ccc(/C=C/c3ccccc3)cc2)c2c(O)oc3ccccc3c2=O)c(O)oc2ccccc12,4.5102,30888.73
+1358,CHEMBL509,MECLOFENAMIC ACID,Doğal Ürünler (Natural Products),Cc1ccc(Cl)c(Nc2ccccc2C(=O)O)c1Cl,4.503,31405.09
+1359,CHEMBL1200515,DESERPIDINE,İzoşinolin Alkaloidleri,COC(=O)[C@H]1[C@H]2C[C@@H]3c4[nH]c5ccccc5c4CCN3C[C@H]2C[C@@H](OC(=O)c2cc(OC)c(OC)c(OC)c2)[C@@H]1OC,4.5002,31608.22
+1360,CHEMBL3335255,CHEMBL3335255,Kalkon Türevleri,COc1cc(OC)c(C(=O)/C=C/c2ccccc2)c(O)c1CN(C)C,4.4947,32011.06
+1361,CHEMBL276874,CHEMBL276874,Stilbenoidler & Kurkuminoidler,Clc1ccc(C2=Cc3ccccc3C3=NCCCN23)cc1,4.4877,32531.19
+1362,CHEMBL2425536,CHEMBL2425536,Kumarin Yapıları,Nc1c(C(c2ccc(Cl)cc2)c2c(N)c3ccccc3oc2=O)c(=O)oc2ccccc12,4.4861,32651.26
+1363,CHEMBL3128264,CHEMBL3128264,Kumarin Yapıları,Cc1ccc(OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)c(C(=O)c2ccc(Cl)cc2)c1,4.4822,32945.8
+1364,CHEMBL3128267,CHEMBL3128267,Kumarin Yapıları,Cc1ccc(C(=O)c2cc(C)ccc2OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)cc1,4.4722,33713.2
+1365,CHEMBL108759,CHEMBL108759,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1cc(NS(C)(=O)=O)ccc1Nc1c2ccccc2nc2c(C(=O)NCCCCCCOS(C)(=O)=O)cccc12,4.472,33728.73
+1366,CHEMBL14773,CHEMBL14773,Stilbenoidler & Kurkuminoidler,C/C(=C\c1ccccc1)c1ccccc1,4.469,33962.53
+1367,CHEMBL14933,CHEMBL14933,Stilbenoidler & Kurkuminoidler,C/C(=C/c1ccccc1)c1ccccc1,4.469,33962.53
+1368,CHEMBL1275979,CHEMBL1275979,Stilbenoidler & Kurkuminoidler,CNc1ccc(/C=C/c2cccc(OC)c2)cc1,4.4664,34166.46
+1369,CHEMBL673,PARGYLINE,Doğal Ürünler (Natural Products),C#CCN(C)Cc1ccccc1,4.4623,34490.54
+1370,CHEMBL113028,CHEMBL113028,Stilbenoidler & Kurkuminoidler,C(=C/c1ccccc1)\c1ccccc1,4.46,34673.69
+1371,CHEMBL393702,"(Z)-1,2-DIPHENYLETHENE",Stilbenoidler & Kurkuminoidler,C(=C\c1ccccc1)\c1ccccc1,4.46,34673.69
+1372,CHEMBL3124974,CHEMBL3124974,Kumarin Yapıları,Cc1ccc(OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)c(C(=O)c2ccc(F)cc2)c1,4.4516,35350.86
+1373,CHEMBL4290427,CHEMBL4290427,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCCCCCCCCC[P+](c2ccccc2)(c2ccccc2)c2ccccc2)cc1)\c1ccccc1.[I-],4.4507,35424.2
+1374,CHEMBL4291927,CHEMBL4291927,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCCCCCCC[P+](c2ccccc2)(c2ccccc2)c2ccccc2)cc1)\c1ccccc1.[I-],4.4507,35424.2
+1375,CHEMBL4288506,CHEMBL4288506,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCCCCC[P+](c2ccccc2)(c2ccccc2)c2ccccc2)cc1)\c1ccccc1.[I-],4.4507,35424.2
+1376,CHEMBL4280206,CHEMBL4280206,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCCCCCCCCCC[P+](c2ccccc2)(c2ccccc2)c2ccccc2)cc1)\c1ccccc1.[I-],4.4507,35424.2
+1377,CHEMBL4277852,CHEMBL4277852,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCCCCCC[P+](c2ccccc2)(c2ccccc2)c2ccccc2)cc1)\c1ccccc1.[I-],4.4507,35424.2
+1378,CHEMBL4281312,CHEMBL4281312,Stilbenoidler & Kurkuminoidler,C(=C/c1ccc(OCCCCCCCC[P+](c2ccccc2)(c2ccccc2)c2ccccc2)cc1)\c1ccccc1.[I-],4.4507,35424.2
+1379,CHEMBL4583314,CHEMBL4583314,Kalkon Türevleri,COc1ccc(C(=O)/C=C/c2ccccc2)c(O)c1I,4.4479,35653.32
+1380,CHEMBL487236,CHEMBL487236,Kumarin Yapıları,COc1c2ccc(=O)oc2cc2occ(C)c12,4.4462,35793.16
+1381,CHEMBL1172937,CHEMBL1172937,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(N)cc2)cc1OC,4.4458,35826.14
+1382,CHEMBL208915,CHEMBL208915,Kumarin Yapıları,COc1cc2oc(=O)cc(C)c2c2oc3ccccc3c12,4.4432,36041.26
+1383,CHEMBL2237546,CHEMBL2237546,Kumarin Yapıları,Nc1nc(-c2ccccc2Cl)cc(-c2cc3ccccc3oc2=O)n1,4.4431,36049.56
+1384,CHEMBL1173003,CHEMBL1173003,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc(F)cc2)cc1OC,4.4382,36458.6
+1385,CHEMBL282006,CHEMBL282006,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCOS(C)(=O)=O)c1ccccc1,4.4312,37051.01
+1386,CHEMBL1276146,CHEMBL1276146,Doğal Ürünler (Natural Products),NC(=O)NOc1cc2c(c3ccccc13)[C@H](CCl)CN2C(=O)c1cc2cc(NC(=O)c3cc4ccccc4[nH]3)ccc2[nH]1,4.4304,37119.32
+1387,CHEMBL419229,CHEMBL419229,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1cc2c(cc1OCCOS(C)(=O)=O)N=C[C@@H]1CCCN1C2=O,4.4244,37635.7
+1388,CHEMBL4206988,CHEMBL4206988,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccc([N+](=O)[O-])cc2)cc1OC,4.4228,37774.61
+1389,CHEMBL1377384,CHEMBL1377384,Kumarin Yapıları,COc1cccc2cc(-c3nc4ccc(C)cc4[nH]3)c(=O)oc12,4.4196,38053.97
+1390,CHEMBL2297733,CHEMBL2297733,Kumarin Yapıları,O=C(c1ccc(-c2cc3ccccc3oc2=O)nc1)c1ccccc1O,4.419,38106.58
+1391,CHEMBL5276536,CHEMBL5276536,Flavonoidler & Polifenoller,COc1cc2c(cc1O)OC(c1ccccc1)CC2=O,4.418,38194.43
+1392,CHEMBL4790004,CHEMBL4790004,Stilbenoidler & Kurkuminoidler,COc1cc(/C=C\c2ccccc2[N+](=O)[O-])cc(OC)c1OC,4.416,38370.72
+1393,CHEMBL1761766,CHEMBL1761766,Kumarin Yapıları,COc1cc(OC)c2cc(-c3cccs3)c(=O)oc2c1,4.4141,38538.96
+1394,CHEMBL770,TOLAZOLINE,Doğal Ürünler (Natural Products),c1ccc(CC2=NCCN2)cc1,4.4119,38734.68
+1395,CHEMBL3132928,CHEMBL3132928,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2c(OC)cccc2OC)cc1OC,4.4083,39057.1
+1396,CHEMBL486,4'-HYDROXYTAMOXIFEN,Stilbenoidler & Kurkuminoidler,CC/C(=C(\c1ccccc1)c1ccc(OCCN(C)C)cc1)c1cccc(O)c1,4.4072,39156.15
+1397,CHEMBL274224,CHEMBL274224,Stilbenoidler & Kurkuminoidler,CC/C1=C(\c2ccccc2)c2ccc(OCCN(C)C)cc2SCc2ccccc21,4.4011,39710.01
+1398,CHEMBL32353,CHEMBL32353,Kalkon Türevleri,COc1cc(C(=O)/C=C/c2ccccc2)cc(OC)c1OC,4.3875,40973.21
+1399,CHEMBL3128261,CHEMBL3128261,Kumarin Yapıları,Cc1ccc(OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)c(C(=O)c2ccccc2Br)c1,4.3744,42227.95
+1400,CHEMBL90617,CHEMBL90617,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OCCN(CCCl)c1ccc(C(=O)N[C@@H](CCCC(=O)O)C(=O)O)cc1,4.3717,42491.3
+1401,CHEMBL3128269,CHEMBL3128269,Kumarin Yapıları,Cc1ccc(OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)c(C(=O)c2cccc(Cl)c2)c1,4.3705,42608.87
+1402,CHEMBL2071343,CHEMBL2071343,Stilbenoidler & Kurkuminoidler,COc1ccccc1/C=C/c1ccc(SC)cc1,4.3578,43873.27
+1403,CHEMBL3132925,CHEMBL3132925,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2cccc(OC)c2OC)cc1OC,4.3536,44299.62
+1404,CHEMBL10005,CHEMBL10005,Stilbenoidler & Kurkuminoidler,CC(C)(C)c1ccc(C2=Cc3ccc(N(Cc4ccccc4)Cc4ccccc4)cc3C3=NCCCN23)cc1,4.3465,45029.8
+1405,CHEMBL442697,CHEMBL442697,Stilbenoidler & Kurkuminoidler,Nc1cc[n+](Cc2ccc(/C=C/c3ccc(C[n+]4ccc(N)c5ccccc54)cc3)cc2)c2ccccc12,4.3215,47697.98
+1406,CHEMBL6361,CHEMBL6361,Stilbenoidler & Kurkuminoidler,Nc1cc[n+](Cc2ccc(/C=C\c3ccc(C[n+]4ccc(N)c5ccccc54)cc3)cc2)c2ccccc12,4.3215,47697.98
+1407,CHEMBL6730,CHEMBL6730,Stilbenoidler & Kurkuminoidler,CC/C(=C(\c1ccc(I)cc1)c1ccc(OCCN(C)C)cc1)c1ccccc1,4.3157,48339.26
+1408,CHEMBL3359872,CHEMBL3359872,Kumarin Yapıları,COc1ccccc1-c1cc2cc(Br)cc(OC)c2oc1=O,4.3149,48428.39
+1409,CHEMBL5434421,CHEMBL5434421,Kumarin Yapıları,COc1ccc(Cc2c(O)c3ccccc3oc2=O)cc1,4.3015,49945.92
+1410,CHEMBL508495,CHEMBL508495,Kalkon Türevleri,CO/C(=C\C(=O)c1c(OC)cc2c(c1OC)C=CC(C)(C)O2)c1ccccc1,4.2816,52287.76
+1411,CHEMBL286909,CHEMBL286909,Sülfonatlı & Sülfatlı Küçük Moleküller,COc1ccc(C2=C(OS(C)(=O)=O)c3cccn3-c3ccccc3S2)cc1,4.2726,53382.63
+1412,CHEMBL441599,CHEMBL441599,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccccc2C(=O)NC(Cc2ccccc2)C(=O)C(N)=O)cc1OC,4.2556,55513.68
+1413,CHEMBL389328,CHEMBL389328,Kalkon Türevleri,COc1ccc(/C=C/C(=O)c2ccccc2O)cc1OC,4.2519,55988.65
+1414,CHEMBL10371,CHEMBL10371,Stilbenoidler & Kurkuminoidler,C1=C(c2ccccc2)N2CCCN=C2c2ccccc21,4.2432,57121.55
+1415,CHEMBL5436380,CHEMBL5436380,Kumarin Yapıları,O=c1oc2ccccc2c(O)c1Cc1ccc(C(F)(F)F)cc1,4.2305,58816.61
+1416,CHEMBL1908377,PYRVINIUM PAMOATE,İzoşinolin Alkaloidleri,Cc1cc(/C=C/c2ccc3cc(N(C)C)ccc3[n+]2C)c(C)n1-c1ccccc1.Cc1cc(/C=C/c2ccc3cc(N(C)C)ccc3[n+]2C)c(C)n1-c1ccccc1.O=C([O-])c1cc2ccccc2c(Cc2c(O)c(C(=O)[O-])cc3ccccc23)c1O,4.2255,59497.68
+1417,CHEMBL3128268,CHEMBL3128268,Kumarin Yapıları,COc1ccc(C(=O)c2cc(C)ccc2OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)cc1,4.218,60534.09
+1418,CHEMBL3128263,CHEMBL3128263,Kumarin Yapıları,Cc1ccc(OCC(=O)NNC(=O)c2cc3ccccc3oc2=O)c(C(=O)c2ccccc2Cl)c1,4.214,61094.2
+1419,CHEMBL1079635,CHEMBL1079635,Kumarin Yapıları,COc1ccc(-c2cc(=O)oc3ccccc23)cc1OC,4.2117,61418.61
+1420,CHEMBL211765,CHEMBL211765,Kumarin Yapıları,Cc1cc(=O)oc2cc(OCCCN(C)C)c3c4ccccc4oc3c12,4.1946,63885.16
+1421,CHEMBL34048,CHEMBL34048,Sülfonatlı & Sülfatlı Küçük Moleküller,CS(=O)(=O)OC1=C(c2ccccc2)Sc2ccccc2-n2cccc21,4.1479,71137.73
+1422,CHEMBL4214584,CHEMBL4214584,Kumarin Yapıları,COc1ccc(-c2cc3cccc(OC)c3oc2=O)nn1,4.1202,75822.83
+1423,CHEMBL1085924,CHEMBL1085924,Kumarin Yapıları,Cc1cc2oc(=O)cc(CN=[N+]=[N-])c2cc1S(=O)(=O)Nc1ccccc1,4.1069,78180.78
+1424,CHEMBL3132924,CHEMBL3132924,Stilbenoidler & Kurkuminoidler,COc1ccccc1/C=C/c1ccc(OC)c(OC)c1,4.0598,87136.48
+1425,CHEMBL1201303,PYRVINIUM,İzoşinolin Alkaloidleri,Cc1cc(/C=C/c2ccc3cc(N(C)C)ccc3[n+]2C)c(C)n1-c1ccccc1,4.0596,87176.61
+1426,CHEMBL2105340,PYRVINIUM CHLORIDE,İzoşinolin Alkaloidleri,Cc1cc(/C=C/c2ccc3cc(N(C)C)ccc3[n+]2C)c(C)n1-c1ccccc1.[Cl-],4.027,93972.33
+1427,CHEMBL6596,CHEMBL6596,Stilbenoidler & Kurkuminoidler,CC/C(=C(\c1ccc(I)cc1)c1ccc(OCCCCCCCCCCN(C)C)cc1)c1ccccc1,4.004,99083.19
+1428,CHEMBL3359866,CHEMBL3359866,Kumarin Yapıları,COc1ccccc1-c1cc2cc(Cl)cc(Cl)c2oc1=O,3.9703,107077.94
+1429,CHEMBL450044,SERGLIFLOZIN ETABONATE,İzoşinolin Alkaloidleri,CCOC(=O)OC[C@H]1O[C@@H](Oc2ccccc2Cc2ccc(OC)cc2)[C@H](O)[C@@H](O)[C@@H]1O,3.9434,113920.01
+1430,CHEMBL1761768,CHEMBL1761768,Kumarin Yapıları,COc1cc(OC)c2cc(-c3c[nH]c4ccccc34)c(=O)oc2c1,3.9273,118222.46
+1431,CHEMBL327223,CHEMBL327223,Stilbenoidler & Kurkuminoidler,COc1ccc(/C=C/c2ccccc2)cc1OC,3.7524,176847.94
+1432,CHEMBL23588,FLUFENAMIC ACID,Doğal Ürünler (Natural Products),O=C(O)c1ccccc1Nc1cccc(C(F)(F)F)c1,3.6819,208017.56
+1433,CHEMBL12610,BENZYDAMINE,Doğal Ürünler (Natural Products),CN(C)CCCOc1nn(Cc2ccccc2)c2ccccc12,3.5915,256153.33
+1434,CHEMBL6966,VERAPAMIL,Doğal Ürünler (Natural Products),COc1ccc(CCN(C)CCCC(C#N)(c2ccc(OC)c(OC)c2)C(C)C)cc1OC,3.5551,278547.97
