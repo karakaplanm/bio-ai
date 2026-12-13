@@ -1,0 +1,13 @@
+Bileşik Adı,Tahmini pIC50,Tahmini IC50 (µM),SMILES
+Hesperetin,5.898,1.27,O=C1CC(c2ccc(O)c(OC)c2)Oc3cc(O)cc(O)c13
+Kaempferol,5.753,1.77,O=C1C(O)=C(c2ccc(O)cc2)OC3=CC(O)=CC(O)=C13
+Myricetin,5.714,1.93,O=C1C(O)=C(c2cc(O)c(O)c(O)c2)OC3=CC(O)=CC(O)=C13
+Quercetin,5.671,2.13,O=C1C(O)=C(c2ccc(O)c(O)c2)OC3=CC(O)=CC(O)=C13
+Luteolin,5.665,2.16,O=C1C=C(c2ccc(O)c(O)c2)OC3=CC(O)=CC(O)=C13
+Apigenin,5.659,2.19,O=C1C=C(c2ccc(O)cc2)OC3=CC(O)=CC(O)=C13
+Genistein,5.659,2.19,O=C1C=C(Oc2cc(O)cc(O)c12)c3ccc(O)cc3
+Epigallocatechin gallate,5.608,2.46,O=C(Oc1cc(O)cc(O)c1O)C2Cc3c(O)cc(O)cc3OC2c4cc(O)c(O)c(O)c4
+Fisetin,5.456,3.5,O=C1C(O)=C(c2ccc(O)c(O)c2)OC3=CC(O)=CC=C13
+Curcumin,5.398,4.0,O=C(\C=C\c1ccc(O)c(OC)c1)CC(=O)\C=C\c2ccc(O)c(OC)c2
+Resveratrol,5.147,7.13,Oc1ccc(/C=C/c2cc(O)cc(O)c2)cc1
+Baicalein,4.58,26.28,O=C1C=C(c2ccccc2)OC3=C1C(O)=C(O)C(O)=C3

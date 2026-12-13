@@ -1,0 +1,8 @@
+﻿pandas
+numpy
+scikit-learn
+joblib
+rdkit
+chembl_webresource_client
+xgboost
+lightgbm
