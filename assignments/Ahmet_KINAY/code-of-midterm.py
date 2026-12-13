@@ -7,10 +7,10 @@
 ================================================================================
 
 Bu ana çalıştırıcı betik (master script), tüm projeyi baştan sona otomatik yürütür:
-1. Veri seti doğrulaması ve yüklenmesi (COI mitokondriyal gen dizileri)
+1. Veri seti doğrulaması; yoksa NCBI GenBank'tan GERÇEK COI dizilerinin indirilmesi
 2. Keşifsel Veri Analizi (EDA) ve grafiklerin üretimi (GC%, k-mer spektrumu)
 3. Hizalamasız Moleküler Filogenetik Ağaç (UPGMA Dendrogramı) ve PCA Analizi
-4. Çoklu Yapay Zeka / Makine Öğrenmesi Modellerinin 5-Katlı Çapraz Doğrulaması
+4. Modellerin cins-gruplu 5-katlı çapraz doğrulaması (eğitimde görülmeyen cinslerle test)
 5. En başarılı modelin kaydedilmesi ve test kümesinde değerlendirilmesi
 6. Örnek DNA dizisi üzerinde otomatik taksonomik tahmin gösterimi
 """
@@ -28,7 +28,7 @@ SRC_DIR = os.path.join(BASE_DIR, "src")
 if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
-from generate_dataset import generate_dataset
+from download_real_data import build_dataset
 from features import SequenceFeatureExtractor, extract_features_df
 from eda import run_eda
 from phylogeny import plot_phylogenetic_dendrogram, plot_pca_phylogeny
@@ -56,8 +56,8 @@ def main():
     # ---------------------------------------------------------
     print("\n[ADIM 1/5] Veri seti kontrol ediliyor...")
     if not os.path.exists(csv_file) or not os.path.exists(fasta_file):
-        print("  -> Veri seti bulunamadı, yeniden üretiliyor...")
-        generate_dataset(n_samples_per_order=50, output_dir=data_dir)
+        print("  -> Veri seti bulunamadı, NCBI GenBank'tan indiriliyor (internet gerekir)...")
+        build_dataset(per_order=200, output_dir=data_dir)
     else:
         print(f"  [OK] Veri seti hazır: {csv_file}")
         print(f"  [OK] FASTA dosyası hazır: {fasta_file}")
@@ -97,7 +97,7 @@ def main():
     bundle = load_model()
     headers, seqs = parse_fasta(fasta_file)
     
-    test_idx = 155  # Hymenoptera example
+    test_idx = next(i for i, h in enumerate(headers) if '|Hymenoptera|' in h)
     sample_hdr = headers[test_idx]
     sample_seq = seqs[test_idx]
 

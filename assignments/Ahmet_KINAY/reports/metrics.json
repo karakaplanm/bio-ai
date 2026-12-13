@@ -1,6 +1,10 @@
 {
+  "data_source": "NCBI GenBank (real sequences, see data/insect_phylogeny_data.csv)",
   "best_model": "Support Vector Machine",
-  "n_samples": 300,
+  "selection_criterion": "genus-grouped 5-fold CV macro-F1 on training set",
+  "n_samples": 1200,
+  "n_species": 864,
+  "n_genera": 562,
   "n_features": 71,
   "classes": [
     "Coleoptera",
@@ -10,89 +14,122 @@
     "Lepidoptera",
     "Odonata"
   ],
+  "test_set": "20% of data, genera disjoint from training",
   "models_benchmark": {
     "Random Forest": {
-      "cv_f1_mean": 0.8554585401412027,
-      "cv_f1_std": 0.030145302517788065,
-      "test_accuracy": 0.8,
-      "test_precision": 0.8134324009324009,
-      "test_recall": 0.8000000000000002,
-      "test_f1": 0.7975263535365836
+      "cv_f1_mean": 0.8364659300686496,
+      "cv_f1_std": 0.031108484818575626,
+      "test_unseen_genera": {
+        "accuracy": 0.8375,
+        "precision": 0.8364326514049818,
+        "recall": 0.8374999999999999,
+        "f1": 0.8334988330105944
+      },
+      "test_random_split": {
+        "accuracy": 0.925,
+        "precision": 0.9261381797967164,
+        "recall": 0.9249999999999999,
+        "f1": 0.9247343726561286
+      }
     },
     "HistGradientBoosting": {
-      "cv_f1_mean": 0.804517187891801,
-      "cv_f1_std": 0.06882217294906096,
-      "test_accuracy": 0.85,
-      "test_precision": 0.8518939393939394,
-      "test_recall": 0.8500000000000001,
-      "test_f1": 0.8486772486772488
+      "cv_f1_mean": 0.8758085429079902,
+      "cv_f1_std": 0.027899280934558766,
+      "test_unseen_genera": {
+        "accuracy": 0.8666666666666667,
+        "precision": 0.870932335268022,
+        "recall": 0.8666666666666666,
+        "f1": 0.8611588272535985
+      },
+      "test_random_split": {
+        "accuracy": 0.9375,
+        "precision": 0.9380048959608324,
+        "recall": 0.9375,
+        "f1": 0.9374227842887292
+      }
     },
     "Support Vector Machine": {
-      "cv_f1_mean": 0.884083946669086,
-      "cv_f1_std": 0.028537836185360443,
-      "test_accuracy": 0.9,
-      "test_precision": 0.9154040404040406,
-      "test_recall": 0.9,
-      "test_f1": 0.8986786633845457
+      "cv_f1_mean": 0.9197719965126918,
+      "cv_f1_std": 0.0395933401987158,
+      "test_unseen_genera": {
+        "accuracy": 0.9125,
+        "precision": 0.9183298861947563,
+        "recall": 0.9125000000000001,
+        "f1": 0.9112770772745239
+      },
+      "test_random_split": {
+        "accuracy": 0.9625,
+        "precision": 0.9641567404046133,
+        "recall": 0.9624999999999999,
+        "f1": 0.9628343911260387
+      }
     },
     "Logistic Regression": {
-      "cv_f1_mean": 0.8729189836078382,
-      "cv_f1_std": 0.043383032291507,
-      "test_accuracy": 0.8833333333333333,
-      "test_precision": 0.907051282051282,
-      "test_recall": 0.8833333333333333,
-      "test_f1": 0.8830264891477707
+      "cv_f1_mean": 0.8403519550856722,
+      "cv_f1_std": 0.02767455552788631,
+      "test_unseen_genera": {
+        "accuracy": 0.8916666666666667,
+        "precision": 0.891312695367163,
+        "recall": 0.8916666666666667,
+        "f1": 0.8909003854897185
+      },
+      "test_random_split": {
+        "accuracy": 0.9041666666666667,
+        "precision": 0.9072934591227274,
+        "recall": 0.9041666666666665,
+        "f1": 0.9039489547619629
+      }
     }
   },
-  "best_model_per_class_report": {
+  "best_model_per_class_report_unseen_genera": {
     "Coleoptera": {
-      "precision": 1.0,
-      "recall": 0.8,
-      "f1-score": 0.8888888888888888,
-      "support": 10.0
+      "precision": 0.9032258064516129,
+      "recall": 0.7,
+      "f1-score": 0.7887323943661971,
+      "support": 40.0
     },
     "Diptera": {
       "precision": 1.0,
-      "recall": 0.7,
-      "f1-score": 0.8235294117647058,
-      "support": 10.0
+      "recall": 0.9,
+      "f1-score": 0.9473684210526315,
+      "support": 40.0
     },
     "Hemiptera": {
-      "precision": 0.8333333333333334,
-      "recall": 1.0,
-      "f1-score": 0.9090909090909091,
-      "support": 10.0
+      "precision": 0.7708333333333334,
+      "recall": 0.925,
+      "f1-score": 0.8409090909090909,
+      "support": 40.0
     },
     "Hymenoptera": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
-      "support": 10.0
+      "support": 40.0
     },
     "Lepidoptera": {
-      "precision": 0.75,
-      "recall": 0.9,
-      "f1-score": 0.8181818181818182,
-      "support": 10.0
-    },
-    "Odonata": {
       "precision": 0.9090909090909091,
       "recall": 1.0,
       "f1-score": 0.9523809523809523,
-      "support": 10.0
+      "support": 40.0
     },
-    "accuracy": 0.9,
+    "Odonata": {
+      "precision": 0.926829268292683,
+      "recall": 0.95,
+      "f1-score": 0.9382716049382716,
+      "support": 40.0
+    },
+    "accuracy": 0.9125,
     "macro avg": {
-      "precision": 0.9154040404040406,
-      "recall": 0.9,
-      "f1-score": 0.8986786633845457,
-      "support": 60.0
+      "precision": 0.9183298861947563,
+      "recall": 0.9125000000000001,
+      "f1-score": 0.9112770772745239,
+      "support": 240.0
     },
     "weighted avg": {
-      "precision": 0.9154040404040403,
-      "recall": 0.9,
-      "f1-score": 0.8986786633845457,
-      "support": 60.0
+      "precision": 0.9183298861947563,
+      "recall": 0.9125,
+      "f1-score": 0.911277077274524,
+      "support": 240.0
     }
   }
 }

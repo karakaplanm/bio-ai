@@ -8,7 +8,7 @@ Usage examples:
     python src/predict.py
 
     # 2. Predict for a custom raw sequence:
-    python src/predict.py --sequence "TCTACTAATCATAAAGATATTGGTACTTTATATTTTATTTTTGGAATTTGAGCGGGAATA..."
+    python src/predict.py --sequence "AACTTTATATTTTATTTTTGGAATTTGAGCAGG..."
 
     # 3. Predict from FASTA file:
     python src/predict.py --fasta data/insect_coi_sequences.fasta --index 5
@@ -147,8 +147,8 @@ def main():
         fasta_default = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "insect_coi_sequences.fasta")
         if os.path.exists(fasta_default):
             headers, seqs = parse_fasta(fasta_default)
-            # Pick sample #155 (Hymenoptera)
-            sample_idx = min(155, len(seqs) - 1)
+            # Pick the first Hymenoptera sequence in the dataset
+            sample_idx = next((i for i, h in enumerate(headers) if '|Hymenoptera|' in h), 0)
             header_info = headers[sample_idx]
             seq_to_test = seqs[sample_idx]
         else:
