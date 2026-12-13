@@ -29,7 +29,7 @@ def compute_order_centroids(X, y):
     return orders, np.array(centroids)
 
 
-def plot_phylogenetic_dendrogram(X, y, output_path=None, title="Molecular Phylogeny of Insect Orders (COI k-mer UPGMA Tree)"):
+def plot_phylogenetic_dendrogram(X, y, output_path=None, title="Phenetic Clustering of Insect Orders (COI k-mer UPGMA Tree)"):
     """
     Constructs a phylogenetic tree dendrogram based on order centroids using UPGMA (average linkage).
     """
@@ -53,7 +53,7 @@ def plot_phylogenetic_dendrogram(X, y, output_path=None, title="Molecular Phylog
     )
     
     plt.title(title, fontsize=14, fontweight='bold', pad=15)
-    plt.xlabel("Evolutionary Genetic Distance (k-mer divergence)", fontsize=11, labelpad=10)
+    plt.xlabel("k-mer profile distance (Euclidean, not an evolutionary tree)", fontsize=11, labelpad=10)
     plt.ylabel("Insect Taxonomic Order", fontsize=11, labelpad=10)
     plt.tight_layout()
 
@@ -111,7 +111,7 @@ def plot_pca_phylogeny(X, y, output_path=None):
     var1 = pca.explained_variance_ratio_[0] * 100
     var2 = pca.explained_variance_ratio_[1] * 100
 
-    plt.title("Evolutionary Sequence Divergence: PCA of Insect Orders (COI Gene)", fontsize=13, fontweight='bold', pad=15)
+    plt.title("PCA of COI k-mer profiles (real GenBank sequences)", fontsize=13, fontweight='bold', pad=15)
     plt.xlabel(f"Principal Component 1 ({var1:.1f}% explained variance)", fontsize=11)
     plt.ylabel(f"Principal Component 2 ({var2:.1f}% explained variance)", fontsize=11)
     plt.legend(title="Insect Order", bbox_to_anchor=(1.05, 1), loc='upper left', frameon=True)
