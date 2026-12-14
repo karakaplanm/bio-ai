@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DNA Sequence Analysis — GC Content and Hamming Similarity</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Hero -->
+    <header class="hero">
+      <div>
+        <div class="hero-top-row">
+          <span class="hero-badge">Artificial Intelligence in Biology • Midterm Assignment</span>
+          <span class="student-badge">Student: Sude Birsen SAMANCI • ID: 03200321030</span>
+        </div>
+        <h1>Random DNA Sequence Generation, GC Content, and Hamming Similarity Analysis</h1>
+        <p>
+          This interactive bioinformatics tool generates 10 random DNA sequences, computes the
+          nucleotide composition and <strong>GC / AT ratios</strong> of each sequence, and presents
+          pairwise <strong>Hamming distances (d<sub>H</sub>)</strong> and <strong>Hamming similarity scores (%)</strong>
+          through colorful charts and interactive tables.
+        </p>
+      </div>
+      <div class="dna-legend">
+        <span class="base-pill"><span class="base-dot" style="background: var(--base-a)"></span>A — Adenine</span>
+        <span class="base-pill"><span class="base-dot" style="background: var(--base-t)"></span>T — Thymine</span>
+        <span class="base-pill"><span class="base-dot" style="background: var(--base-g)"></span>G — Guanine</span>
+        <span class="base-pill"><span class="base-dot" style="background: var(--base-c)"></span>C — Cytosine</span>
+      </div>
+    </header>
+
+    <!-- Controls -->
+    <section class="controls" aria-label="Parameter Controls">
+      <div class="control-group">
+        <label for="seqLength">Sequence Length (bp)</label>
+        <input id="seqLength" type="number" min="10" max="200" step="5" value="50" />
+      </div>
+      <div class="control-group">
+        <label for="seedInput">Random Seed</label>
+        <input id="seedInput" type="number" value="2026" />
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" id="btnRandom" type="button">Generate New Random Sequences</button>
+        <button class="btn-secondary" id="btnApply" type="button">Recalculate with Seed</button>
+        <button class="btn-secondary" id="btnDefault" type="button">Default (Seed: 2026)</button>
+        <button class="btn-success" id="btnCsv" type="button">Download CSV</button>
+      </div>
+    </section>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid" id="kpiGrid"></section>
+
+    <!-- Charts Row -->
+    <section class="charts-grid">
+      <div class="section" style="margin-bottom: 0;">
+        <div class="section-header">
+          <div>
+            <div class="section-title">1. GC (%) and AT (%) Content of DNA Sequences</div>
+            <div class="section-subtitle">The dashed line indicates the mean GC content across all 10 sequences</div>
+          </div>
+          <button class="btn-secondary" id="dlGcPng" type="button">Download PNG</button>
+        </div>
+        <div class="chart-box">
+          <canvas id="gcChart" width="660" height="380"></canvas>
+        </div>
+      </div>
+
+      <div class="section" style="margin-bottom: 0;">
+        <div class="section-header">
+          <div>
+            <div class="section-title">2. Nucleotide Composition Distribution (A, T, G, C)</div>
+            <div class="section-subtitle">Percentage breakdown of bases in each sequence (%)</div>
+          </div>
+          <button class="btn-secondary" id="dlBasePng" type="button">Download PNG</button>
+        </div>
+        <div class="chart-box">
+          <canvas id="baseChart" width="660" height="380"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heatmap Section -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-title">3. 10 × 10 Hamming Similarity Heatmap</div>
+          <div class="section-subtitle">Hover over cells to inspect pairwise similarity (%) and Hamming distance (d<sub>H</sub>)</div>
+        </div>
+        <button class="btn-secondary" id="dlHeatmapPng" type="button">Download Heatmap PNG</button>
+      </div>
+      <div class="chart-box" style="max-width: 820px; margin: 0 auto;">
+        <canvas id="heatmapChart" width="780" height="600"></canvas>
+      </div>
+    </section>
+
+    <!-- Table 1: Sequence & GC Table -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-title">4. Generated 10 DNA Sequences and GC Content Table</div>
+          <div class="section-subtitle">Nucleotide counts, GC content (%), and AT content (%) values</div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="seqTable">
+          <thead>
+            <tr>
+              <th>Seq ID</th>
+              <th style="text-align:left;">DNA Sequence (5' → 3')</th>
+              <th>Length</th>
+              <th>A</th>
+              <th>T</th>
+              <th>G</th>
+              <th>C</th>
+              <th>G+C</th>
+              <th>GC Content (%)</th>
+              <th>AT Content (%)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Table 2: Hamming Matrix Table -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-title">5. Pairwise Hamming Similarity and Distance Matrix</div>
+          <div class="section-subtitle">Click any cell in the matrix to inspect the base-by-base alignment below</div>
+        </div>
+        <div class="toggle-group" role="group" aria-label="Matrix Display Mode">
+          <button class="toggle-btn active" data-mode="sim" type="button">Similarity (%)</button>
+          <button class="toggle-btn" data-mode="dist" type="button">Distance (d<sub>H</sub>)</button>
+          <button class="toggle-btn" data-mode="both" type="button">Both</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="matrixTable"></table>
+      </div>
+    </section>
+
+    <!-- Pairwise Alignment Inspector -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-title">6. Pairwise Base-by-Base Alignment Inspector</div>
+          <div class="section-subtitle">Position-wise match (|) and mismatch (×) comparison of the selected DNA pair</div>
+        </div>
+      </div>
+      <div class="alignment-controls">
+        <div class="control-group">
+          <label for="selSeqA">Sequence 1</label>
+          <select id="selSeqA"></select>
+        </div>
+        <div class="control-group">
+          <label for="selSeqB">Sequence 2</label>
+          <select id="selSeqB"></select>
+        </div>
+        <div id="alignStats" style="margin-top: 18px; font-size: 14px; color: #cbd5e1;"></div>
+      </div>
+      <div class="alignment-box" id="alignmentBox"></div>
+    </section>
+
+    <!-- Formulas Summary -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-title">7. Mathematical Formulas</div>
+          <div class="section-subtitle">Core equations used in the bioinformatics calculations</div>
+        </div>
+      </div>
+      <div class="formula-grid">
+        <div class="formula-card">
+          <h3>GC Content</h3>
+          <div class="formula-math">GC(%) = ((N<sub>G</sub> + N<sub>C</sub>) / L) × 100</div>
+          <p>The percentage of Guanine (G) and Cytosine (C) bases relative to the total sequence length (L). Directly related to DNA thermal stability.</p>
+        </div>
+        <div class="formula-card">
+          <h3>Hamming Distance (d<sub>H</sub>)</h3>
+          <div class="formula-math">d<sub>H</sub>(S<sub>i</sub>, S<sub>j</sub>) = Σ<sub>k=1..L</sub> I(S<sub>i,k</sub> ≠ S<sub>j,k</sub>)</div>
+          <p>Counts the number of positions at which two equal-length DNA sequences differ. Greater mismatch count yields a larger distance.</p>
+        </div>
+        <div class="formula-card">
+          <h3>Hamming Similarity Score (S<sub>H</sub>)</h3>
+          <div class="formula-math">S<sub>H</sub>(S<sub>i</sub>, S<sub>j</sub>) = (1 − d<sub>H</sub>(S<sub>i</sub>, S<sub>j</sub>) / L) × 100</div>
+          <p>The percentage of identical bases at corresponding positions. 100% denotes identical sequences; ~25% is the theoretical expectation for two uniform random DNA sequences.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Artificial Intelligence in Biology Midterm Assignment • Sude Birsen SAMANCI (03200321030) • Pure HTML5 / CSS3 / JavaScript
+    </footer>
+  </div>
+
+  <div class="tooltip" id="tooltip"></div>
+  <script defer src="src/app.js"></script>
+</body>
+</html>

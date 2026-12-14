@@ -183,4 +183,3 @@ DNA-10 : GTTGGCTCCATTCCTTACCTTATTTTTACGTTAGGGCCGAGAACATACAA
    - Customize **Sequence Length (10–200 bp)** and **Random Seed**, then click **Recalculate with Seed**.
    - Switch the matrix view between `Similarity (%)`, `Distance (d_H)`, and `Both`, or click any cell to inspect the base-by-base alignment.
    - Use **Download PNG** and **Download CSV** to save charts and numeric results locally.
-````
