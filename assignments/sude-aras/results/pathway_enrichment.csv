@@ -1,0 +1,7 @@
+Pathway,Overlap,Odds_Ratio,P_Value,Genes,FDR_q
+ECM Remodeling & Stromal Fibrosis,2/17,90.27,0.0003,"ADAMTS1, WISP1",0.0011
+Complement & Coagulation Cascade,2/18,84.62,0.0004,"CFH, TFPI2",0.0011
+IL-6 / JAK / STAT3 & Oncostatin M Axis,1/18,38.29,0.0283,IL13RA2,0.0424
+Interferon Alpha / Gamma Response (Hallmark),1/18,38.29,0.0283,LY6E,0.0424
+TNF-alpha Signaling via NF-kB (Hallmark),1/26,26.02,0.0406,TRAF1,0.0487
+Neutrophil Degranulation & Innate Myeloid,0/17,0.0,1.0,-,1.0

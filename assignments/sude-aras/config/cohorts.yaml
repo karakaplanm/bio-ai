@@ -1,0 +1,66 @@
+﻿seed: 42
+
+cohorts:
+  GSE16879:
+    role: "training"
+    platform: "GPL570"
+    drug: "Infliximab"
+    disease: "UC+CD"
+    response_definition: "Endoscopic and histologic mucosal healing at Week 4-6"
+    filters:
+      time_col: "before_or_after_first_infliximab_treatment"
+      time_val: "Before first infliximab treatment"
+      response_col: "response_to_infliximab"
+      positive_val: "Yes"
+
+  GSE23597:
+    role: "training_transfer"
+    platform: "GPL570"
+    drug: "Infliximab"
+    disease: "UC"
+    response_definition: "Clinical response (Mayo score decrease >=3 and >=30%) at Week 8"
+    filters:
+      time_col: "time"
+      time_val: "W0"
+      exclude_col: "dose"
+      exclude_vals: ["placebo"]
+      response_col: "wk8_response"
+      positive_val: "Yes"
+
+  GSE92415:
+    role: "external_cross_drug"
+    platform: "GPL13158"
+    drug: "Golimumab"
+    disease: "UC"
+    response_definition: "Clinical response at Week 6 (PURSUIT trial)"
+    filters:
+      time_col: "visit"
+      time_val: "Week 0"
+      include_col: "treatment"
+      include_vals: ["golimumab"]
+      response_col: "wk6response"
+      positive_val: "Yes"
+
+  GSE73661_IFX:
+    role: "external_cross_platform"
+    platform: "GPL6244"
+    drug: "Infliximab"
+    disease: "UC"
+    response_definition: "Endoscopic healing (Mayo endoscopic subscore <= 1) at Week 4-6"
+    filters:
+      time_col: "week_(w)"
+      time_val: "W0"
+      include_col: "induction_therapy_maintenance_therapy"
+      include_vals: ["IFX"]
+
+  GSE73661_VDZ:
+    role: "specificity_control"
+    platform: "GPL6244"
+    drug: "Vedolizumab"
+    disease: "UC"
+    response_definition: "Endoscopic healing (Mayo endoscopic subscore <= 1) during follow-up"
+    filters:
+      time_col: "week_(w)"
+      time_val: "W0"
+      include_col: "induction_therapy_maintenance_therapy"
+      include_vals: ["vdz4w", "vdz_vdz4w", "vdz_vdz8w"]
