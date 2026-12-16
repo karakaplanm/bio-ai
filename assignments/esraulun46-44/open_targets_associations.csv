@@ -1,0 +1,85 @@
+gen,hastalik,open_targets_skoru
+HBB,beta thalassemia,0.842
+HBB,sickle cell disease,0.813
+HBB,dominant beta-thalassemia,0.79
+HBB,hemoglobin M disease,0.774
+HBB,anemia,0.773
+HBB,beta-thalassemia HBB/LCRB,0.768
+CFTR,cystic fibrosis,0.921
+CFTR,CBAVD from CFTR mutation,0.824
+CFTR,hereditary chronic pancreatitis,0.718
+CFTR,bronchiectasis 1,0.697
+CFTR,absence of vas deferens,0.596
+CFTR,bronchiectasis,0.579
+F8,hemophilia A,0.912
+F8,hemophilia,0.728
+F8,hemophilia B,0.695
+F8,X-linked thrombophilia (F8),0.659
+F8,hemorrhage,0.583
+F8,immune system disorder,0.57
+F9,hemophilia B,0.89
+F9,hemophilia A,0.763
+F9,X-linked thrombophilia (F9),0.747
+F9,X-linked warfarin sensitivity,0.694
+F9,hemorrhage,0.581
+F9,venous thromboembolism,0.54
+DMD,Duchenne muscular dystrophy,0.868
+DMD,Becker muscular dystrophy,0.825
+DMD,dilated cardiomyopathy 3B,0.786
+DMD,muscular dystrophy,0.66
+DMD,progressive muscular dystrophy,0.642
+DMD,dilated cardiomyopathy,0.628
+HTT,Huntington disease,0.69
+HTT,Lopes-Maciel-Rodan syndrome,0.664
+HTT,juvenile Huntington disease,0.567
+HTT,neurodegenerative disease,0.508
+HTT,neurodevelopmental disorder,0.37
+HTT,type 2 diabetes mellitus,0.362
+BRCA1,breast cancer,0.844
+BRCA1,hereditary breast ovarian cancer,0.828
+BRCA1,Fanconi anemia group S,0.817
+BRCA1,ovarian cancer,0.811
+BRCA1,breast neoplasm,0.8
+BRCA1,familial breast-ovarian cancer 1,0.799
+TP53,Li-Fraumeni syndrome,0.876
+TP53,hepatocellular carcinoma,0.797
+TP53,head and neck squamous cell carcinoma,0.777
+TP53,choroid plexus papilloma,0.766
+TP53,colorectal cancer,0.75
+TP53,basal cell carcinoma 7,0.74
+LDLR,familial hypercholesterolemia 1,0.877
+LDLR,hypercholesterolemia,0.847
+LDLR,familial hypercholesterolemia,0.821
+LDLR,coronary artery disorder,0.763
+LDLR,homozygous familial hypercholesterolemia,0.762
+LDLR,metabolic disease,0.745
+PAH,phenylketonuria,0.893
+PAH,hyperphenylalaninemia (BH4 def.),0.679
+PAH,hereditary disease,0.553
+PAH,BH4-deficient hyperphenylalaninemia A,0.538
+PAH,primary pulmonary hypertension 1,0.463
+PAH,perisylvian polymicrogyria,0.416
+G6PD,nonspherocytic hemolytic anemia (G6PD def.),0.851
+G6PD,anemia (phenotype),0.776
+G6PD,G6PD deficiency,0.686
+G6PD,hereditary disease,0.535
+G6PD,infection,0.488
+G6PD,non-autoimmune hemolytic anemia,0.479
+FMR1,fragile X syndrome,0.803
+FMR1,fragile X tremor/ataxia (FXTAS),0.665
+FMR1,premature ovarian failure 1,0.621
+FMR1,intellectual disability,0.509
+FMR1,hereditary disease,0.469
+FMR1,type 2 diabetes mellitus,0.302
+HEXA,Tay-Sachs disease,0.863
+HEXA,hereditary disease,0.541
+HEXA,Tay-Sachs disease B1 variant,0.475
+HEXA,Tay-Sachs disease AB variant,0.463
+HEXA,Tay-Sachs disease juvenile,0.453
+HEXA,GM2 gangliosidosis,0.376
+MECP2,Rett syndrome,0.882
+MECP2,X-linked ID-psychosis-macroorchidism,0.812
+MECP2,severe neonatal encephalopathy,0.792
+MECP2,X-linked ID Lubs type,0.76
+MECP2,atypical Rett syndrome,0.73
+MECP2,Angelman syndrome,0.636

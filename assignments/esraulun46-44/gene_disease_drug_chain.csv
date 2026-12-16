@@ -1,0 +1,21 @@
+gen,hastalik,ilac,modalite,klinik_asama
+HBB,Orak hucre hastaligi,Lovotibeglogene autotemcel,Gen tedavisi,Onayli
+HBB,Beta-talasemi,Betibeglogene autotemcel,Gen tedavisi,Onayli
+HBB,Orak hucre hastaligi,Voxelotor,Kucuk molekul,Geri cekildi
+CFTR,Kistik fibroz,Ivacaftor,Kucuk molekul (potansiyator),Onayli
+CFTR,Kistik fibroz,Lumacaftor,Kucuk molekul (korektor),Onayli
+CFTR,Kistik fibroz,Elexacaftor,Kucuk molekul (korektor),Onayli
+F8,Hemofili A,Efanesoctocog alfa,Protein (rFVIII),Onayli
+F8,Hemofili A,Turoctocog alfa,Protein (rFVIII),Onayli
+F8,Hemofili A,Giroctocogene fitelparvovec,Gen tedavisi,Faz 3
+F9,Hemofili B,Etranacogene dezaparvovec,Gen tedavisi,Onayli
+F9,Hemofili B,Nonacog beta pegol,Protein (rFIX),Onayli
+F9,Hemofili B,Eftrenonacog alfa,Protein (rFIX),Onayli
+DMD,Duchenne MD,Delandistrogene moxeparvovec,Gen tedavisi,Onayli
+DMD,Duchenne MD,Eteplirsen,Oligonukleotit (ekzon atlama),Onayli
+DMD,Duchenne MD,Casimersen,Oligonukleotit (ekzon atlama),Onayli
+TP53,Miyelodisplastik sendrom,Eprenetapopt,Kucuk molekul (p53 restorasyonu),Faz 3
+TP53,Akut miyeloid losemi,Idasanutlin,Kucuk molekul (MDM2 inhibitoru),Faz 3
+TP53,Miyelofibroz,Navtemadlin,Kucuk molekul (MDM2 inhibitoru),Faz 3
+HTT,Huntington hastaligi,Tominersen,Oligonukleotit (antisens),Faz 3
+PAH,Fenilketonuri,Sapropterin,Kucuk molekul (BH4 kofaktoru),Onayli
