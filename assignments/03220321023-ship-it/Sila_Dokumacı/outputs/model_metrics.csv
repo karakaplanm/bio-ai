@@ -1,0 +1,13 @@
+trait,trait_title,model,cv_macro_f1,accuracy,acc_ci95_low,acc_ci95_high,macro_f1,f1_ci95_low,f1_ci95_high,weighted_f1,roc_auc_ovr,log_loss
+eye_color,Göz Rengi,Naive Baseline,0.2746,0.724,0.6886,0.7547,0.28,0.2719,0.2867,0.6081,0.5,9.948
+eye_color,Göz Rengi,Logistic Regression,0.7377,0.868,0.8427,0.894,0.807,0.7692,0.8461,0.8625,0.881,0.441
+eye_color,Göz Rengi,Random Forest,0.7347,0.856,0.8293,0.8827,0.7844,0.7451,0.8261,0.849,0.883,0.426
+eye_color,Göz Rengi,Gradient Boosting,0.7305,0.844,0.8166,0.8707,0.7719,0.7331,0.8108,0.839,0.8773,0.4313
+hair_color,Saç Rengi,Naive Baseline,0.1635,0.4867,0.4493,0.524,0.1637,0.155,0.2187,0.3186,0.5,18.5024
+hair_color,Saç Rengi,Logistic Regression,0.4552,0.824,0.794,0.8507,0.4192,0.4048,0.56,0.8093,0.7338,0.5446
+hair_color,Saç Rengi,Random Forest,0.404,0.832,0.804,0.8573,0.4234,0.4102,0.5638,0.8173,0.7972,0.5367
+hair_color,Saç Rengi,Gradient Boosting,0.4679,0.8133,0.7867,0.8413,0.4155,0.4027,0.4294,0.802,0.7622,0.5508
+skin_color,Ten Rengi,Naive Baseline,0.1845,0.364,0.3293,0.3967,0.1779,0.1652,0.1894,0.1943,0.5,22.9238
+skin_color,Ten Rengi,Logistic Regression,0.8043,0.804,0.7747,0.8287,0.8045,0.7771,0.8288,0.8041,0.943,0.4299
+skin_color,Ten Rengi,Random Forest,0.7959,0.7973,0.77,0.824,0.7974,0.7712,0.8228,0.7969,0.9412,0.4545
+skin_color,Ten Rengi,Gradient Boosting,0.7936,0.8053,0.7773,0.8314,0.8051,0.7784,0.8301,0.8048,0.9416,0.4389

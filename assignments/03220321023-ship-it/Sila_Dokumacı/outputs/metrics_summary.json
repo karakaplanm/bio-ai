@@ -1,0 +1,408 @@
+{
+  "n_samples": 3000,
+  "n_train": 2250,
+  "n_test": 750,
+  "n_snps": 18,
+  "missing_cells": 1359,
+  "missing_pct": 2.52,
+  "best_models": {
+    "eye_color": "Logistic Regression",
+    "hair_color": "Random Forest",
+    "skin_color": "Gradient Boosting"
+  },
+  "metrics": [
+    {
+      "trait": "eye_color",
+      "trait_title": "Göz Rengi",
+      "model": "Naive Baseline",
+      "cv_macro_f1": 0.2746,
+      "accuracy": 0.724,
+      "acc_ci95_low": 0.6886,
+      "acc_ci95_high": 0.7547,
+      "macro_f1": 0.28,
+      "f1_ci95_low": 0.2719,
+      "f1_ci95_high": 0.2867,
+      "weighted_f1": 0.6081,
+      "roc_auc_ovr": 0.5,
+      "log_loss": 9.948
+    },
+    {
+      "trait": "eye_color",
+      "trait_title": "Göz Rengi",
+      "model": "Logistic Regression",
+      "cv_macro_f1": 0.7377,
+      "accuracy": 0.868,
+      "acc_ci95_low": 0.8427,
+      "acc_ci95_high": 0.894,
+      "macro_f1": 0.807,
+      "f1_ci95_low": 0.7692,
+      "f1_ci95_high": 0.8461,
+      "weighted_f1": 0.8625,
+      "roc_auc_ovr": 0.881,
+      "log_loss": 0.441
+    },
+    {
+      "trait": "eye_color",
+      "trait_title": "Göz Rengi",
+      "model": "Random Forest",
+      "cv_macro_f1": 0.7347,
+      "accuracy": 0.856,
+      "acc_ci95_low": 0.8293,
+      "acc_ci95_high": 0.8827,
+      "macro_f1": 0.7844,
+      "f1_ci95_low": 0.7451,
+      "f1_ci95_high": 0.8261,
+      "weighted_f1": 0.849,
+      "roc_auc_ovr": 0.883,
+      "log_loss": 0.426
+    },
+    {
+      "trait": "eye_color",
+      "trait_title": "Göz Rengi",
+      "model": "Gradient Boosting",
+      "cv_macro_f1": 0.7305,
+      "accuracy": 0.844,
+      "acc_ci95_low": 0.8166,
+      "acc_ci95_high": 0.8707,
+      "macro_f1": 0.7719,
+      "f1_ci95_low": 0.7331,
+      "f1_ci95_high": 0.8108,
+      "weighted_f1": 0.839,
+      "roc_auc_ovr": 0.8773,
+      "log_loss": 0.4313
+    },
+    {
+      "trait": "hair_color",
+      "trait_title": "Saç Rengi",
+      "model": "Naive Baseline",
+      "cv_macro_f1": 0.1635,
+      "accuracy": 0.4867,
+      "acc_ci95_low": 0.4493,
+      "acc_ci95_high": 0.524,
+      "macro_f1": 0.1637,
+      "f1_ci95_low": 0.155,
+      "f1_ci95_high": 0.2187,
+      "weighted_f1": 0.3186,
+      "roc_auc_ovr": 0.5,
+      "log_loss": 18.5024
+    },
+    {
+      "trait": "hair_color",
+      "trait_title": "Saç Rengi",
+      "model": "Logistic Regression",
+      "cv_macro_f1": 0.4552,
+      "accuracy": 0.824,
+      "acc_ci95_low": 0.794,
+      "acc_ci95_high": 0.8507,
+      "macro_f1": 0.4192,
+      "f1_ci95_low": 0.4048,
+      "f1_ci95_high": 0.56,
+      "weighted_f1": 0.8093,
+      "roc_auc_ovr": 0.7338,
+      "log_loss": 0.5446
+    },
+    {
+      "trait": "hair_color",
+      "trait_title": "Saç Rengi",
+      "model": "Random Forest",
+      "cv_macro_f1": 0.404,
+      "accuracy": 0.832,
+      "acc_ci95_low": 0.804,
+      "acc_ci95_high": 0.8573,
+      "macro_f1": 0.4234,
+      "f1_ci95_low": 0.4102,
+      "f1_ci95_high": 0.5638,
+      "weighted_f1": 0.8173,
+      "roc_auc_ovr": 0.7972,
+      "log_loss": 0.5367
+    },
+    {
+      "trait": "hair_color",
+      "trait_title": "Saç Rengi",
+      "model": "Gradient Boosting",
+      "cv_macro_f1": 0.4679,
+      "accuracy": 0.8133,
+      "acc_ci95_low": 0.7867,
+      "acc_ci95_high": 0.8413,
+      "macro_f1": 0.4155,
+      "f1_ci95_low": 0.4027,
+      "f1_ci95_high": 0.4294,
+      "weighted_f1": 0.802,
+      "roc_auc_ovr": 0.7622,
+      "log_loss": 0.5508
+    },
+    {
+      "trait": "skin_color",
+      "trait_title": "Ten Rengi",
+      "model": "Naive Baseline",
+      "cv_macro_f1": 0.1845,
+      "accuracy": 0.364,
+      "acc_ci95_low": 0.3293,
+      "acc_ci95_high": 0.3967,
+      "macro_f1": 0.1779,
+      "f1_ci95_low": 0.1652,
+      "f1_ci95_high": 0.1894,
+      "weighted_f1": 0.1943,
+      "roc_auc_ovr": 0.5,
+      "log_loss": 22.9238
+    },
+    {
+      "trait": "skin_color",
+      "trait_title": "Ten Rengi",
+      "model": "Logistic Regression",
+      "cv_macro_f1": 0.8043,
+      "accuracy": 0.804,
+      "acc_ci95_low": 0.7747,
+      "acc_ci95_high": 0.8287,
+      "macro_f1": 0.8045,
+      "f1_ci95_low": 0.7771,
+      "f1_ci95_high": 0.8288,
+      "weighted_f1": 0.8041,
+      "roc_auc_ovr": 0.943,
+      "log_loss": 0.4299
+    },
+    {
+      "trait": "skin_color",
+      "trait_title": "Ten Rengi",
+      "model": "Random Forest",
+      "cv_macro_f1": 0.7959,
+      "accuracy": 0.7973,
+      "acc_ci95_low": 0.77,
+      "acc_ci95_high": 0.824,
+      "macro_f1": 0.7974,
+      "f1_ci95_low": 0.7712,
+      "f1_ci95_high": 0.8228,
+      "weighted_f1": 0.7969,
+      "roc_auc_ovr": 0.9412,
+      "log_loss": 0.4545
+    },
+    {
+      "trait": "skin_color",
+      "trait_title": "Ten Rengi",
+      "model": "Gradient Boosting",
+      "cv_macro_f1": 0.7936,
+      "accuracy": 0.8053,
+      "acc_ci95_low": 0.7773,
+      "acc_ci95_high": 0.8314,
+      "macro_f1": 0.8051,
+      "f1_ci95_low": 0.7784,
+      "f1_ci95_high": 0.8301,
+      "weighted_f1": 0.8048,
+      "roc_auc_ovr": 0.9416,
+      "log_loss": 0.4389
+    }
+  ],
+  "bias_analysis": [
+    {
+      "trait": "eye_color",
+      "trait_title": "Göz Rengi",
+      "ancestry": "EUR",
+      "n_test": 188,
+      "balanced_acc": 0.75,
+      "eur_biased_acc": 0.7181,
+      "diff_pct_pts": -3.19
+    },
+    {
+      "trait": "eye_color",
+      "trait_title": "Göz Rengi",
+      "ancestry": "AFR",
+      "n_test": 188,
+      "balanced_acc": 0.8989,
+      "eur_biased_acc": 0.8989,
+      "diff_pct_pts": 0.0
+    },
+    {
+      "trait": "eye_color",
+      "trait_title": "Göz Rengi",
+      "ancestry": "EAS",
+      "n_test": 187,
+      "balanced_acc": 0.9412,
+      "eur_biased_acc": 0.9358,
+      "diff_pct_pts": -0.53
+    },
+    {
+      "trait": "eye_color",
+      "trait_title": "Göz Rengi",
+      "ancestry": "SAS",
+      "n_test": 187,
+      "balanced_acc": 0.8824,
+      "eur_biased_acc": 0.8503,
+      "diff_pct_pts": -3.21
+    },
+    {
+      "trait": "hair_color",
+      "trait_title": "Saç Rengi",
+      "ancestry": "EUR",
+      "n_test": 188,
+      "balanced_acc": 0.8989,
+      "eur_biased_acc": 0.9043,
+      "diff_pct_pts": 0.53
+    },
+    {
+      "trait": "hair_color",
+      "trait_title": "Saç Rengi",
+      "ancestry": "AFR",
+      "n_test": 188,
+      "balanced_acc": 0.8564,
+      "eur_biased_acc": 0.766,
+      "diff_pct_pts": -9.04
+    },
+    {
+      "trait": "hair_color",
+      "trait_title": "Saç Rengi",
+      "ancestry": "EAS",
+      "n_test": 187,
+      "balanced_acc": 0.7861,
+      "eur_biased_acc": 0.7433,
+      "diff_pct_pts": -4.28
+    },
+    {
+      "trait": "hair_color",
+      "trait_title": "Saç Rengi",
+      "ancestry": "SAS",
+      "n_test": 187,
+      "balanced_acc": 0.754,
+      "eur_biased_acc": 0.6364,
+      "diff_pct_pts": -11.76
+    },
+    {
+      "trait": "skin_color",
+      "trait_title": "Ten Rengi",
+      "ancestry": "EUR",
+      "n_test": 188,
+      "balanced_acc": 0.883,
+      "eur_biased_acc": 0.8723,
+      "diff_pct_pts": -1.06
+    },
+    {
+      "trait": "skin_color",
+      "trait_title": "Ten Rengi",
+      "ancestry": "AFR",
+      "n_test": 188,
+      "balanced_acc": 0.9894,
+      "eur_biased_acc": 0.9574,
+      "diff_pct_pts": -3.19
+    },
+    {
+      "trait": "skin_color",
+      "trait_title": "Ten Rengi",
+      "ancestry": "EAS",
+      "n_test": 187,
+      "balanced_acc": 0.7647,
+      "eur_biased_acc": 0.6898,
+      "diff_pct_pts": -7.49
+    },
+    {
+      "trait": "skin_color",
+      "trait_title": "Ten Rengi",
+      "ancestry": "SAS",
+      "n_test": 187,
+      "balanced_acc": 0.5775,
+      "eur_biased_acc": 0.5348,
+      "diff_pct_pts": -4.28
+    }
+  ],
+  "hair_balance_check": {
+    "accuracy": 0.6773,
+    "macro_f1": 0.4139,
+    "per_class_recall": {
+      "Black": 0.8496,
+      "Brown": 0.5315,
+      "Blond": 0.3478,
+      "Red": 0.3333
+    }
+  },
+  "demo_predictions": [
+    {
+      "profile_name": "Örnek_A (Tam Profil — Açık Fenotip Eğilimli)",
+      "predictions": {
+        "eye_color": {
+          "predicted": "Blue",
+          "probabilities": {
+            "Blue": 0.78,
+            "Brown": 0.002,
+            "Intermediate": 0.218
+          }
+        },
+        "hair_color": {
+          "predicted": "Brown",
+          "probabilities": {
+            "Black": 0.008,
+            "Blond": 0.142,
+            "Brown": 0.824,
+            "Red": 0.026
+          }
+        },
+        "skin_color": {
+          "predicted": "Light",
+          "probabilities": {
+            "Dark": 0.001,
+            "Intermediate": 0.036,
+            "Light": 0.962
+          }
+        }
+      }
+    },
+    {
+      "profile_name": "Örnek_B (Tam Profil — MC1R Kızıl Saç Taşıyıcısı)",
+      "predictions": {
+        "eye_color": {
+          "predicted": "Blue",
+          "probabilities": {
+            "Blue": 0.641,
+            "Brown": 0.026,
+            "Intermediate": 0.333
+          }
+        },
+        "hair_color": {
+          "predicted": "Brown",
+          "probabilities": {
+            "Black": 0.004,
+            "Blond": 0.073,
+            "Brown": 0.87,
+            "Red": 0.053
+          }
+        },
+        "skin_color": {
+          "predicted": "Light",
+          "probabilities": {
+            "Dark": 0.001,
+            "Intermediate": 0.02,
+            "Light": 0.978
+          }
+        }
+      }
+    },
+    {
+      "profile_name": "Örnek_C (Degrade Örnek — 5 SNP Eksik)",
+      "predictions": {
+        "eye_color": {
+          "predicted": "Brown",
+          "probabilities": {
+            "Blue": 0.001,
+            "Brown": 0.918,
+            "Intermediate": 0.081
+          }
+        },
+        "hair_color": {
+          "predicted": "Black",
+          "probabilities": {
+            "Black": 0.835,
+            "Blond": 0.002,
+            "Brown": 0.162,
+            "Red": 0.0
+          }
+        },
+        "skin_color": {
+          "predicted": "Dark",
+          "probabilities": {
+            "Dark": 0.991,
+            "Intermediate": 0.007,
+            "Light": 0.002
+          }
+        }
+      }
+    }
+  ],
+  "panel_count": 18
+}

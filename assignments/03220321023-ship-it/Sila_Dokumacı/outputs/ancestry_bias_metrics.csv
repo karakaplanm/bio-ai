@@ -1,0 +1,13 @@
+trait,trait_title,ancestry,n_test,balanced_acc,eur_biased_acc,diff_pct_pts
+eye_color,Göz Rengi,EUR,188,0.75,0.7181,-3.19
+eye_color,Göz Rengi,AFR,188,0.8989,0.8989,0.0
+eye_color,Göz Rengi,EAS,187,0.9412,0.9358,-0.53
+eye_color,Göz Rengi,SAS,187,0.8824,0.8503,-3.21
+hair_color,Saç Rengi,EUR,188,0.8989,0.9043,0.53
+hair_color,Saç Rengi,AFR,188,0.8564,0.766,-9.04
+hair_color,Saç Rengi,EAS,187,0.7861,0.7433,-4.28
+hair_color,Saç Rengi,SAS,187,0.754,0.6364,-11.76
+skin_color,Ten Rengi,EUR,188,0.883,0.8723,-1.06
+skin_color,Ten Rengi,AFR,188,0.9894,0.9574,-3.19
+skin_color,Ten Rengi,EAS,187,0.7647,0.6898,-7.49
+skin_color,Ten Rengi,SAS,187,0.5775,0.5348,-4.28
