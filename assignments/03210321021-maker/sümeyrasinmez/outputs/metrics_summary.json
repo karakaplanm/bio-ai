@@ -1,0 +1,172 @@
+{
+  "data_quality": {
+    "raw_rows": 5310,
+    "kept_rows": 5310,
+    "dropped_invalid_rows": 0,
+    "invalid_length_rows": 0,
+    "invalid_char_rows": 0,
+    "null_counts_raw": {
+      "30mer": 0,
+      "Target gene": 0,
+      "Percent Peptide": 0,
+      "Amino Acid Cut position": 0,
+      "score_drug_gene_rank": 0,
+      "score_drug_gene_threshold": 0,
+      "drug": 0,
+      "predictions": 0
+    },
+    "unique_30mers": 4379,
+    "duplicate_30mer_rows": 1856,
+    "duplicate_30mer_unique": 925,
+    "duplicate_30mer_drug_rows": 8,
+    "cross_gene_duplicate_30mers": 0,
+    "n_genes": 17,
+    "genes": [
+      "CCDC101",
+      "CD13",
+      "CD15",
+      "CD28",
+      "CD33",
+      "CD43",
+      "CD45",
+      "CD5",
+      "CUL3",
+      "H2-K",
+      "HPRT1",
+      "MED12",
+      "NF1",
+      "NF2",
+      "TADA1",
+      "TADA2B",
+      "THY1"
+    ],
+    "n_drugs": 4,
+    "drug_counts": {
+      "PLX_2uM": 2037,
+      "nodrug": 1837,
+      "AZD_200nM": 1372,
+      "6TG_2ug/mL": 64
+    },
+    "ngg_pam_fraction": 1.0,
+    "pam_top5": {
+      "TGG": 1784,
+      "AGG": 1579,
+      "GGG": 1280,
+      "CGG": 667
+    },
+    "target_mean": 0.5028860470327684,
+    "target_std": 0.287511483429955,
+    "target_min": 0.001082251,
+    "target_max": 1.0,
+    "positive_class_rate": 0.19943502824858758
+  },
+  "feature_dimensions": {
+    "mono_1nt": 120,
+    "seq_full": 672,
+    "seq_plus_peptide": 674
+  },
+  "best_regression_group5": {
+    "model": "Ensemble (Seq+Peptide)",
+    "features": "seq+peptide",
+    "cv": "GroupKFold-5",
+    "spearman": 0.5039979000033639,
+    "spearman_ci_low": 0.48318636498604506,
+    "spearman_ci_high": 0.5235394654685496,
+    "pearson": 0.5088376983054035,
+    "rmse": 0.24838040141453038,
+    "rmse_ci_low": 0.24457847028534394,
+    "rmse_ci_high": 0.25201612647821053,
+    "mae": 0.20912355870672608,
+    "r2": 0.25354083590867627
+  },
+  "logo_17_genes_ensemble_seq_only": {
+    "spearman": 0.472583632738717,
+    "spearman_ci_low": 0.4512467770443293,
+    "spearman_ci_high": 0.4943261332185209,
+    "pearson": 0.4802292826474862,
+    "rmse": 0.25263706199129066,
+    "rmse_ci_low": 0.2487246686065609,
+    "rmse_ci_high": 0.25617639949230553,
+    "mae": 0.2124756713126769,
+    "r2": 0.22773646415731674
+  },
+  "azimuth_published_reference": {
+    "spearman": 0.714791702845789,
+    "spearman_ci_low": 0.6995821786357738,
+    "spearman_ci_high": 0.7277994442289991,
+    "pearson": 0.7123912088939225,
+    "rmse": 0.21061281109607946,
+    "rmse_ci_low": 0.20716825710750267,
+    "rmse_ci_high": 0.2139468197671602,
+    "mae": 0.17521223700420768,
+    "r2": 0.46328840910183255
+  },
+  "classification_best": {
+    "model": "RandomForest",
+    "cv": "GroupKFold-5",
+    "roc_auc": 0.6830969505814218,
+    "roc_auc_ci_low": 0.6672934641919879,
+    "roc_auc_ci_high": 0.7013744711311063,
+    "pr_auc": 0.3289150990916003,
+    "f1_at_0_5": 0.0,
+    "brier": 0.1511417516558945
+  },
+  "classification_gb_random_auc": 0.7562846402412897,
+  "classification_best_confusion_matrix": [
+    [
+      4251,
+      0
+    ],
+    [
+      1059,
+      0
+    ]
+  ],
+  "top_positive_features": {
+    "sp20_G": 0.01340729370713234,
+    "sp19_TG": 0.01184317097067833,
+    "sp19_GT": 0.01154094748198986,
+    "gc_prox3": 0.010662672109901905,
+    "sp18_AC": 0.009552450850605965,
+    "sp17_AC": 0.009372447617352009,
+    "sp20_GT": 0.008760740980505943,
+    "k3_CCG": 0.008267145603895187,
+    "k3_TGA": 0.008071811869740486,
+    "sp10_GA": 0.007965303026139736,
+    "sp16_CA": 0.007660512812435627,
+    "sp16_TG": 0.007560586556792259
+  },
+  "top_negative_features": {
+    "gc_dist_from_opt": -0.018592294305562973,
+    "sp19_TT": -0.014814591035246849,
+    "sp17_TT": -0.014350214041769505,
+    "sp18_TT": -0.011586766690015793,
+    "sp18_AA": -0.011572163552045822,
+    "k3_GGG": -0.01138351857662201,
+    "sp19_TC": -0.010806966572999954,
+    "gc_extreme": -0.010610577650368214,
+    "sp20_C": -0.01016091275960207,
+    "sp20_CT": -0.00995209813117981,
+    "sp16_GG": -0.009292643517255783,
+    "pam3_GG": -0.008947945199906826
+  },
+  "best_gene": {
+    "gene": "CD45",
+    "n_guides": 266,
+    "pos_rate": 0.21052631578947367,
+    "spearman_logo_ensemble": 0.6620682509751165,
+    "pearson_logo_ensemble": 0.6707550531975257,
+    "mae_logo_ensemble": 0.1886161517430131,
+    "spearman_azimuth_ref": 0.7445662066975792
+  },
+  "worst_gene": {
+    "gene": "NF2",
+    "n_guides": 223,
+    "pos_rate": 0.20179372197309417,
+    "spearman_logo_ensemble": 0.3173349117855844,
+    "pearson_logo_ensemble": 0.3591114894323194,
+    "mae_logo_ensemble": 0.22988510418154104,
+    "spearman_azimuth_ref": 0.6457507315130633
+  },
+  "mean_gene_spearman_logo": 0.5082141492457436
+}
