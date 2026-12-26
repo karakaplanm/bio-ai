@@ -1,0 +1,24 @@
+# Python sanal ortamı
+.venv/
+venv/
+
+# Python önbellek ve geçici dosyalar
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Model ağırlık dosyaları (bu projede yalnızca .txt kurallar tutulur)
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.h5
+*.pt
+*.pth
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

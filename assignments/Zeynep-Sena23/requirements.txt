@@ -1,0 +1,4 @@
+ucimlrepo==0.0.7
+pandas==3.1.2
+scikit-learn==1.10.0
+matplotlib==3.11.2
