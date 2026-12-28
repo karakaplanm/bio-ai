@@ -1,0 +1,55 @@
+Model: Decision Tree (All Features)
+Dataset: UCI Mushroom (id=73)
+Target Classes: e = edible, p = poisonous
+Raw Feature Count: 22
+One-Hot Feature Count: 117
+Tree Depth: 7
+Leaf Count: 14
+Total Node Count: 27
+Test Accuracy: 1.000000 (100.00%)
+Poisonous Recall (p): 1.000000 (100.00%)
+Confusion Matrix [TN=842, FP=0, FN=0, TP=783]
+
+Note: For one-hot features, '<= 0.50' means the feature is absent and '> 0.50' means it is present.
+weights: [edible (e) sample count, poisonous (p) sample count]
+==============================================================================
+|--- odor_n <= 0.50
+|   |--- stalk-root_c <= 0.50
+|   |   |--- stalk-surface-below-ring_y <= 0.50
+|   |   |   |--- odor_a <= 0.50
+|   |   |   |   |--- odor_l <= 0.50
+|   |   |   |   |   |--- weights: [0.00, 3009.00] class: p
+|   |   |   |   |--- odor_l >  0.50
+|   |   |   |   |   |--- weights: [36.00, 0.00] class: e
+|   |   |   |--- odor_a >  0.50
+|   |   |   |   |--- weights: [38.00, 0.00] class: e
+|   |   |--- stalk-surface-below-ring_y >  0.50
+|   |   |   |--- weights: [152.00, 0.00] class: e
+|   |--- stalk-root_c >  0.50
+|   |   |--- population_c <= 0.50
+|   |   |   |--- weights: [411.00, 0.00] class: e
+|   |   |--- population_c >  0.50
+|   |   |   |--- weights: [0.00, 27.00] class: p
+|--- odor_n >  0.50
+|   |--- spore-print-color_r <= 0.50
+|   |   |--- stalk-surface-below-ring_y <= 0.50
+|   |   |   |--- cap-surface_g <= 0.50
+|   |   |   |   |--- cap-shape_c <= 0.50
+|   |   |   |   |   |--- gill-size_n <= 0.50
+|   |   |   |   |   |   |--- weights: [2561.00, 0.00] class: e
+|   |   |   |   |   |--- gill-size_n >  0.50
+|   |   |   |   |   |   |--- population_c <= 0.50
+|   |   |   |   |   |   |   |--- weights: [156.00, 0.00] class: e
+|   |   |   |   |   |   |--- population_c >  0.50
+|   |   |   |   |   |   |   |--- weights: [0.00, 1.00] class: p
+|   |   |   |   |--- cap-shape_c >  0.50
+|   |   |   |   |   |--- weights: [0.00, 1.00] class: p
+|   |   |   |--- cap-surface_g >  0.50
+|   |   |   |   |--- weights: [0.00, 3.00] class: p
+|   |   |--- stalk-surface-below-ring_y >  0.50
+|   |   |   |--- stalk-color-above-ring_n <= 0.50
+|   |   |   |   |--- weights: [0.00, 31.00] class: p
+|   |   |   |--- stalk-color-above-ring_n >  0.50
+|   |   |   |   |--- weights: [12.00, 0.00] class: e
+|   |--- spore-print-color_r >  0.50
+|   |   |--- weights: [0.00, 61.00] class: p

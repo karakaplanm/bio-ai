@@ -1,0 +1,52 @@
+Model: Decision Tree (Without odor)
+Dataset: UCI Mushroom (id=73)
+Target Classes: e = edible, p = poisonous
+Raw Feature Count: 21
+One-Hot Feature Count: 108
+Tree Depth: 7
+Leaf Count: 13
+Total Node Count: 25
+Test Accuracy: 1.000000 (100.00%)
+Poisonous Recall (p): 1.000000 (100.00%)
+Confusion Matrix [TN=842, FP=0, FN=0, TP=783]
+
+Note: For one-hot features, '<= 0.50' means the feature is absent and '> 0.50' means it is present.
+weights: [edible (e) sample count, poisonous (p) sample count]
+==============================================================================
+|--- stalk-surface-above-ring_k <= 0.50
+|   |--- gill-size_n <= 0.50
+|   |   |--- spore-print-color_h <= 0.50
+|   |   |   |--- spore-print-color_r <= 0.50
+|   |   |   |   |--- weights: [3022.00, 0.00] class: e
+|   |   |   |--- spore-print-color_r >  0.50
+|   |   |   |   |--- weights: [0.00, 61.00] class: p
+|   |   |--- spore-print-color_h >  0.50
+|   |   |   |--- weights: [0.00, 239.00] class: p
+|   |--- gill-size_n >  0.50
+|   |   |--- cap-surface_f <= 0.50
+|   |   |   |--- stalk-surface-below-ring_f <= 0.50
+|   |   |   |   |--- gill-spacing_w <= 0.50
+|   |   |   |   |   |--- weights: [0.00, 910.00] class: p
+|   |   |   |   |--- gill-spacing_w >  0.50
+|   |   |   |   |   |--- stalk-shape_t <= 0.50
+|   |   |   |   |   |   |--- stalk-color-below-ring_n <= 0.50
+|   |   |   |   |   |   |   |--- weights: [0.00, 50.00] class: p
+|   |   |   |   |   |   |--- stalk-color-below-ring_n >  0.50
+|   |   |   |   |   |   |   |--- weights: [7.00, 0.00] class: e
+|   |   |   |   |   |--- stalk-shape_t >  0.50
+|   |   |   |   |   |   |--- weights: [38.00, 0.00] class: e
+|   |   |   |--- stalk-surface-below-ring_f >  0.50
+|   |   |   |   |--- weights: [47.00, 0.00] class: e
+|   |   |--- cap-surface_f >  0.50
+|   |   |   |--- habitat_d <= 0.50
+|   |   |   |   |--- weights: [102.00, 0.00] class: e
+|   |   |   |--- habitat_d >  0.50
+|   |   |   |   |--- stalk-shape_t <= 0.50
+|   |   |   |   |   |--- weights: [0.00, 77.00] class: p
+|   |   |   |   |--- stalk-shape_t >  0.50
+|   |   |   |   |   |--- weights: [36.00, 0.00] class: e
+|--- stalk-surface-above-ring_k >  0.50
+|   |--- gill-spacing_w <= 0.50
+|   |   |--- weights: [0.00, 1796.00] class: p
+|   |--- gill-spacing_w >  0.50
+|   |   |--- weights: [114.00, 0.00] class: e
