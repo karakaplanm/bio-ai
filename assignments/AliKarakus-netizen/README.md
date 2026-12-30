@@ -4,7 +4,12 @@
 **Ders:** Biyolojide Yapay Zekâ (Bio-AI)  
 **Organizma Modeli:** *Escherichia coli* (literatür temelli sentetik kohort)  
 **Çalıştırma Ortamı:** Python 3 / Google Colab  
-**Ana Dosyalar:** [`amr_resistance_prediction.ipynb`](./amr_resistance_prediction.ipynb) | [`amr_resistance_prediction.py`](./amr_resistance_prediction.py) | [`requirements.txt`](./requirements.txt)
+**Klasör Yapısı:**
+- [`amr_resistance_prediction.ipynb`](./amr_resistance_prediction.ipynb) — Google Colab / Jupyter notebook
+- [`amr_resistance_prediction.py`](./amr_resistance_prediction.py) — Terminalden çalıştırılabilir Python betiği
+- [`requirements.txt`](./requirements.txt) — Python bağımlılıkları
+- [`data/amr_ecoli_cohort.csv`](./data/amr_ecoli_cohort.csv) ve [`data/README.md`](./data/README.md) — 1.500 izolatlık veri seti ve veri sözlüğü
+- [`tests/test_amr_pipeline.py`](./tests/test_amr_pipeline.py) — Şema, etiket tutarlılığı, veri sızıntısı ve pipeline duman testleri
 
 ---
 
@@ -84,9 +89,18 @@ pip install -r requirements.txt
 python amr_resistance_prediction.py
 ```
 
-Betik çalıştırıldığında tüm veri seti, metrik tabloları ve 11 grafik otomatik olarak `outputs/` ve `outputs/figures/` klasörlerine kaydedilir.
+Betik ve notebook, klasördeki `data/amr_ecoli_cohort.csv` dosyasını otomatik yükler (`S=242 / %16.1`, `SR=945 / %63.0`, `MDR=313 / %20.9`; direnç oranları: β-Laktam `%42.4`, Florokinolon `%38.9`, Aminoglikozit `%39.1`, Tetrasiklin `%40.1`). Dosya bulunmazsa aynı biyolojik modelle otomatik yeniden üretir. Çalıştırıldığında tüm metrik tabloları ve 11 grafik `outputs/` ve `outputs/figures/` klasörlerine kaydedilir.
 
-> Metrik tabloları ve tüm grafikler kod çalıştırıldığında dinamik olarak üretilir; bu nedenle bu README'de çalıştırılmamış tahmini sayılara yer verilmemiştir.
+### Testleri Çalıştırma
+```bash
+cd assignments/AliKarakus-netizen
+python -m unittest discover -s tests -v
+```
+*(veya `pytest -v`)*
+
+Test paketi; `data/amr_ecoli_cohort.csv` şemasını ve boş değer kontrolünü, etiket tutarlılığını (`amr_profile` ↔ `n_resistant_classes`), notebook JSON ve `.py` sözdizimi geçerliliğini, `NUMERIC_FEATURES` içinde veri sızıntısı olmadığını ve `scikit-learn` kuruluysa uçtan uca bir `Pipeline` duman testini doğrular.
+
+> Metrik tabloları ve grafikler kod çalıştırıldığında dinamik olarak üretilir; bu nedenle bu README'de çalıştırılmamış model doğruluk skorlarına yer verilmemiştir.
 
 ---
 
