@@ -3,8 +3,8 @@
 **Öğrenci / GitHub:** [`AliKarakus-netizen`](https://github.com/AliKarakus-netizen)  
 **Ders:** Biyolojide Yapay Zekâ (Bio-AI)  
 **Organizma Modeli:** *Escherichia coli* (literatür temelli sentetik kohort)  
-**Çalıştırma Ortamı:** Google Colab (tek dosya, uçtan uca)  
-**Ana Dosya:** [`amr_resistance_prediction.ipynb`](./amr_resistance_prediction.ipynb)
+**Çalıştırma Ortamı:** Python 3 / Google Colab  
+**Ana Dosyalar:** [`amr_resistance_prediction.ipynb`](./amr_resistance_prediction.ipynb) | [`amr_resistance_prediction.py`](./amr_resistance_prediction.py) | [`requirements.txt`](./requirements.txt)
 
 ---
 
@@ -69,14 +69,24 @@ Antimikrobiyal direnç (AMR), bakterilerin antibiyotiklere karşı hayatta kalma
 
 ---
 
-## 4. Google Colab'da Çalıştırma
+## 4. Kurulum ve Çalıştırma
 
+### Google Colab
 1. [Google Colab](https://colab.research.google.com/) adresini açın.
 2. **Dosya → Not defteri yükle** seçeneği ile `amr_resistance_prediction.ipynb` dosyasını yükleyin.
 3. Üst menüden **Çalışma zamanı → Tümünü çalıştır** seçeneğine tıklayın.
 4. *(Not: `xgboost` veya `shap` kurulu değilse notebook otomatik kurmaya çalışır; kurulamazsa alternatif modellerle kesintisiz devam eder.)*
 
-> Metrik tabloları ve tüm grafikler notebook çalıştırıldığında dinamik olarak üretilir; bu nedenle bu README'de çalıştırılmamış tahmini sayılara yer verilmemiştir.
+### Yerel Ortam (Terminal / VS Code)
+```bash
+cd assignments/AliKarakus-netizen
+pip install -r requirements.txt
+python amr_resistance_prediction.py
+```
+
+Betik çalıştırıldığında tüm veri seti, metrik tabloları ve 11 grafik otomatik olarak `outputs/` ve `outputs/figures/` klasörlerine kaydedilir.
+
+> Metrik tabloları ve tüm grafikler kod çalıştırıldığında dinamik olarak üretilir; bu nedenle bu README'de çalıştırılmamış tahmini sayılara yer verilmemiştir.
 
 ---
 
