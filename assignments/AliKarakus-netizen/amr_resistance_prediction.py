@@ -286,9 +286,14 @@ def add_biological_features(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
+DEFAULT_DATA_PATH = Path("data") / "amr_ecoli_cohort.csv"
+
 if REAL_DATA_PATH is not None and Path(REAL_DATA_PATH).exists():
     raw_df = pd.read_csv(REAL_DATA_PATH)
-    print(f"Gerçek veri yüklendi: {REAL_DATA_PATH} -> {raw_df.shape}")
+    print(f"Harici veri yüklendi: {REAL_DATA_PATH} -> {raw_df.shape}")
+elif DEFAULT_DATA_PATH.exists():
+    raw_df = pd.read_csv(DEFAULT_DATA_PATH)
+    print(f"Depodaki veri seti yüklendi: {DEFAULT_DATA_PATH} -> {raw_df.shape}")
 else:
     raw_df = simulate_ecoli_amr_cohort(n_samples=1500, seed=RANDOM_SEED)
     print(f"Sentetik E. coli AMR kohortu oluşturuldu: {raw_df.shape}")
